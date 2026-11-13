@@ -390,6 +390,14 @@ endphoneme
 
 // Nasal Consonants
 
+phoneme m/
+  import_phoneme base2/m
+endphoneme
+
+phoneme n/
+  import_phoneme base2/n
+endphoneme
+
 phoneme N/
 
 // NOTE: This is a copy of "base1/N" with some modifications.
@@ -399,7 +407,7 @@ phoneme N/
 
   vcd vel nas
   Vowelout f1=3 f2=2300 300 400  f3=-200 80  len=40 rms=20
-  lengthmod 8
+  lengthmod 4
   ipa ŋ
 
   IF KlattSynth THEN
@@ -428,55 +436,39 @@ phoneme N/
   ENDIF
 endphoneme
 
-procedure Nn
-  CALL base1/n
-  ipa n
-endprocedure
-
-procedure Nm
-  CALL base1/m
-  ipa m
-endprocedure
-
-procedure Nw
-  CALL base1/w
-  ipa w
-endprocedure
-
 phoneme N            // polimorphic nasal consonant used in syllable coda
   vcd nas
-  length 50          // the nasal murmur is short (when it exists)
 
   IF NOT thisPh(isWordEnd) AND nextPh(isVowel) THEN
     ChangePhoneme(n)
   ENDIF
 
   IF thisPh(isWordEnd) AND nextPh(isVowel) THEN
-    IF prevPh(o~) OR prevPh(u~) THEN
-      CALL Nw
+    IF prevPh(#o) OR prevPh(#u) THEN
+      ChangePhoneme(w)
     ELIF prevPh(#e) OR prevPh(#i) THEN
-      CALL pt/N/
+      ChangePhoneme(N/)
     ELSE
-      CALL Nn
+      ChangePhoneme(n/)
     ENDIF
     RETURN
   ENDIF
 
   IF nextPh(isPause) THEN
     IF prevPh(#i) THEN
-      CALL pt/N/
+      ChangePhoneme(N/)
     ELSE
-      CALL Nm
+      ChangePhoneme(m/)
     ENDIF
     RETURN
   ELIF nextPh(k) OR nextPh(g) THEN
-    CALL pt/N/
+    ChangePhoneme(N/)
   ELIF nextPh(p) OR nextPh(b) THEN
-    CALL Nm
-  ELIF prevPhW(#e) THEN
-    CALL pt/N/
+    ChangePhoneme(m/)
+  ELIF prevPhW(#e) OR prevPhW(#i) THEN
+    ChangePhoneme(N/)
   ELSE
-    CALL Nn
+    ChangePhoneme(n/)
   ENDIF
 endphoneme
 
