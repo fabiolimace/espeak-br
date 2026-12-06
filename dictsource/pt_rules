@@ -210,9 +210,11 @@ ũ	ũ	// u + U+0303 = U+0169
 ?1   _) auto (-de- ,aU%tU    // auto-de-fé
 ?2   _) auto (-    ,aUt%o
 
-        asion (_   'eIZo~N   // invasion, persuasion
-        assion (_  'aSo~N    // passion, compassion
-        ation (_   'eISo~N   // information, *embromation
+        asion (_   'eIZ&N   // invasion, persuasion
+        assion (_  'aS&N    // passion, compassion
+        ation (_   'eIS&N   // information, *embromation
+
+        a (City_   'a       // fatality, sexuality
 
     // in acronyms like 'A.B.C.'
      _) a (HC_     ,a
@@ -328,7 +330,7 @@ ũ	ũ	// u + U+0303 = U+0169
 
         chr        k*        // Christian (English)
         cch        k         // Pinocchio (Italian)
-    @!) cci (_     =si       // Italian immigrants
+     @) cci (_     =si       // Italian immigrants
      @) c (k+                // Jack, acknowledge (English)
      @) c (q+                // Jacques, acquisition (French)
 
@@ -476,15 +478,17 @@ ũ	ũ	// u + U+0303 = U+0169
         em (p      e~N
         en (C      e~N
 
-//?2   _) em (b@     eIN
-//?2   _) em (p@     eIN
-//?2   _) en (C@     eIN
-//?2  _C) em (b@     eIN
-//?2  _C) em (p@     eIN
-//?2  _C) en (C@     eIN
-//?2 _CC) em (b@     eIN
-//?2 _CC) em (p@     eIN
-//?2 _CC) en (C@     eIN
+?2   C) em (bY_    eIN
+?2   C) em (pY_    eIN
+?2   C) en (BY_    eIN
+
+?2   C) em (blY_   eIN
+?2   C) em (plY_   eIN
+?2   C) en (BlY_   eIN
+
+?2   C) em (brY_   eIN
+?2   C) em (prY_   eIN
+?2   C) en (BrY_   eIN
 
 ?4      em (b      e~
 ?4      em (p      e~
@@ -637,16 +641,22 @@ ũ	ũ	// u + U+0303 = U+0169
 ?2  ùC) el (_      eU
     úC) e (C@      e
 
-        ection (_  'EkSo~N    // election, infection
-        eation (_  'i'eISo~N  // creation, delineation
-        ention (_  'e~NSo~N   // attention, invention
-        eption (_  'EpSo~N    // inception, perception
-        ertion (_  'erSo~N    // assertion, insertion
-        estion (_  'EstSo~N   // digestion, suggestion
-        ession (_  'ESo~N     // aggression, profession
+        ection (_  'EkS&N     // election, infection
+        eation (_  'i'eIS&N   // creation, delineation
+        ention (_  'e~NS&N    // attention, invention
+        eption (_  'EpS&N     // inception, perception
+        ertion (_  'erS&N     // assertion, insertion
+        estion (_  'EstS&N    // digestion, suggestion
+        ension (_  'e~NS&N    // extension, suspension
+        ession (_  'ES&N      // aggression, profession
 
-    Cr) etion (_   'ESo~N     // accretion, discretion
-    Cl) etion (_   'iSo~N     // completion, depletion
+    Cr) etion (_   'ES&N      // accretion, discretion
+    Cl) etion (_   'iS&N      // completion, depletion
+
+        e (City_   'E         // fidelity, prosperity
+        e (rCity_  'E         // fraternity, perversity
+
+//   @) e (ry      =e         // machinery, mystery
 
         eau (_     ''o        // bureau, tableau, beau... (French)
         eaux (_    ''o
@@ -1043,7 +1053,7 @@ _redar) gu (A      gw
      _) h (B+      ag,a
 
     // in acronyms like 'A.B.C.'
-    _A) h (C_      ag'a
+    _A) h (C_      ag,a
    _AH) h (_       ag'a
     // in acronyms like 'C.B.A.'
      _) h (BA_     ag,a
@@ -1147,9 +1157,14 @@ _redar) gu (A      gw
 ?2      il (ton_   'iU
 ?2      ight (_    'aIt#
 
-        ision (_   'iZo~N  // decision, television
-        ission (_  'iSo~N  // mission, transmission
-        ition (_   'iSo~N  // addition, position, tradition
+        ision (_   'iZ&N   // decision, television
+        ission (_  'iS&N   // mission, transmission
+        iption (_   'ipS&N // description, transcription
+        ition (_   'iS&N   // addition, position, tradition
+
+        i (City_   'i      // capability, durability
+
+//   @) ically (_  =ik&li  // academically, satanically (4th!)
 
     // in acronyms like 'A.B.C.'
      _) i (HC_     ,i
@@ -1232,8 +1247,8 @@ _redar) gu (A      gw
 ?2  _A) k (C_      k,a
 ?2 _AH) k (_       k'a
     // in acronyms like 'C.B.A.'
-?1   _) k (BA_     k'ap&
-?1  _C) k (A_      k'ap&
+?1   _) k (BA_     k,ap&
+?1  _C) k (A_      k,ap&
 ?2   _) k (BA_     ,ka
 ?2  _C) k (A_      ,ka
 
@@ -1245,7 +1260,7 @@ _redar) gu (A      gw
 
 ?2   o) l (BA      w         // fix: volta, solda, etc
 
-    @!) lli (_     =li       // Italian immigrants
+     @) lli (_     =li       // Italian immigrants
 
     // in compound words like 'C-Word'
 ?1   _) l (B+      ,El;      // LDap
@@ -1278,7 +1293,7 @@ _redar) gu (A      gw
 ?2  _C) m (A_      ,emi/
 
     @@) mente (_S5 m''e~Nt#y
-//?2  @@) mente (_S5 m''eINt#y
+?2  @@) mente (_S5 m''eINt#y
 
 ?1   _) macro (@@  m,Ak*O
 ?1   _) macro (sc  m,&k*u   // micrascópio
@@ -1299,7 +1314,7 @@ _redar) gu (A      gw
      _) multi (-   m,ul#t#%i
      _) multi (_   m'ul#t#%i
 
-    @!) mann  (_S4 m%&~N     // German immigrants
+     @) mann  (_S4 m%&~N     // German immigrants
 
 
 .group n
@@ -1307,7 +1322,7 @@ _redar) gu (A      gw
      n) n 
         nh (A      n^
 
-    @!) nni (_     =ni       // Italian immigrants
+     @) nni (_     =ni       // Italian immigrants
 
     // in compound words like 'C-Word'
 ?1   _) n (B+      ,En;      // NVidia
@@ -1439,7 +1454,7 @@ _redar) gu (A      gw
     ss) on (_      o~N        // ultrassons
     @s) on (_      %o~N       // words ending in -son
 
-    @!) o (lli_    O         // Italian immigrants
+     @) o (lli_    O          // Italian immigrants
 
         om (_      o~N
         om (b      o~N
@@ -1627,8 +1642,13 @@ _alvor) o (çL01_   O
     _c) o (çL03_   O
 //endsort
 
-        osion (_   'oUZo~N   // corrosion, explosion
-        otion (_   'oUSo~N   // devotion, notion, promotion
+        osion (_   'oUZ&N    // corrosion, explosion
+        otion (_   'oUS&N    // notion, promotion
+        option (_  'OpS&N    // adoption, option
+        ortion (_  'OrS&N    // abortion, extortion
+
+        o (City_   'O        // animosity, superiority
+        o (rCity_  'O        // conformity, uniformity
 
     // in acronyms like 'A.B.C.'
      _) o (HC_     ,O
@@ -1677,7 +1697,7 @@ _alvor) o (çL01_   O
         õ          o~
         õe         oI~
 ?4      õe         o~j/
-        õem        'o~e~N
+        õem        'o~eIN
 ?4      õem        'o~e~j/
 
 
@@ -1864,7 +1884,7 @@ _alvor) o (çL01_   O
         sch        S         // Schmidt, Schneider (German)
 
      @) sz (K      S         // Liszt, Grosz (Polish)
-    @!) ski (_     sk%i      // Polish immigrants
+     @) ski (_     sk%i      // Polish immigrants
 
 ?1   _) semi (@@   s,ym%i    // semiárido, semibárbaro, semicírculo
 ?1   _) semi (-    s,ym%i    // semi-internato, semi-inconsciente
@@ -1915,7 +1935,7 @@ _alvor) o (çL01_   O
 ?1      tion (_    _^_EN
 ?2   A) te (o_     tSj
 
-    @!) tti (_     =t#i       // Italian immigrants
+     @) tti (_     =t#i       // Italian immigrants
 
     // in compound words like 'C-Word'
      _) t (B+      t,e       // TPut
@@ -1985,11 +2005,14 @@ _alvor) o (çL01_   O
     _m) ui (t      uI~
     _r) ui (v      uI
 
-        usion (_   'juZo~N  // confusion, transfusion
-     l) usion (_   'uZo~N   // conclusion, illusion
-     r) usion (_   'uZo~N   // intrusion, protrusion
-        ussion (_  '&So~N   // discussion, repercussion
-        ution (_   'uSo~N   // contribution, execution, solution
+        usion (_   'juZ&N   // confusion, transfusion
+     l) usion (_   'uZ&N    // conclusion, illusion
+     r) usion (_   'uZ&N    // intrusion, protrusion
+        ussion (_  '&S&N    // discussion, repercussion
+        ution (_   'juS&N   // contribution, execution
+     l) ution (_   'uS&N    // revolution, solution
+
+        u (City_   'u       // community, security
 
     // in acronyms like 'A.B.C.'
      _) u (HC_     ,u
@@ -2180,7 +2203,7 @@ _lagarti) x (A     S
         zr         zx
    _pi) zz (a      t|s
 
-    @!) zzi (_     =zi       // Italian immigrants
+     @) zzi (_     =zi       // Italian immigrants
 
     // in compound words like 'C-Word'
      _) z (B+      z,e       // ZCat
