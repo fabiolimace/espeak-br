@@ -445,14 +445,14 @@ endprocedure
 
 phoneme N            // polimorphic nasal consonant used in syllable coda
   vcd nas
-  length 50          // the nasal murmur is short (when it exists)
+  length 60          // the nasal murmur is short (when it exists)
 
   IF NOT thisPh(isWordEnd) AND nextPh(isVowel) THEN
     ChangePhoneme(n)
   ENDIF
 
   IF thisPh(isWordEnd) AND nextPh(isVowel) THEN
-    IF prevPh(o~) OR prevPh(u~) THEN
+    IF prevPh(#o) OR prevPh(#u) THEN
       CALL Nw
     ELIF prevPh(#e) OR prevPh(#i) THEN
       CALL pt/N/
