@@ -525,6 +525,7 @@ aec	$abbrev
 aep	$abbrev
 aes	$abbrev
 afaik	$abbrev
+(af d)	,a,Efid'e
 afju	$abbrev
 afp	$abbrev
 aftn	$abbrev
@@ -1190,6 +1191,7 @@ pnud	$abbrev
 ppa	$abbrev
 poc	p'OkI/ $only
 pov	p'OvI/ $only
+prep	p*'EpI/ $only
 pronasci	p*on'asi
 prouni	p*o'uni
 psa	$abbrev
@@ -1322,6 +1324,7 @@ tve	$abbrev
 tvi	$abbrev
 tv	$abbrev		// for plurals: TVs and TV's
 uab	$abbrev
+uac	$abbrev
 ubp	$abbrev
 ubs	$abbrev
 ucb	$abbrev
@@ -4167,6 +4170,7 @@ airfryer	,Er#f*'aI3#r#
 airline		,Er#||l'aIny
 airway		,Er#||w'eI
 aircraft	,Er#||kr'Eft#
+airport		,Er#||p'Or#t
 (à la carte)	,a||la||k'a*t#y
 alibi		'alibi
 (al qaeda)	al#k'aId&
@@ -4196,6 +4200,7 @@ angledozer	,&Ngol#d'oUz3#r#
 annapolis	$2
 angstrom	$1
 animus		$1
+anhalt		'&~Nhal#t#
 anonymous	$2
 anschauung	'&NS,awuN
 anschluss	'&NSl,Us
@@ -4225,6 +4230,7 @@ assemblage	as&Nbl'aZy
 assembler	a#s'e~Nbl3#r#
 assembling	a#s'e~Nbli~N
 associated	a#s,osy'eIted#
+atlantic	$2
 atelier		a,telj'e
 attachment	$2
 auckland	'okl&~Nd
@@ -4677,8 +4683,12 @@ cincinnati	$3
 cinéma		sinem'a
 cinemascope	sinem,ask'oUpI/
 cinquecento	S,iNkweS'eNto
+citizen		$1
 civet		siv'E
-clean		kl'iN
+clean		kl'i~N
+cleaner		kl'i~n3#r#
+cleaning	kl'i~ni~N
+cleanroom	kl'i~NR#'u~N
 clear		kl'i&r
 clearance	kl'i:r&Ns
 clearing	kl'i:ri~N
@@ -5013,6 +5023,7 @@ downgrade	d,aUNg*'eId#
 downing		d'aUni~N
 downstream	d,aUNstr'iN
 downtime	d,aUNt'aImy
+downtown	d,aUNt'aUN
 doxing		d'OksiN
 draft		d*'afI/t#
 drag		d*'Eg
@@ -5083,6 +5094,7 @@ enchiridion	,e~Nki*'id#io~N
 encoding	e~Nk'oUd#i~N
 ?1 end		'eNd $u+ $only
 ?2 end		'e~Nd $u+ $only
+ending		'e~Nd#i~N
 (en garde)	&~||g'ar#d#
 energy		$1 $only
 engineer	e~NdZIn'i3#r#
@@ -5196,6 +5208,8 @@ finder		f'aINd3#r#
 finding		f'aINd#i~N
 finesse		_^_FR
 (fine tuning)	f,aInyt'uni~N
+finish		f'iniS
+finishing	f'iniSi~N
 fintech		f,i~Nt'EkI/
 firewall	f,aI*yw'Ol#
 firmware	f,irmw'Er
@@ -5245,6 +5259,7 @@ forensis	$2
 forum		$1 $alt
 foul		f'al#
 foulard		_^_FR
+found		f'aUNd#
 four		f'Or
 fourrure	_^_FR
 foxhound	f,Oksh'aUNd#
@@ -5263,6 +5278,7 @@ freela		f*'il&
 freelance	f*il'&~Nsy
 freelancer	f*il'&~Ns3#r#
 freelancing	f*il'&~Nsi~N
+freestyle	fri:st'ajl#
 freetown	f*it'aUN
 freeware	f*'iw,Er
 freezer		f*'iz3#r#
@@ -5319,7 +5335,6 @@ geiger		g'aIger#
 genesis		$1
 gentleman	dZ'eNtol#m&~N
 georgetown	Zj,Or#Zyt'aUN
-town		t'aUN
 gestalt		geSt'al#t#
 gestapo		g,es#t'apU
 get		g'Et# $only
@@ -5445,6 +5460,7 @@ hard		h'ar#d#
 hardcore	har#dk'Or#
 ?1 hardware	'ard,w'Er
 ?2 hardware	h'ardw,Er
+hare		h'a*e
 hari		h'a*i
 harmony		h'ar#moni
 harness		h'arnEs
@@ -5836,6 +5852,9 @@ locking		l'Oki~N
 lockout		l,Ok'aUt#
 locus		$1 $alt
 loft		l'Oft
+log		l'OgI/
+logger		l'Og3#r#
+logging		l'Ogi~N
 loggia		l'OdZa
 loghouse	l,Ogh'aUzy
 login		l,og'iN
@@ -5957,6 +5976,8 @@ merry		m'Eri
 mésalliance	_^_FR
 metallica	$2
 métier		_^_FR
+metropolitan	$3 $alt
+museum		mjuz'i&~N
 mezzosoprano	m,ezosop*'&~nU
 mezzotinta	medzot'iNta
 miami		maI'&~mi
@@ -6049,6 +6070,8 @@ nagasaki	$3
 name		n'eImy
 narcosul	n,ar#kos'ul#
 nashville	n'ESvil#
+national	n'ES&nal#
+international	i~Nter#n'ES&nal#
 necandi		$2
 nécessaire	nesEs'ER#y
 nègre		n'Eg*y
@@ -6156,6 +6179,7 @@ owner		'oUn3#r#
 oxford		oksf'Or#d#
 pack		p'EkI/
 package		p'EkyZ
+pacific		$2
 paddock		_^_EN
 paella		pa'el^&
 page		p'eIZ
@@ -6210,6 +6234,7 @@ pastrami	_^_EN
 patch		p'EtS
 patchwork	p'EtSw,or#k
 pathé		pa#t'e
+pâtisserie	p,at#iseR#'i
 patronnesse	_^_FR
 pattern		_^_EN
 ?1 pause	p'au:z
@@ -6258,6 +6283,7 @@ pianoforte	pjanof'O*te
 picardan	_^_FR
 pickles		$1
 pickup		pik'&p
+picture		p'iktS&r
 pidgin		p'idZiN
 (pièce de résistance)	_^_FR
 (pied de poule)	_^_FR
@@ -6267,6 +6293,7 @@ pink		p'iNk
 pinscher	p'iNS3#r#
 pinup		pin'&p
 pipeline	paIpyl'aIny
+piper		p'aIp3#r#
 pivot		piv'o $only
 pitcairn	pitk'Ern
 pitch		_^_EN
@@ -6319,6 +6346,7 @@ popup		p,Op||'&p
 portfolio	p,o#r#t#f'OljU
 porsche		p'O*Sy
 portland	p'Ortl&Nd
+portrait	p'OrtreIt
 portoro		po*t'o*o
 poseur		_^_FR
 position	poz'iS&~N
@@ -6413,6 +6441,7 @@ quizzes		kw'izys#
 quorum		$1 $alt
 quo		kw'O $only
 (quo vadis)	kw,O||v'adis#
+qwerty		$alt
 (rabat joie)	R#ab'a||Zu'a
 raccord		_^_EN
 racing		_^_EN
@@ -6703,7 +6732,8 @@ shop		S'OpI/
 shopper		S'Op3#r#
 shopping	S'Opi~N
 short		S'Or#t#
-shortline	S'Or#t#l'aIn
+shortcut	S,Or#t#k'&t
+shortline	S,Or#t#l'aIny
 shot		S'Ot#
 shoot		S'ut#
 shooter		S'ut3#r#
@@ -6824,6 +6854,7 @@ speech		sp'i:tS
 speed		sp,id#
 speedrun	sp,idR#'&~N
 spiegel		s#p'i:gel#
+spiel		s#p'i:l
 spillover	sp,il'oUv3#r#
 spiritus	$1
 sponsor		sp'oNsor#
@@ -7085,6 +7116,7 @@ tournure	_^_FR
 tourette	tuR#'Et
 (tout court)	tu||k'ur#
 tower		t'aU3#r#
+town		t'aUN
 track		tr'Ek
 tracker		tr'Ek3#r#
 tracking	tr'Eki~N
@@ -7110,9 +7142,13 @@ trap		tr'Ep $only
 trash		tr'ES
 trattoria	t*at:o*'ia
 travel		tr'Evel#
-travelling	tr'EveliN
+traveler	tr'Evel3#r#
+traveling	tr'Eveli~N
+trebuchet	t*ebuS'e
 treedozer	trid'oUz3#r#
-trekking	tr'EkiN
+trek		tr'Ek
+trekker		tr'Ek3#r#
+trekking	tr'Eki~N
 tremolo		t*'emolo
 trend		t*'eNd#
 trial		tr'aIal#
@@ -7124,6 +7160,7 @@ triple		tr'ipol#
 tripoli		t*'ipoli
 trolley		tr'Oli
 trondheim	trondém $text
+trooper		tr'up3#r#
 trottoir	_^_FR
 trouble		tr'Obol#
 troubleshoot	tr,Obol#S'ut#
@@ -7166,6 +7203,7 @@ underwriting	,&Nder'aItiN
 unlimited	&Nl'imited#
 unicode		,unik'oUd#
 union		j'unioN $only
+unit		j'unit#
 united		j,un'aIted#
 university	j,univ'ersIty
 unplugged	,&~Npl'&ged#
@@ -7330,6 +7368,7 @@ whig		w'yg
 while		w'aIly
 whiskey		w'iski
 whisky		w'iski
+whisper		w'isp3#r#
 white		w'aIt#
 whitelist	w,aIt#l'ist#
 who		h'u $only
@@ -7348,6 +7387,7 @@ wikipedia	w,ikip'Ed#j&
 wikimedia	w,ikim'id#j&
 wikicommon	w,ikik'omo~N
 wisconsin	w,isk'o~Nsi~N
+wise		w'aIzy
 woke		w'oUkI/
 wombat		w'oNbat#
 wood		w'ud#
@@ -7547,7 +7587,9 @@ itunes		,aIt'unys
 (i tunes)	,aIt'unys
 ?1 jaws		dZ'au:z
 jetbrains	Z,Etb'*eINs#
+kaggle		k'Egol#
 kali		$1
+keepass		kip'as#
 kindle		k'iNdol#
 konami		$2
 kotlin		$1 $alt
@@ -7715,6 +7757,7 @@ xbox		,Eksb'Oks
 xeon		z'io~N
 xiaomi		S'awmi
 yamaha		j,&m'ah&
+yaris		$1 $only
 youtube		j,ut'uby
 youtuber	j,ut'ub3#r#
 zeiss		z'aIs
@@ -7844,7 +7887,7 @@ charlton	S'arlI/to~N
 chesterton	$1 $alt
 chopin		Sop&N
 christie	k*'is#t#i
-chuck		S'&k
+chuck		tS'&k
 clapton		kl'Epto~N
 claude		kl'od#y
 claudel		klod'El#
@@ -8709,7 +8752,7 @@ cesare		césare $text
 chalamet	S,al&~m'e $only
 chalhoub	Sal#h'ub
 chambers	S'eNbers
-chapman		S'apm&~N
+chapman		S'Epm&~N
 charley		S'arleI
 cheryl		S'Eril#
 charlotte	$alt
@@ -8731,6 +8774,7 @@ cleiton		kl'eIto~N
 gleiton		gl'eIto~N
 clément		klem'&~ $only
 clement		kl'eme~Nt#
+clemerson	$1 $alt
 cleverson	$1 $alt
 clifford	kl'iford#
 clive		kl'aIvy
@@ -8817,6 +8861,7 @@ edward		'Edward#
 édouard		,edw'ar#d#
 edwin		'Edwi~N
 eisenberg	aIze~Nb'Er#g
+eisenkot	aIze~N'kOt
 eisner		'aIzn3#r#
 electra		$alt
 elbert		'El#bert
@@ -9321,7 +9366,6 @@ phillip		$1
 phoebe		f'ibi
 pike		p'aIk
 piovani		$3
-piper		p'iper# $only
 pelosi		$2 $alt
 poloni		$2 $only
 portman		$1 $alt
@@ -9349,6 +9393,7 @@ richie		r'itSi
 rickey		r'ikeI
 ridley		r'idleI
 riley		r'aIleI
+ricupero	R#,ik'upe*U
 rinaldi		$2
 ripley		r'ipleI
 rivera		$alt
@@ -9510,6 +9555,7 @@ tralli		$1
 tracey		tr'eIseI
 tracy		tr'eIsy
 tracie		tr'eIsy
+travaglia	t*,av'al^&
 travis		tr'Evis
 trevis		tr'Evis
 trenton		$1
@@ -9834,6 +9880,7 @@ goncalves	golçalves $text
 grazi		g*'azi $only
 gregoria	gregória $text
 gregorio	gregório $text
+guimaraes	guimarães $text
 hamilton	hamílton $text
 haroldo		$alt2
 helder		hélder $text
@@ -9962,6 +10009,7 @@ luisa		luísa $text
 luis		luís $text
 luiza		luísa $text
 lupercio	lupércio $text
+magalhaes	magalhães $text
 magnolia	magnólia $text
 maicon		máicon $text
 maira		maíra $text
@@ -10092,6 +10140,7 @@ sylvia		sílvia $text
 silvio		sílvio $text
 simao		simão $text
 simeao		simeão $text
+simoes		simões $text
 simplicio	simplício $text
 sinesio		sinésio $text
 synesio		sinésio $text
@@ -10163,6 +10212,7 @@ vivian		vívian $text
 vladia		vládia $text
 waldemar	valdemar $text
 waldo		valdo $text
+waldemir	valdemir $text
 waldir		valdir $text
 walfredo	valfredo $text
 walter		válter $text
@@ -10179,6 +10229,12 @@ weslei		wéslei $text
 wesley		wéslei $text
 welma		velma $text
 wilma		vilma $text
+wlad		vlad $text
+wládia		vládia $text
+wladia		vládia $text
+wladimir	vladimir $text
+wládson		vládson $text
+wladson		vládson $text
 yuri		iúri $text
 zaira		zaíra $text
 zelia		zélia $text
