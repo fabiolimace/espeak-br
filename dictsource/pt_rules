@@ -478,17 +478,17 @@ ũ	ũ	// u + U+0303 = U+0169
         em (p      e~N
         en (C      e~N
 
-?2   C) em (bY_    eIN
-?2   C) em (pY_    eIN
-?2   C) en (BY_    eIN
+?2      em (bY     eIN
+?2      em (pY     eIN
+?2      en (BY     eIN
 
-?2   C) em (blY_   eIN
-?2   C) em (plY_   eIN
-?2   C) en (BlY_   eIN
+?2      em (blY    eIN
+?2      em (plY    eIN
+?2      en (BlY    eIN
 
-?2   C) em (brY_   eIN
-?2   C) em (prY_   eIN
-?2   C) en (BrY_   eIN
+?2      em (brY    eIN
+?2      em (prY    eIN
+?2      en (BrY    eIN
 
 ?4      em (b      e~
 ?4      em (p      e~
