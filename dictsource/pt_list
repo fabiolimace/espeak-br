@@ -4769,16 +4769,14 @@ amvox		&~Nv'Oks
 android		&~Nd*'Oid#
 anki		$1
 antarctica	&~Nt'ar#t#Ik&
-antigravity	$3
 anthropic	&~Nt*'Opik
-apple		'Epol#
+antigravity	$3
 (app image)	EpI/||'im&dZI/
+apple		'Epol#
 asus		$1
 atari		$2
 atlassian	$2
 audacity	$2
-diesel		d#'izel#
-wget		d,abljU||g'Et#
 audi		$1
 audible		'aUd#ibol#
 badoo		ba#d'u
@@ -4791,9 +4789,9 @@ bluetooth	blut'uT
 (blu ray)	bl,u||r'eI
 boeing		b'Oi~Ng
 bohemia		$2
-bootstrap	b,ut|st*'EpI/
 bootcamp	b,ut#||k'&~NpI/
 bootleg		b,ut#||l'EgI/
+bootstrap	b,ut|st*'EpI/
 brahma		b*'&m&
 braskem		$2
 brastemp	b*a#s#t'e~NpI/
@@ -4803,15 +4801,15 @@ budweiser	b&dv'aIz3#r#
 bunge		b'u~Nge
 burger		b'ur#g3#r#
 byd		b,iw,aId'i
-(c & a)		se||i||'a
 caloi		$alt $only
 campari		$2
 capcom		k'apko~N
 carrefour	kaR#ef'ur#
+(c & a)		se||i||'a
 casio		k'asjU
 chery		S'Eri
-chevrolet	S,ev*ol'E
 chevette	$alt
+chevrolet	S,ev*ol'E
 chmod		s,eag'a||m'Od#I/
 chown		s,eag'a||'oUN
 ?1 chrome	k*'oUm
@@ -4826,14 +4824,16 @@ corsair		kor#s'Er#
 cremer		k*'em3#r#
 curl		k'&:l/2
 debian		d'Ebj&~N
+deepseek	dZ,ips'ik
 deezer		d#'iz3#r#
 dell		d'El#
 delphi		d'El#fi
-deepseek	dZ,ips'ik
+diesel		d#'izel#
 docker		d'Ok3#r#
+donaduzzi	$2
 d'or		d'Or#
-dosvox		d,os#v'Oks
 (dos vox)	d,os#||v'Oks
+dosvox		d,os#v'Oks
 dropbox		d*,OpI/b'Oks
 duster		d'&st3#r#
 edifier		ed#if'aI3#r#
@@ -4847,30 +4847,30 @@ enel		$1 $only
 ?2 (e-mail)	im'eIU
 embraer		$alt
 eos		$alt $only
+esim		es'i~N
+espeakedit	isp,ik||Ed#'it#
+espeak		isp'ik
 ?1 excel	,Eks'El
 ?2 excel	,eks'EU
 ?1 express	,Ekspr'Es
-esim		es'i~N
-espeak		isp'ik
-espeakedit	isp,ik||Ed#'it#
 facebook	f,eIsI/b'ukI/
 fedora		fed'O*&
 ferrari		$2
 fiat		f'i&t#I/
 firefox		f,aI*yf'Oks
-fortnite	f,Ortn'aIt#
-flatpak		fl,Et#||p'EkI/
 flathub		fl,Et#||h'&bI/
+flatpak		fl,Et#||p'EkI/
+fortnite	f,Ortn'aIt#
 ?1 front	fr'oNt
 fujitsu		$2
 gemini		Zemin'aI
-gnome		gI/n'omy
 gillette	$alt
 git		g'it#I/ $only
-github		g,ith'&bI/
 (git hub)	g,ith'&bI/
+github		g,ith'&bI/
 ?1 gmail	g,em'eIl
 ?2 gmail	Z,em'eIU
+gnome		gI/n'omy
 ?1 google	g'u:g&l
 ?2 google	g'u:gow
 gradle		gr'eIdol#
@@ -4884,67 +4884,65 @@ hapvida		,apiv'id&
 heineken	h'aInek,eN
 heinz		h'aINs
 hilux		h,aIl'uks
-hitachi		hit'aSi
 hisense		haIs'e~Nsy
+hitachi		hit'aSi
 honda		h'oNd&
 ?1 hotmail	h,Ot#m'eIl
 ?2 hotmail	h,Ot#m'eIU
 houaiss		,u'aIs#
-hyundai		hj,u~Nd'aI
-(hugging face)	h,&gi~Nf'eIsI/
 huawei		hu'awej
+(hugging face)	h,&gi~Nf'eIsI/
+hyundai		hj,u~Nd'aI
 ibis		'ibis#
-ifood		,aIf'Ud#
+(i cloud)	,aIkl'aUd
+icloud		,aIkl'aUd
 (i food)	,aIf'Ud#
+ifood		,aIf'Ud#
 infraero	,i~Nf*a'E*U
 instagram	,i~Ns#tag*'&~N
 intelbras	intelbrás $text
 intellij	,i~Nt'Eli||dZ'ej
-icloud		,aIkl'aUd
-(i cloud)	,aIkl'aUd
-iphone		,aIf'ony
-(i phone)	,aIf'ony
-ipod		,aIp'Od#
-(i pod)		,aIp'Od#
-ipad		,aIp'Ed#
 (i pad)		,aIp'Ed#
-itunes		,aIt'unys
+ipad		,aIp'Ed#
+(i phone)	,aIf'ony
+iphone		,aIf'ony
+(i pod)		,aIp'Od#
+ipod		,aIp'Od#
 (i tunes)	,aIt'unys
+itunes		,aIt'unys
 ?1 jaws		dZ'au:z
-jetbrains	Z,Etb'*eINs#
+jetbrains	dZ,Etb'*eINs#
 kaggle		k'Egol#
 kali		$1
 keepass		kip'as#
 kindle		k'iNdol#
 konami		$2
 kotlin		$1 $alt
+lamborghini	l,&~Nbor#g'ini
 latam		latan $text
+(la te x)	la#t'Eks
+(le figaro)	le||figa#R#o
 (le monde)	l,e||m'o~Nd#y
 lenoxx		len'Oks
+(libre office)	l'ib*y||'Ofisy
+libreoffice	l'ib*y||'Ofisy
 (linked in)	li~Nked#||i~N
+?1 linux	l,in'uks
+?2 linux	l'inUks
 loggi		$1 $alt
 logitech	l,oZit'EkI/
 longman		$1 $only
-namco		n'&~NkU
-nike		n'aIk
-lamborghini	l,&~Nbor#g'ini
-(la te x)	la#t'Eks
-(le figaro)	le||figa#R#o
-libreoffice	l'ib*y||'Ofisy
-(libre office)	l'ib*y||'Ofisy
-?1 linux	l,in'uks
-?2 linux	l'inUks
 (los angeles times)	l,oz||'&~NZelys#||t'aImys
-mac		m'Ek $only
 mach		m'ak $only
-mecdaisy	m,EkI/d'eIzi
+mac		m'Ek $only
 maggi		$1 $alt
-mcdonald	m,Ek||d'onal#d
-(mc donald)	m,Ek||d'onal#d
-(mc donald's)	m,Ek||d'onal#ds#
 marvel		$1
 maven		m'eIveIN
 mbrola		,emy||b*'Ol&
+(mc donald)	m,Ek||d'onal#d
+mcdonald	m,Ek||d'onal#d
+(mc donald's)	m,Ek||d'onal#ds#
+mecdaisy	m,EkI/d'eIzi
 ?1 media	m'Ed,i& $noun
 ?2 media	m'idZj& $noun
 (media player)	m,id#j&||pl'eI3#r#
@@ -4959,20 +4957,21 @@ microsystem	m,ik*o#s'is#teIN
 midea		$alt
 mitsubishi	$3
 mobi		$1 $alt
+mobylette	$alt
 moodle		m'udol#
+moovit		m'uvit#
 mounjaro	moUNZ'arU
 movie		m'uvi
-mobylette	$alt
-moovit		m'uvit#
 multilaser	m,ul#t#il'eIz3#r#
-?1 nero		n'E*u
+namco		n'&~NkU
 nestlé		nes#tl'e
 netbeans	n,Et||b'i~Ns#
 netflix		n,Etfl'iks
 netshoes	n,Et||S'u:s#
 (new york times)	n'iw||j'Ork||t'aImys
-?2 netbook	nEtb'uk
-?2 notebook	noUtb'uk
+netbook		nEtb'uk
+nike		n'aIk
+notebook	noUtb'uk
 netscape	n,Etsk'eIpy
 nokia		n'Okj&
 notepad		noUt#||p'Ed#
@@ -4982,31 +4981,33 @@ nvidia		eny||v'id#j&
 ?2 office	'Ofisy
 (one note)	w'oN||n'oUt#
 onix		$1 $alt2
-openai		,opeIN||,eI'aI
 (open ai)	,opeIN||,eI'aI
-openoffice	'opeIN||'Ofisy
+openai		,opeIN||,eI'aI
+opencode	'opeIN||k'oUd#
 (open office)	'opeIN||'Ofisy
+openoffice	'opeIN||'Ofisy
+opensuse	,opeINs'uzy
 oracle		'Or#akol#
 oster		'Os#ter#
 ?1 outlook	'autl'uk
 ?2 outlook	,aUtl'uk
 pacman		p'Ekm&~N
 ?1 paint	p'aint
+panasonic	p,&nas'onik
 paypal		p,eIp'al#
-(power bi)	p'aU3#r#||b,i'aI
-(p & g)		pe||i||Z'e
 pentium		p'e~Nt#iu~N
 pepsi		p'Epsi
 perplexity	$2 $alt
 petrobras	petrobrás $text
 peugeot		peZ'o
 pfizer		f'aIz3#r#
+(p & g)		pe||i||Z'e
 picpay		pikp'eI
-playstation	pleI||st'eIS&~N
 (play station)	pleI||st'eIS&~N
+playstation	pleI||st'eIS&~N
 porsche		p'O*Sy
+(power bi)	p'aU3#r#||b,i'aI
 prati		$1
-donaduzzi	$2
 publisher	p'&bliS3#r#
 publishing	p'&bliSi~N
 qualcomm	kw'al#ko~N
@@ -5016,909 +5017,865 @@ renault		R#en'o
 renner		$1
 riachuelo	$alt2
 rsync		'Exy||s'i~NkI/
-ryzen		R#'aIz,eN
+ryzen		R#'aIzeIN
 santander	$alt
-setup		s,Et'&p
-shell		S'El#
+?1 sapi		sap'i
+?2 sapi		s'api
 schin		sk'iN
+shell		S'El#
 sicredi		$2 $alt
 siemens		s'imeINs
 skol		s#k'Ol#
 ?1 skype	sk'aip
 ?2 skype	sk'aIpI/
 slackware	sl'akw,Er
-snap		zn'EpI/
 snapchat	znEpS'Et#
 snapdragon	znEpdr'Ego~N
+snap		zn'EpI/
 society		sos'aIt#y
 solaris		s,o#l'a*is#
 soundcloud	s,aUNd#||kl'aUd#
-spacex		speIs'Eks
 (space x)	speIs'Eks
+spacex		speIs'Eks
 spoleto		$alt2
 spotify		sp,Ot#yf'aI
 starbucks	st,arb'&ks
-(stella artois)	s#t'El&||ar#tu'a
-subreddit	s,ubI/R#'Ed#it#
-suse		s'uzy
-systemd		system d $text
-opensuse	,ope~Ns'uzy
 start		st'ar#t#
 steam		st'i~N
+(stella artois)	s#t'El&||ar#tu'a
+subreddit	s,ubI/R#'Ed#it#
 subway		subw'eI
+suse		s'uzy
+systemd		system d $text
 telegram	t'Eleg*&~N
+thinkpad	T,iNkp'Ed#
+thunderbird	t,&~Nder#b'&r#d#
+thunderbolt	t,&~Nder#b'ol#t#
+thunder		t'&~Nder#
+(tik toker)	t#,ik||t'Ok3#r#
+(tik tok)	t#,ik||t'Ok
 tinder		t#'iNd3#r#
 todynho		t,Od#'i~n^U
 topper		t'Op3#r#
 totvs		t'OtUs#
-thinkpad	T,iNkp'Ed#
-thunder		t'&~Nder#
-thunderbird	t,&~Nder#b'&r#d#
-thunderbolt	t,&~Nder#b'ol#t#
 tupperware	t,ap&w'Er
-twitter		tw'it3#r#
 twitch		tw'itS
+twitter		tw'it3#r#
 typescript	t,aIpI/sk*'ipI/t#
-uber		'uber#
 (uber eats)	,uber#||'i:t|s#
-unilever	$3 $alt
-ubuntu		$2
-vscode		v,e'Esy||k'oUd#
-xubuntu		$2
-xubuntu		$2
+uber		'uber#
 ubisoft		,ubis'Oft#
+ubuntu		$2
 udemy		j'udemi
 unboxing	,&~Nb'OksiN
+unilever	$3 $alt
 unimed		,unim'Ed#I/
 ?1 unix		,u:n'iks
 ?2 unix		j'uniks
 (usa today)	j,u,Es'eI||t&d'ej
 volkswagen	fol#ksv'ageIN
+volp		vol#pI/
+vscode		v,e'Esy||k'oUd#
 walita		val'it&
 wap		v'apI/
 waze		w'eIzy
-wii		w'i:
-wireshark	w,aIr#yS'ar#k
-volp		vol#pI/
-whatsapp	w,atz'apI/
 (whats app)	w,atz'apI/
+whatsapp	w,atz'apI/
+wii		w'i:
 ?1 window	w'iNd'ou
 ?2 window	w'iNdoU
+wget		d,abljU||g'Et#
+(wi-fi)		w,aIf'aI
+wifi		w,aIf'aI
+wikicommon	w,ikik'omo~N
+wikimedia	w,ikim'id#j&
+wikipedia	w,ikip'Ed#j&
+wireshark	w,aIr#yS'ar#k
+wlan		d,abljU||l'&~N
 xbox		,Eksb'Oks
 xeon		z'io~N
 xiaomi		S'awmi
+xubuntu		$2
+xubuntu		$2
+?1 yahoo	'i,ah'u
+?2 yahoo	iah'u
 yamaha		j,&m'ah&
 yaris		$1 $only
 youtube		j,ut'uby
 youtuber	j,ut'ub3#r#
 zeiss		z'aIs
 zeneca		z'enek&
-panasonic	p,&nas'onik
-pokémon		pokem'o~N
-?1 sapi		s,ap'i
-?2 sapi		$1
-(tik tok)	t#,ik||t'Ok
-(tik toker)	t#,ik||t'Ok3#r#
-wifi		w,aIf'aI
-(wi-fi)		w,aIf'aI
-wlan		d,abljU||l'&~N
-wikipedia	w,ikip'Ed#j&
-wikimedia	w,ikim'id#j&
-wikicommon	w,ikik'omo~N
-?1 yahoo	'i,ah'u
-?2 yahoo	iah'u
 
 
-// block of historical and famous names
-adam		'ad&~N
-addam		'ad&~N
-(afonso iii)	afonso terceiro $text
-(afonso v)	afonso quinto $text
-alanis		$2
-alckmin		'al#kmi~N
-(alexandre ii)	alexandre segundo $text
-(alexandre vi)	alexandre sexto $text
-alighieri	aligi'E*i
+// block of actor names
 (al pacino)	Al#||patS'inU
-ariès		aR#j'Es
-albinoni	Al#bin'o#ni
-algazali	al#ga#z'ali
-allegri		al'Eg*i
-altman		'al#tm&~N
-alzheimer	aUz'aImEr
-annie		'&ni
-apollinaire	apolin'Er#
-arendt		'a*eNt#
-armstrong	'armI/st*o~Ng
-artaxerxes	,a#r#ta#S'Er#Sys#
-artemis		$1
-asperger	$1
 astaire		ast'Er#
-atkins		'EtkiNs
-austen		$1
-babbage		b'ab&Z
-bach		bah $only
-bach		bak $stem
-baggio		$1
-baldwin		$1
-barber		b'ar#b3#r#
 bardot		bar#d'o $only
-baresi		$2 $alt
-barrichello	baR#ik'ElU
-batman		b'atm&~N
-bauman		b'aUm&~N
-baumann		b'aUm&~N
-baudelaire	bodel'Er#
-beauvoir	bovw'ar#
-beccaria	$2
-beckenbauer	$3
-beckham		b'Ekh&~N
-belchior	bel#kj'Or#
-bell		b'El#
-bentham		b'e~NT&~N
-beethoven	bet'oveIN
-bergkamp	$1 $alt
-bergman		$1 $alt
-bergoglio	ber#g'Oljo
-berlioz		bEr#lj'os#
-berners		$1 $alt
-bernhard	bern'ard#
-bernoulli	b,er#nul'i
-bertolucci	b,er#tol'utSi
-bayes		b'eIs#
-beyoncé		bioNs'e
-biden		b'aIdeIN
-bieber		b'ib3#r#
-billie		b'ili
-bizet		biz'e $only
-björk		bi'Or#k
-blair		bl'Er#
-blake		bl'eIk
-bobbio		b'Obio
-boccaccio	bok'atSjo
-bocelli		botS'Eli
-boff		$alt
-(bon jovi)	boN||Z'Ovi
-bosch		b'OS
-botticelli	bot#itS'ElI
-bohr 		bOr#
-boole		b'uly
-bossuet		bosw'E $only
-boucher		buS'er#
-boulez		bul'e $only
-bourdieu	bur#dj'e
-boutroux	but*u $only
-bovary		bovaR#'i
-bowie		b'owi
-brad		b*Ed#
-bradbury	b*,Ed#b'&ri
-brahms		b*'&ms
-braudel		b*od'El#
-braxton		b*'Eksto~N
-brecheret	b*eSe*'e $only
-brecht		b*ESt#
-breyner		b*'aIner#
-brontë		b*oNt'e
-bruegel		b*'ugel#
-brueghel	b*'ugel#
-brutus		$1
-bündchen	b'iNSeIN
-burnham		b'&rn|&~N
-burton		b'&r#to~N
-byron		b'aI*o~N
-caccini		k,as'ini
-calligaris	$3
-cameron		k'emero~N
-capelier	kapelj'e
-caravaggio	$3
-carey		k'EreI
-(carlos ii)	carlos segundo $text
-(carlos iv)	carlos quarto $text
-carpenter	$1
-carrol		k'Erol#
-carroll		k'Erol#
-casement	k'eIzyme~Nt
-cassirer	kas'i:R#er#
 caprio		$1
-carter		$1
-caymmi		ka'imi
-céline		$2
-chandler	S'eNdl3#r#
-chamberlain	S,&~Nbe*l'eIN
-chambers	S,&~Nbers
 chaplin		S'apliN
-charlemagne	S,a*lem'&n^y
-charlie		S'arli
-charlton	S'arlI/to~N
-chesterton	$1 $alt
-chopin		Sop&N
-christie	k*'is#t#i
-chuck		tS'&k
-clapton		kl'Epto~N
-claude		kl'od#y
-claudel		klod'El#
-clausewitz	klauzevits $text
-clemenceau	klem&~s'o
-clinton		$1
 clooney		kl'uneI
-cobain		koUb'eIN
-colbert		$1
-colin		$1 $alt
-collin		$1 $alt
-collor		$1 $alt
-comte		k'o~Nt#y
-conan		$1
 connelly	$1
 connery		$1
-conner		$1
-connor		$1
-conrad		$1
-cooper		k'up3#r#
-corneille	kor#n'Ej
-cornelius	kor#n'EliUs#
-cortés		k,or#t'es#
-copperfield	k,oper#f'il#d#
-cory		k'Ori
 crawford	$1
 crews		kr'us
-cromwell	$1
 cruise		k*'uIzy
-curie		kuR#'i
 cusack		$1
-cyndi		$1
-cyrus		s'aIr&s
-d'alembert	d,al&~b'Er# $only
-dalton		d'al#to~N
-dantzig		d'&~Nt|zig
-?1 darwin	d'arwiN
-?2 darwin	d'arviN
-(da vinci)	da||v'iNtSi
-davis		d'eIvys
-dawkins		d'OwkiNs#
-deadpool	dEd#p'ul#
-dean		d'iN
-debussy		$3
-defoe		def'oU
-delacroix	delak*w'a
-lacroix		lak*w'a
-croix		k*w'a
-deleuze		del'uzy
-dembélé		de~Nbel'e
-dennett		$1
 denzel		$1
 depp		$alt
-derrida		deR#id'a
-descartes	dek'ar#t#
-d'eu		deu $text
-dickens		d#'ikeINs
-dickinson	$1
-diderot		d#ideR#'o $only
-dijk		d'EIk
-dijkstra	d'EIkst*&
-dilthey		d#'il#teI
-disney		d#'is#neI
 downey		d'aUneI
-doyle		d'OIly
-dreyfus		$1
-drucker		d*'&k3#r#
-dunant		dun'&~ $only
-durkheim	dur#kI/h'aIN
-dvorak		dI/v'O*ak  // keyboark layout
-dvořák		dI/v'orZak // Czech composer
-dworkin		dw'or#ki~N
-dylan		d#'il&~N
-eastman		'istm,&N
 eastwood	'istwud#
-eça		$alt
+fischer		$1
+fishburne	f,iSb'&rn
+freeman		f*'im&~N
+gable		g'eIbol#
+gosling		$1 $alt
+guarnieri	$3 $alt
+hackman		h'Ekm&n
+hayworth	h'ejworT
+hepburn		h'EpIb&rn
+heston		h'Esto~N
+johansson	i,oh'&~Nso~N
+keanu		ki'&nU
+keaton		k'ito~N
+ledger		l'EdZ3#r#
+loren		l'Or,eN
+lundgren	l'&Ndgr,eN
+malkovich	$1
+marilyn		m'EriliN
+minnelli	min'Eli
+monroe		m'oNrow
+moore		m'ur#
+morgan		m'Org&~N
+murphy		m'&r#fi
+murray		m'&reI
+neeson		n'iso~N
+newman		n'iUm,&N
+nicholson	n'ikol#so~N
+norris		n'Oris
+pickford	$1
+pierce		p'i:rs
+poitier		pwati'er#
+reeve		r'ivy
+schwarzenegger	Swarzyn'Eg3#r#
+seinfeld	s'aINfEl#d
+spacey		sp'eIsi
+sylvester	$2 $alt
+wayne		w'eIny
+willis		$1
+woody		w'ud#i
+
+
+// block of artist names
+botticelli	bot#itS'ElI
+boucher		buS'er#
+brecheret	b*eSe*'e $only
+bruegel		b*'ugel#
+brueghel	b*'ugel#
+caravaggio	$3
+corbusier	kOr#buzij'e
+(da vinci)	da||v'iNtSi
+delacroix	delak*w'a
 eckhout		'EkhOt
-eddie		'Ed#i
-edison		'Ed#iso~N
+gauguin		gog'&~ $only
+gerchman	g'Er#SI/m,&N
+gogh		$alt
+guignard	g,in^'aR#d
+hopper		h'Op3#r#
+krajcberg	k*'aIZb,Er#g
+michelangelo	mikel'&~NZelU
+monet		mon'e $only
+munch		m'uNk
+niemeyer	n,iem'aIer#
+pollock		$1 $alt
+portinari	$3
+rembrandt	R#eNb*&~Nt#
+renoir		R#e~nu'ar#
+rihanna		R#i'&n&
+rodin		R#od'&~
+rossini		R#os'ini
+rugendas	R#ug'end&s#
+ruskin		R#'&skiN
+sanzio		$1
+turner		t'&rn3#r#
+uccello		utS'ElU
+vasari		va#z'a*i
+vinci		v'iNsi
+volpi		$1
+warhol		w'OrhOl#
+
+
+// block of economist names
+friedman	f*'idm&~N
+fukuyama	f,ukuj'&~m&
+malthus		m'al#tus#
+marshall	m'ar#Sal#
+pareto		$alt2
+piketty		$1
+sowell		s'oUEl#
+
+
+// block of history names
+(afonso iii)	afonso terceiro $text
+(alexandre ii)	alexandre segundo $text
+(alexandre vi)	alexandre sexto $text
+artaxerxes	,a#r#ta#S'Er#Sys#
+brutus		$1
+(carlos ii)	carlos segundo $text
+(carlos iv)	carlos quarto $text
+chamberlain	S,&~Nbe*l'eIN
+charlemagne	S,a*lem'&n^y
+churchill	S'&r#SIl#
+clausewitz	klauzevits $text
+clemenceau	klem&~s'o
+cortés		k,or#t'es#
+cromwell	$1
+d'eu		deu $text
 eichmann	'aISm&~N
-eilish		'EliS
-einstein	'aINs#t,aIN
 eisenhower	,aIzeNh'aU3#r#
-eller		$1 $alt
-elvis		'El#vis
-eminem		$1
-epicteto	,epit'etU
-ernaux		ER#n'o $only
-exupéry		ezupeR#'i
-fahrenheit	f,a*eNh'aIt#
-faulkner	f'Ol#kn3#r#
 falkenhayn	f'al#keNh,aIN
-fauré		foR#'e
-(filipe ii)	filipe segundo $text
-(filipe iv)	filipe quarto $text
-fellini		fel'ini
 (fernando ii)	fernando segundo $text
 (fernando vii)	fernando sétimo $text
-fermat		fer#m'a $only
-fermi		$1 $alt $only
-feuerbach	f'OI3#r#b,ah
-feynman		f'aINm&~N
-fibonacci	fibon'atSi
-fiji		$1
-fincher		$1
-fishburne	f,iSb'&rn
-fisher		$1
-fischer		$1
-fittipaldi	$3
-fitzgerald	fit|s#dZ'E*al#d#
-flaubert	flob'Er# $only
-fleming		fl'em,iN
-fontaine	fo~t'eIN
-ford		fOr#d#
-foucault	fuk'o $only
-fourier		fuR#j'e $only
-frankenstein	f*,&NkeNs#t'aIN
-frankie		franky $text
-frankl		f*'&Nkel
-freddie		f*'Ed#i
-freeman		f*'im&~N
-freud		f*'OId#
-friedman	f*'idm&~N
-friedrich	f*'id*iS
-fujimori	$3
-fukuyama	f,ukuj'&~m&
-gable		g'eIbol#
-gadamer		$1
-gainsbourg	g&~zb'ur#g
+(filipe ii)	filipe segundo $text
+(filipe iv)	filipe quarto $text
 gandhi		g'&~Nd#i
-garfunkel	g'arf&~Nkel#
-gauchet		goS'E $only
-goleman		g'ol#m&~N
-galois		galw'a $only
-garner		$1
-gardner		$1
 garibaldi	$3
-garrett		gaR#'Et#
-gates		g'eIt|s
-gauguin		gog'&~ $only
 gaulle		g'oly $only
-gauss		g'aUs
-gayer		g'ajer#
 geisel		g'aIzEl#
-gengis		Z'e~NZis#
 genghis		Z'e~NZis#
-gerchman	g'Er#SI/m,&N
-gessinger	g'EsiNger#
-ghazali		ga#z'ali
-gibbon		g'ibo~N
-gilgamesh	$alt
-gilliam		g'ili,&N
-ginzburg	g'i~Nzbur#g
-giorgi		$2 $alt $only
-gladwell	gl'adwEl#
-godwin		g'Odwi~N
-goodwin		g'udwi~N
-gnattali	nj'atali
-godard		god'ar# $only
+gengis		Z'e~NZis#
 goebbels	g'obel#s#
-goeldi		g'el#d#i
-goethe		g'ete
-gogh		$alt
-gorki		g'Or#ki
-gosling		$1 $alt
-gottfried	g'Otf*i:t
-gottlieb	g'Otli:b
 goulart		gul'ar#t $only
-grace		g*'eIsy
-gracie		g*'eIsi
-graham		gr'eI,&N
-gramsci		g*'&~NSi
-gresham		gr'ES,&N
-guénon		gen'o~
-guliver		g'uliv3#r#
-gulliver	g'uliv3#r#
-guarnieri	$3 $alt
-guignard	g,in^'aR#d
-gulbenkian	$2
-gounod		gun'od
-gunkel		g'u~Nkel#
-haaland		h'al&~N
-habermas	h'aber#m&s#
-hackman		h'Ekm&n
-hagi		h'adZi $only
-haidt		h'aIt#
-halley		h'aleI
-hamlet		h'&mlet
 hamurabi	$3
-handel		h'eNdel#
-händel		h'eNdel#
-hank		heNk
-hanover		han'over#
-hansen		h'&Ns,eN
-hanson		h'eNso~N
-hardy		har#d'i
-harper		h'ar#p3#r#
-harris		h'Eris
-harrison	h'Eriso~N
-harvey		h'ar#veI
-hawking		h'OkiN
-hawthorne	h'OwT,orn
-haydée		,aId'e
-hayworth	h'ejworT
-heath		h'ET
-hegel		h'egel#
-heidegger	h'aIdeg3#r#
-heisenberg	h'aIzeNberg
-heller		h'Eler#
-hemingway	h'EmiN,weI
-endrick		'eNd*iky
-hendrix		h'eNdriks
-hendrick	h'eNdrik
 (henrique ii)	henrique segundo $text
 (henrique iv)	henrique quarto $text
 (henrique viii)	henrique oitavo $text
-(he man)	h,im'eIN
-hepburn		h'EpIb&rn
-herschel	h'Er#Sel#
-herzl		h'Er#t|sel#
-hesse		h'Esy
-heston		h'Esto~N
-higgs		h'igs
 higgins		h'igiNs
-hilbert		h'il#ber#t#
 hindenburg	h,iNdeNb'ur#g
-hirszman	h'izm,&N
 hitler		h'itler#
-hitchcock	hitSI/k'Ok
-hitchens	h'itSeINs
-?2 hobbes	h'Obys#
-hobsbawm	h'ObI/sbo~N
-holmes		h'oUmys
-homer		h'oUmer#
-hooke		h'uky
-hopper		h'Op3#r#
-horkheimer	h,Ork'haIm3#r#
-houdini		hud#'ini
 howe		h'aw
-hubble		h'&bol#
-hulk		h'ulk
-humboldt	h,&~Nb'ol#t#
-husserl		h'usEl#
-huxley		h'&ksl,eI
-hyde		h'aId#
-inglehart	,i~Ngol#h'ar#t#
-irving		$1 $only
-?1 isaac	iz'&k
-?2 isaac	iz'ak
-jackson		Z'Ekso~N
-jacob		dZ'eIkob
-jacobi		$2 $alt $only
-jakobson	Zak'Obso~N
-jagger		Z'Eg3#r#
-janis		$1 $only
-jaurès		ZoR#'Es
-jekyll		Z'Ekil#
-(joão ii)	joão segundo $text
 (joão iii)	joão terceiro $text
+(joão ii)	joão segundo $text
 (joão iv)	joão quarto $text
-(joão v)	joão quinto $text
 (joão vi)	joão sexto $text
-johansson	i,oh'&~Nso~N
-johnson		dZ'oNso~N
-joplin		$1 $alt
-(jong un)	Z'o~N||'un
-(jong il)	Z'o~N||'il#
-joyce		dZ'OIsy
-justin		dZ'&st#iN $only
-kahn		k'&~N
-kahneman	k'&~nem&~N
-kane		k'eIny $only
-kardec		kar#d'Ek $only
-keanu		ki'&nU
-keaton		k'ito~N
-keats		k'its
-keegan		k'ig&~N
-keller		$1 $alt
-kelsen		k'El#s,eN
-kennedy		k'ened#i
-kepler		k'Epler#
-kernighan	k'er#nig&N
-kerouac		k'E*uak
-kierkegaard	k,ir#keg'ar#d
-kissinger	k'isi~NZ3#r#
-kleene		kl'eIny
-koch		k'Ok $only
-koyré		kwaR#'e
-khomeini	k,ome'ini
-khouri		k'u*i
-krajcberg	k*'aIZb,Er#g
-kubitschek	k,ubyS'Ek
-kubrick		$1
-kyoto		$alt2
-laclos		lakl'o $only
-langsdorff	$alt
-lauper		l'aUp3#r#
-laurence	$1
-lawrence	$1
-lavigne		lavine $text
-lavoisier	lavwazj'e $only
+(joão v)	joão quinto $text
 (leão x)	leão dez $text
-(le corbusier)	le||kOr#buzij'e
-ledger		l'EdZ3#r#
-leibniz		l'aIbnit|s
-leibnitz	l'aIbnit|s
-(le goff)	l,e||g'Of
-leminski	$2
-lenin		l'eniN
-lennon		$1
-lennox		$1
-leoni		$2
-(lévi-strauss)	lev,ist*'os#
+lenin		l'eni~N
 lincoln		l'iNko~N
-lipstadt	l'ipstat
-lispector	$2 $alt
-lizzie		l'izi
-locke		lOk
-logan		$1
-loki		l'Oki
-loren		l'Or,eN
-lorscheider	l,Or#S'aId3#r#
-lovecraft	l'OvykrEft#
-lovelace	l'OvyleIs
-loveless	l'OvylEs
+louverture	luvEr#t'ur#
 ludendorff	l'udeNdOr#f
-lumière		l,umj'Er#
-lundgren	l'&Ndgr,eN
-lupi		l'upi
 luther		l'uter#
-luthor		l'utor#
-(mac intyre)	m'ak||iNt'aI*y
-(mac gyver)	mag'aIv3#r#
-mackenzie	mak'e~Nzi
 mahatma		mah'atm&
-mahler		m'ale#r#
 malcolm		m'al#ko~N
-maldini		$2
-malkovich	$1
-malthus		m'al#tus#
 (mao tse)	m,aU||t|s'E
-maquiavel	m,akjav'El#
-marconi		mar#k'oni
-(maria i)	maria primeira $text
 (maria ii)	maria segunda $text
-mariah		mar'aI&
-marilyn		m'EriliN
-marley		$1
-marshall	m'ar#Sal#
+(maria i)	maria primeira $text
 mason		m'eIso~N
-marx		m'a*ks
-maslow		$1
-massenet	ma#se#n'E $only
-matthäus	mateus $text
-maistre		m'Est*y
-mascagni	ma#s#k'&n^y
-maupassant	_^_FR
-mauthner	m'aUtn3#r#
-mbappé		embapê $text
-mbabane		emba#b'&ny
-mbiá		e~Nbi'a
 (mc carthy)	m&||k'arDi
-(mc cartney)	m&||k'artni
-meadows		m'Edol#s
 medici		médici $text
-melchior	mel#kj'Or#
-meloni		$2
-melville	_^_EN
-mendel		m'eNdel#
-mercury		$1 $alt
-merkel		m'Er#kel#
-merlin		$1 $alt
-messi		$1 $alt
-messier		mesj'e
-michelangelo	mikel'&~NZelU
-michelet	m,iSel'e $only
-middleton	m'idol#to~N
-miley		m'aIli
-milliet		m,ilj'e $only
-minnelli	min'Eli
-mirandola	m,i*'&~Ndol&
-mitchell	m'itSel#
 mohamad		moh'amad
 mohamed		moh'amed
 mohammad	moh'amad
 mohammed	moh'amed
 muhammad	muh'amad
 muhammed	muh'amed
-molière		moli'Er#y
-molotov		molot'Ov
-monroe		m'oNrow
-monet		mon'e $only
-montserrat	mo~Nse#R#'a
-montaigne	moNt'eIN
-montesquieu	m,o~Nteskj'e
-monteverdi	$3 $alt
-moore		m'ur#
-morgan		m'Org&~N
-morissette	$alt
-morrison	m'Oriso~N
-morus		$1 $alt
-mozart		m'ozar#t#
-munch		m'uNk
 mussolini	$3
-murphy		m'&r#fi
-murray		m'&reI
-musk		m'&sk
-musset		_^_FR
-naftali		$2
-nagel		n'agel#
-napier		n'eIpi3#r#
-(napoleão i)	napoleão primeiro $text
 (napoleão iii)	napoleão terceiro $text
-naruhito	n,a*u'hitU
-neeson		n'iso~N
 nefertiti	$3
-netanyahu	n,et&nj'ahu
-neuer		n'OI&h
-neumann		n'OIm,&N
-newman		n'iUm,&N
-newmann		n'iUm,&N
-newton		n'iwto~N
-newtom		n'iwto~N
-nicholson	n'ikol#so~N
-niemeyer	n,iem'aIer#
-nietzsche	n'itSy
-nietzsch	n'itS $stem	// nietzschiano, nietzschismo
-nightingale	n,aIt#iNg'ejl#
-nimrod		ni~NR#'Od#
 nixon		n'ikso~N
-nolan		$1
-norris		n'Oris
-nosferatu	$3
-nozick		n'oUzik
-occam		'ok&~N
-ockham		'ok&~N
-odebrecht	$alt
-ohm		'o~N
-oppenheimer	,OpeNh'aIm3#r#
-orwell		'OruEl#
-osborn		'Osbor#n
-osborne		'Osbor#n
-osbourne	'Osbor#n
-otto		$alt
-owen		'oweIN
-paganini	pa#ga#n'ini
-paine		p'eIny
-pareto		$alt2
-pauli		$1 $only
-payne		p'eIny
-pasolini	$3
-pasteur		past'Er#
-paterson	p'Eter#so~N
-patterson	p'Eter#so~N
-pauling		$1
-pêcheux		peS'e $only
-(paulo i)	paulo primeiro $text
-(paulo ii)	paulo segundo $text
 (paulo iii)	paulo terceiro $text
-pavlov		pavl'Ov
-(pedro i)	pedro primeiro $text
+(paulo ii)	paulo segundo $text
 (pedro ii)	pedro segundo $text
+(pedro i)	pedro primeiro $text
 (pedro iv)	pedro quarto $text
-peirce		p'&:rs
-pierce		p'i:rs
-piketty		$1
-péguy		peg'i
 pétain		pet'&~
-pergolesi	pe#r#go#l'Ezi
-perrault	peR#'o $only
-piaget		p,iaZ'e $only
-pickford	$1
-pinker		$1
-pignatari	p,in^at'a*i
-piquet		p,ik'e $only
 pinochet	pinoS'e $only
 (pio ix)	pio nono $text
 (pio x)		pio 10 $text
-poincaré	pw&~kaR#'e
-poitier		pwati'er#
-pollock		$1 $alt
-popkin		$1 $alt
-popper		p'Oper#
-portinari	$3
-possi		$1 $alt
-potter		p'Oter#
-powell		p'awel#
-presley		$1 $alt
-proudhon	p*ud'o~
-proust		p*'ust#
-puccini		putS'ini
-putin		p'ut#iN
-putnam		p'utn&~N
-rabelais	R#abel'E $only
-ratzinger	R#'atziNg3#r#
-rawls		r'Ol#s#
-reeve		r'ivy
-rené		R#en'e
-renée		R#en'e
-rembrandt	R#eNb*&~Nt#
-renoir		R#e~nu'ar#
-richard		x'iS&rd
 richelieu	R#iSli'e
-ricoeur		_^_FR
-riemann		r'i:m,&N
-rihanna		R#i'&n&
-rijndael	R#'aINd'al#
-rimbaud		_^_FR
-ritchie		R#'itSi
-robespierre	R#,obe#s#pjEr#
-rochefoucauld	R#OSfuk'o
-rockefeller	R#okef'El3#r#
-roddenberry	R#ode~Nb'Eri
-rodin		R#od'&~
-roitman		R#'OItm&~N
-röntgen		R#'o~NtI/geIN
-rooney		rúnei $text
 roosevelt	R#'uzyvelt
-rossini		R#os'ini
-roth		r'OT
-rousseau	R#us'o
-rousseaun	R#us'on $stem    // rousseaunismo, rousseauniano
-rousseff	R#us'Ef
-rowling		R#'oUl,iN
-rugendas	R#ug'end&s#
-ruschi		R#'uski
-ruskin		R#'&skiN
-russel		R#'usEl#
-russell		R#'usEl#
-rutherford	R#uterfOr#d#
-sabin		s'eIbiN
-(saint-just)	s,&~Z'ust
-sagan		s'eIg&~N
 saddam		sadan $text
-seinfeld	s'aINfEl#d
-salinger	$1
-sandel		s'eNdEl#
-sanzio		$1
-sartre		s'ar#t*y
-satie		sat#'i
-saussure	sos'ir#
-savigny		savinj'i
-scheidel	S'aIdel#
-schelling	S'Eli~N
-schiller	S'il3#r#
-schindler	S'i~Ndl3#r#
-schönberg	S'oNber#g
-schopenhauer	S,opeN'haU3#r#
-schröder	S*'ed3#r#
-schroeder	S*'ed3#r#
-schrödinger	Sr'eding3#r#
-schroedinger	Sr'eding3#r#
-schubert	S'uber#t#
-schumacher	S,um'ak3#r#
-schumann	S'um&~N
-schwarzenegger	Swarzyn'Eg3#r#
-shaw		S'Ow
-shakespeare	S'eIksp,er#
-shakespear	S'eIksp,e* $stem // shakesperiano, shakesperiana
-shazam		Saz'&~N
-sheeran		S'ir&N
-(she ra)	S'iR#&
-shelley		S'Elej
-sherlock	Ser#l'OkI/
-sibelius	$2 $alt
-silesius	$2 $alt
-skinner		sk'in3#r#
-skywalker	sk,ajw'Ol#k3#r#
-somerville	_^_EN
-sontag		$1
-sowell		s'oUEl#
-spacey		sp'eIsi
-spencer		sp'e~Ns3#r#
-spenser		sp'e~Ns3#r#
-spinoza		s#p,in'Oz&
-espinoza	es#pin'Oz&
-spielberg	sp'il#b,er#g
-springsteen	sp*,iNgsti~N
-stalin		st'aliN
-stallman	st'Ol#m,&N
-starmer		st'ar#m3#r#
-steinbeck	staINb'Ek
-steinbruch	staINbruk
-stendhal	st&Ndal#
-stephen		st'ifeIN
-steven		st'iveIN
-stevenson	st'iveNso~N
-stephenson	st'ifeNso~N
-stieg		st'i:g
-steve		st'i:v
-stevie		st'i:vi
-streisand	st*'aIs&Nd#
-sutherland	s'&TerleNd#
-sylvester	$2 $alt
-tchaikovski	tSaIk'Ovs#ki
-telesio		telésio $text
-teller		t'El3#r#
-temple		t'eNpol#
-terry		t'Eri
-tesla		$alt
+stalin		st'ali~N
 thatcher	t'atS3#r#
-thoreau		toR#o
-thor		t'Or#
-thousand	T'aUz&Nd
-tocqueville	tokev'ily
-todorov		$alt
-toller		$1 $alt
-tolkien		$1
-tolstoi		$alt
-torricelli	toR#itS'Eli
-torvalds	$1
-trotsky		t*'Ot|ski
-truffaut	t*uf'o $only
-truman		$1
-trump		t*'&~NpI/
-tudor		t'udor#
-turing		t'u*iNg
-turner		t'&rn3#r#
 toussaint	t,us'&~ $only
-louverture	luvEr#t'ur#
-twain		tw'eIN
-tyson		t'aIso~N
-tzu		ts'u
-tzvetan		tI/zvet'&~N
-uccello		utS'ElU
-ulrich		$1
-vader		v'eId3#r#
-varnhagen	v,a*nI/h'ageIN
-vasari		va#z'a*i
-verdi		v'Er#di
+trotsky		t*'Ot|ski
+truman		$1
+tudor		t'udor#
 vespucci	v,es#p'utSi
-vinci		v'iNsi
-vivaldi		$2
-volpi		$1
-voltair		vol#t'E* $stem // voltairiano, voltairiana
-voltaire	vol#t'Er#
-voltairian	vol#t'E*i&~n $stem // voltairianista, voltairianismo
-von		f%oN $only
-vonnegut	_^_EN
-vorarlberg	fo*al#b'Er#g
-wegener		v'Egener#
-wallace		$1
-waller		w'Oler#
-warhol		w'OrhOl#
-walton		w'Ol#toN
-waters		w'Oters
-watson		w'Ot|so~N
-wayne		w'eIny
-weissmann	v'aIzm&N
-werner		v'Er#ner#
-whitman		$1
-wilde		w'ajl#d#
-willis		$1
-winehouse	w,aInyh'aUzy
-winnicott	w'inIkOt#
-winston		$1
-wittgenstein	v,itge~Ns#t'aIN
-wolfgang	v'ol#fg,&Ng
-wolverine	volve*'iny
-wonder		$1
-woody		w'ud#i
-woolf		w'ol#f
-wojtyla		vojt#'ila
-wojtyła		vojt#'ila
-wright		r'aIt
-wycliffe	w'iklif
 xerxes		$alt
 (xi jinping)	S'i||Zi~Np'i~Ng
-zuckerberg	$alt
+
+
+// block of musician names
+alanis		$2
+albinoni	Al#bin'o#ni
+allegri		al'Eg*i
+bach		bah $only
+bach		bak $stem
+barber		b'ar#b3#r#
+beethoven	bet'oveIN
+belchior	bel#kj'Or#
+berlioz		bEr#lj'os#
+beyoncé		bioNs'e
+bieber		b'ib3#r#
+billie		b'ili
+bizet		biz'e $only
+björk		bi'Or#k
+bocelli		botS'Eli
+(bon jovi)	boN||Z'Ovi
+boulez		bul'e $only
+bowie		b'owi
+brahms		b*'&ms
+braxton		b*'Eksto~N
+caccini		k,as'ini
+carey		k'EreI
+carpenter	$1
+caymmi		ka'imi
+céline		$2
+chopin		Sop&N
+clapton		kl'Epto~N
+cobain		koUb'eIN
+cyndi		$1
+cyrus		s'aIr&s
+debussy		$3
+dickinson	$1
+dvořák		dI/v'orZak
+dylan		d#'il&~N
+eilish		'EliS
+eller		$1 $alt
+elvis		'El#vis
+eminem		$1
+fauré		foR#'e
+gainsbourg	g&~zb'ur#g
+garfunkel	g'arf&~Nkel#
+gessinger	g'EsiNger#
+gnattali	nj'atali
+gounod		gun'od
+handel		h'eNdel#
+händel		h'eNdel#
+hendrix		h'eNdriks
+jackson		Z'Ekso~N
+jagger		Z'Eg3#r#
+janis		$1 $only
+joplin		$1 $alt
+lauper		l'aUp3#r#
+lavigne		lavine $text
+lennon		$1
+lennox		$1
+leoni		$2
+mahler		m'ale#r#
+mariah		mar'aI&
+marley		$1
+mascagni	ma#s#k'&n^y
+massenet	ma#se#n'E $only
+(mc cartney)	m&||k'artni
+mercury		$1 $alt
+monteverdi	$3 $alt
+morissette	$alt
+morrison	m'Oriso~N
+mozart		m'ozar#t#
+paganini	pa#ga#n'ini
+pergolesi	pe#r#go#l'Ezi
+possi		$1 $alt
+powell		p'awel#
+presley		$1 $alt
+puccini		putS'ini
+ritchie		R#'itSi
+satie		sat#'i
+schönberg	S'oNber#g
+schubert	S'uber#t#
+schumann	S'um&~N
+sheeran		S'ir&N
+sibelius	$2 $alt
+springsteen	sp*,iNgsti~N
+streisand	st*'aIs&Nd#
+tchaikovski	tSaIk'Ovs#ki
+todorov		$alt
+toller		$1 $alt
+verdi		v'Er#di
+vivaldi		$2
+waters		w'Oters
+winehouse	w,aInyh'aUzy
+wolfgang	v'ol#fg,&Ng
+wonder		$1
+
+
+// block of politician names
+alckmin		'al#kmi~N
+biden		b'aIdeIN
+blair		bl'Er#
+burnham		b'&rn|&~N
+carter		$1
+clinton		$1
+collor		$1 $alt
+fujimori	$3
+johnson		dZ'oNso~N
+(jong il)	Z'o~N||'il#
+(jong un)	Z'o~N||'un
+kennedy		k'ened#i
+khomeini	k,ome'ini
+kubitschek	k,ubyS'Ek
+meloni		$2
+merkel		m'Er#kel#
+naruhito	n,a*u'hitU
+netanyahu	n,et&nj'ahu
+putin		p'ut#iN
+rousseff	R#us'Ef
+schröder	S*'ed3#r#
+schroeder	S*'ed3#r#
+starmer		st'ar#m3#r#
+trump		t*'&~NpI/
+winston		$1
+
+
+// block of scholar names
+ariès		aR#j'Es
+braudel		b*od'El#
+dijk		d'EIk
+dunant		dun'&~ $only
+ernaux		ER#n'o $only
+ghazali		ga#z'ali
+gibbon		g'ibo~N
+ginzburg	g'i~Nzbur#g
+gunkel		g'u~Nkel#
+haidt		h'aIt#
+inglehart	,i~Ngol#h'ar#t#
+jakobson	Zak'Obso~N
+kahneman	k'&~nem&~N
+(le goff)	l,e||g'Of
+(lévi-strauss)	lev,ist*'os#
+pinker		$1
+scheidel	S'aIdel#
+varnhagen	v,a*nI/h'ageIN
+
+
+// block of scientist names
+?1 darwin	d'arwiN
+?1 isaac	iz'&k
+?2 darwin	d'arviN
+?2 isaac	iz'ak
+babbage		b'ab&Z
+bayes		b'eIs#
+bernoulli	b,er#nul'i
+bohr 		bOr#
+boole		b'uly
+curie		kuR#'i
+dalton		d'al#to~N
+dantzig		d'&~Nt|zig
+dijkstra	d'EIkst*&
+edison		'Ed#iso~N
+einstein	'aINs#t,aIN
+fahrenheit	f,a*eNh'aIt#
+fermat		fer#m'a $only
+fermi		$1 $alt $only
+feynman		f'aINm&~N
+fibonacci	fibon'atSi
+fleming		fl'em,iN
+fourier		fuR#j'e $only
+galois		galw'a $only
+gauss		g'aUs
+goeldi		g'el#d#i
+halley		h'aleI
+hawking		h'Oki~N
+heisenberg	h'aIzeNberg
+herschel	h'Er#Sel#
+higgs		h'igs
+hilbert		h'il#ber#t#
+hooke		h'uky
+hubble		h'&bol#
+humboldt	h,&~Nb'ol#t#
+huxley		h'&ksl,eI
+jacobi		$2 $alt $only
+kepler		k'Epler#
+kernighan	k'er#nig&N
+kleene		kl'eIny
+koch		k'Ok $only
+koyré		kwaR#'e
+langsdorff	$alt
+lavoisier	lavwazj'e $only
+lovelace	l'OvyleIs
+maslow		$1
+mendel		m'eNdel#
+messier		mesj'e
+napier		n'eIpi3#r#
+neumann		n'OIm,&N
+newmann		n'iUm,&N
+newtom		n'iwto~N
+newton		n'iwto~N
+ohm		'o~N
+oppenheimer	,OpeNh'aIm3#r#
+pasteur		past'Er#
+pauli		$1 $only
+pauling		$1
+pavlov		pavl'Ov
+piaget		p,iaZ'e $only
+poincaré	pw&~kaR#'e
+riemann		r'i:m,&N
+röntgen		R#'o~NtI/geIN
+ruschi		R#'uski
+russel		R#'usEl#
+rutherford	R#uterfOr#d#
+sabin		s'eIbiN
+sagan		s'eIg&~N
+schrödinger	Sr'eding3#r#
+schroedinger	Sr'eding3#r#
+skinner		sk'in3#r#
+teller		t'El3#r#
+tesla		$alt
+torricelli	toR#itS'Eli
+turing		t'u*iNg
+wallace		$1
+watson		w'Ot|so~N
+wegener		v'Egener#
+werner		v'Er#ner#
+winnicott	w'inIkOt#
+
+
+// block of sport names
+baggio		$1
+baresi		$2 $alt
+barrichello	baR#ik'ElU
+beckenbauer	$3
+beckham		b'Ekh&~N
+bergkamp	$1 $alt
+dembélé		de~Nbel'e
+endrick		'eNd*iky
+endrick		h'eNdrik
+fittipaldi	$3
+haaland		h'al&~N
+hagi		h'adZi $only
+kahn		k'&~N
+kane		k'eIny $only
+keegan		k'ig&~N
+maldini		$2
+matthäus	mateus $text
+mbabane		emba#b'&ny
+mbappé		embapê $text
+messi		$1 $alt
+neuer		n'OI&h
+owen		'oweIN
+piquet		p,ik'e $only
+rooney		rúnei $text
+schumacher	S,um'ak3#r#
+terry		t'Eri
+tyson		t'aIso~N
+
+
+// block of thinker names
+?2 hobbes	h'Obys#
+algazali	al#ga#z'ali
+arendt		'a*eNt#
+bauman		b'aUm&~N
+baumann		b'aUm&~N
+beauvoir	bovw'ar#
+bentham		b'e~NT&~N
+bobbio		b'Obio
+boff		$alt
+bossuet		bosw'E $only
+bourdieu	bur#dj'e
+boutroux	but*u $only
+cassirer	kas'i:R#er#
+comte		k'o~Nt#y
+d'alembert	d,al&~b'Er# $only
+dawkins		d'OwkiNs#
+deleuze		del'uzy
+dennett		$1
+derrida		deR#id'a
+descartes	dek'ar#t#
+diderot		d#ideR#'o $only
+dilthey		d#'il#teI
+durkheim	dur#kI/h'aIN
+dworkin		dw'or#ki~N
+epicteto	,epit'etU
+espinoza	es#pin'Oz&
+feuerbach	f'OI3#r#b,ah
+foucault	fuk'o $only
+freud		f*'OId#
+gadamer		$1
+gauchet		goS'E $only
+godwin		g'Odwi~N
+gramsci		g*'&~NSi
+habermas	h'aber#m&s#
+hegel		h'egel#
+heidegger	h'aIdeg3#r#
+hobsbawm	h'ObI/sbo~N
+horkheimer	h,Ork'haIm3#r#
+husserl		h'usEl#
+kelsen		k'El#s,eN
+kierkegaard	k,ir#keg'ar#d
+leibnitz	l'aIbnit|s
+leibniz		l'aIbnit|s
+locke		lOk
+(mac intyre)	m'ak||iNt'aI*y
+maistre		m'Est*y
+maquiavel	m,akjav'El#
+marx		m'a*ks
+mauthner	m'aUtn3#r#
+michelet	m,iSel'e $only
+mirandola	m,i*'&~Ndol&
+montaigne	moNt'eIN
+montesquieu	m,o~Nteskj'e
+morus		$1 $alt
+nagel		n'agel#
+nietzsche	n'itSy
+nietzsch	n'itS $stem	// nietzschiano, nietzschismo
+nozick		n'oUzik
+occam		'ok&~N
+ockham		'ok&~N
+paine		p'eIny
+payne		p'eIny
+pêcheux		peS'e $only
+peirce		p'&:rs
+popkin		$1 $alt
+popper		p'Oper#
+proudhon	p*ud'o~
+putnam		p'utn&~N
+rawls		r'Ol#s#
+ricoeur		_^_FR
+robespierre	R#,obe#s#pjEr#
+rousseaun	R#us'on $stem    // rousseaunismo, rousseauniano
+rousseau	R#us'o
+russell		R#'usEl#
+(saint-just)	s,&~Z'ust
+sandel		s'eNdEl#
+sartre		s'ar#t*y
+saussure	sos'ir#
+savigny		savinj'i
+schelling	S'Eli~N
+schiller	S'il3#r#
+schopenhauer	S,opeN'haU3#r#
+silesius	$2 $alt
+spencer		sp'e~Ns3#r#
+spinoza		s#p,in'Oz&
+telesio		telésio $text
+thoreau		toR#o
+tocqueville	tokev'ily
+tzu		ts'u
+tzvetan		tI/zvet'&~N
+voltaire	vol#t'Er#
+voltairian	vol#t'E*i&~n $stem // voltairianista, voltairianismo
+voltair		vol#t'E* $stem // voltairiano, voltairiana
+wittgenstein	v,itge~Ns#t'aIN
+wycliffe	w'iklif
+
+
+// block of writer names
+alighieri	aligi'E*i
+apollinaire	apolin'Er#
+austen		$1
+baudelaire	bodel'Er#
+beccaria	$2
+bernhard	bern'ard#
+blake		bl'eIk
+boccaccio	bok'atSjo
+bradbury	b*,Ed#b'&ri
+brecht		b*ESt#
+brontë		b*oNt'e
+byron		b'aI*o~N
+calligaris	$3
+carrol		k'Erol#
+carroll		k'Erol#
+chandler	S'eNdl3#r#
+chesterton	$1 $alt
+christie	k*'is#t#i
+claudel		klod'El#
+conrad		$1
+corneille	kor#n'Ej
+defoe		def'oU
+dickens		d#'ikeINs
+eça		$alt
+exupéry		ezupeR#'i
+faulkner	f'Ol#kn3#r#
+fitzgerald	fit|s#dZ'E*al#d#
+flaubert	flob'Er# $only
+fontaine	fo~t'eIN
+goethe		g'ete
+gorki		g'Or#ki
+guénon		gen'o~
+hardy		har#d'i
+harper		h'ar#p3#r#
+hawthorne	h'OwT,orn
+heller		h'Eler#
+hemingway	h'EmiN,weI
+hesse		h'Esy
+hitchens	h'itSeINs
+irving		$1 $only
+joyce		dZ'OIsy
+keats		k'its
+keller		$1 $alt
+kerouac		k'E*uak
+laclos		lakl'o $only
+leminski	$2
+lispector	$2 $alt
+lovecraft	l'OvykrEft#
+maupassant	_^_FR
+melville	_^_EN
+milliet		m,ilj'e $only
+mitchell	m'itSel#
+molière		moli'Er#y
+musset		_^_FR
+orwell		'OruEl#
+pasolini	$3
+péguy		peg'i
+perrault	peR#'o $only
+pignatari	p,in^at'a*i
+proust		p*'ust#
+rabelais	R#abel'E $only
+rimbaud		_^_FR
+rochefoucauld	R#OSfuk'o
+roth		r'OT
+rowling		R#'oUl,iN
+salinger	$1
+shakespeare	S'eIksp,er#
+shakespear	S'eIksp,e* $stem // shakesperiano, shakesperiana
+shaw		S'Ow
+shelley		S'Elej
+sontag		$1
+spenser		sp'e~Ns3#r#
+steinbeck	staINb'Ek
+stendhal	st&Ndal#
+stephenson	st'ifeNso~N
+stephen		st'ifeIN
+stevenson	st'iveNso~N
+tolkien		$1
+tolstoi		$alt
+twain		tw'eIN
+vonnegut	_^_EN
+waller		w'Oler#
+weissmann	v'aIzm&~N
+whitman		$1
+wilde		w'ajl#d#
+woolf		w'ol#f
+wright		r'aIt
+yeats		i'eIt|s
 zweig		zv'aIg
 
 
-// block of fictional character names
+// block of filmmaker names
+bergman		$1 $alt
+bertolucci	b,er#tol'utSi
+burton		b'&r#to~N
+cameron		k'emero~N
+capelier	kapelj'e
+fellini		fel'ini
+fincher		$1
+godard		god'ar# $only
+hirszman	h'izm,&N
+hitchcock	hitSI/k'Ok
+khouri		k'u*i
+kubrick		$1
+lumière		l,umj'Er#
+nolan		$1
+spielberg	sp'il#b,er#g
+truffaut	t*uf'o $only
+
+
+// block of fictional names
+artemis		$1
+batman		b'atm&~N
+bovary		bovaR#'i
+conan		$1
+copperfield	k,oper#f'il#d#
+deadpool	dEd#p'ul#
+frankenstein	f*,&NkeNs#t'aIN
 freeza		f*'iz&
+gilgamesh	$alt
 gohan		goh'&~N
 goten		got'eIN
+guliver		g'uliv3#r#
+gulliver	g'uliv3#r#
+hamlet		h'&mlet
+(he man)	h,im'eIN
+holmes		h'oUmys
+homer		h'oUmer#
+hulk		h'ulk
+hyde		h'aId#
+jekyll		Z'Ekil#
+logan		$1
+loki		l'Oki
+luthor		l'utor#
+(mac gyver)	mag'aIv3#r#
 (majin boo)	m,a#dZi~Nb'u
+melchior	mel#kj'Or#
+merlin		$1 $alt
+naftali		$2
+nimrod		ni~NR#'Od#
+nosferatu	$3
 piccolo		p'ikolo
+pokémon		pokem'o~N
+potter		p'Oter#
+roitman		R#'OItm&~N
 saiagin		s,aIadZ'i~N // pt-BR
-saiyajin	s,aIadZ'i~N // ja
 (saiya-jin)	s,aIadZ'i~N // ja
+saiyajin	s,aIadZ'i~N // ja
+shazam		Saz'&~N
+(she ra)	S'iR#&
+sherlock	Ser#l'OkI/
+skywalker	sk,ajw'Ol#k3#r#
 supergirl	s,uperg'&:l/2
 superman	s,uperm'eIN
 tenshinhan	te~NSi~Nh&~N
+thor		t'Or#
+vader		v'eId3#r#
+wolverine	volve*'iny
 yamcha		i'&~NtS&
+
+
+// block of other famous names
+altman		'al#tm&~N
+armstrong	'armI/st*o~Ng
+atkins		'EtkiNs
+baldwin		$1
+bell		b'El#
+bergoglio	ber#g'Oljo
+berners		$1 $alt
+bosch		b'OS
+breyner		b*'aIner#
+bündchen	b'iNSeIN
+casement	k'eIzyme~Nt
+colbert		$1
+cooper		k'up3#r#
+disney		d#'is#neI
+doyle		d'OIly
+dreyfus		$1
+drucker		d*'&k3#r#
+eastman		'istm,&N
+ford		fOr#d#
+frankl		f*'&Nkel
+gates		g'eIt|s
+gladwell	gl'adwEl#
+goleman		g'ol#m&~N
+graham		gr'eI,&N
+gresham		gr'ES,&N
+gulbenkian	$2
+herzl		h'Er#t|sel#
+houdini		hud#'ini
+jaurès		ZoR#'Es
+kardec		kar#d'Ek $only
+kissinger	k'isi~NZ3#r#
+lipstadt	l'ipstat
+lorscheider	l,Or#S'aId3#r#
+mackenzie	mak'e~Nzi
+marconi		mar#k'oni
+middleton	m'idol#to~N
+molotov		molot'Ov
+musk		m'&sk
+nightingale	n,aIt#iNg'ejl#
+odebrecht	$alt
+ratzinger	R#'atziNg3#r#
+rockefeller	R#okef'El3#r#
+roddenberry	R#ode~Nb'Eri
+schindler	S'i~Ndl3#r#
+somerville	_^_EN
+stallman	st'Ol#m,&N
+steinbruch	staINbruk
+sutherland	s'&TerleNd#
+temple		t'e~Npol#
+torvalds	$1
+von		f%oN $only
+walton		w'Ol#toN
+wojtyla		vojt#'ila
+wojtyła		vojt#'ila
+zuckerberg	$alt
 
 
 // block of english names
@@ -5927,6 +5884,8 @@ abbott		'Ebot
 abby		'abi
 abraham		'ab*a&~N
 abrams		'ab*&~Ns#
+adam		'ad&~N
+addam		'ad&~N
 addison		'ad#iso~N
 adrian		$1
 affleck		$1
@@ -5943,6 +5902,7 @@ andrew		$1
 angel		'&~NZel#
 aniston		'&nisto~N
 ann		'&~N
+annie		'&ni
 anthony		$1
 april		'eIp*il#
 archer		'arS3#r#
@@ -5989,6 +5949,7 @@ bonnie		b'oni
 brabham		b*'ab&~N
 bradford	b*'EdfOr#d#
 bradley		b*'EdleI
+brad		b*Ed#
 brady		b*'Ed#i
 brandon		$1
 brantley	br'&~NtleI
@@ -6016,16 +5977,18 @@ carolyn		k'Eroli~N
 carrie		k'Eri
 cassidy		$1
 cassie		k'Esi
-chambers	S'eNbers
+chambers	S'e~Nbers
 chapman		S'Epm&~N
 charley		S'arleI
+charlie		S'arli
+charlton	S'arlI/to~N
 chatterley	$1
 chelsey		S'El#seI
 cheryl		S'Eril#
 chloe		kl'oUi
 christian	$1
 christopher	$1
-churchill	S'&r#SIl#
+chuck		tS'&kI/
 claire		kl'Er
 clarence	$1
 clayton		kl'eIto~N
@@ -6036,12 +5999,19 @@ clyde		kl'aId#
 cochrane	k'Okr&ny
 cochran		k'Okr&N
 coleman		$1
+colin		$1 $alt
+collin		$1 $alt
 colton		k'Ol#to~N
+conner		$1
 connie		k'oni
 connolly	$1
+connor		$1
+conor		$1
 conway		k'oNuej
 cooke		k'uk
 corey		$1 $alt
+cornelius	kor#n'EliUs#
+cory		k'Ori
 courtney	k'urtneI
 craig		k*'eIg
 cristian	$1 $only
@@ -6055,6 +6025,8 @@ david		d'eIvId
 davidson	d'eIvIdso~N
 davie		d'eIvi
 davison		d'eIvIso~N
+davis		d'eIvys
+dean		d'iN
 deaton		d#'ito~N
 debbie		d'Ebi
 deborah		débora $text
@@ -6083,6 +6055,7 @@ dwight		dw'aIt#
 earl		'erl
 earnest		'ernest
 easton		'isto~N
+eddie		'Ed#i
 edmund		'Edmu~Nd
 eduard		'Edward#
 edward		'Edward#
@@ -6122,11 +6095,16 @@ forrest		f'Orest
 foster		$1 $alt
 fowler		f'aUl3#r#
 francis		$1
+frankie		franky $text
 franklin	f*'&~Nkli~N
+freddie		f*'Ed#i
 freddy		f*'Ed#i
 fulton		f'ul#to~N
+gardner		$1
 garfield	g'ar#fil#d#
 garland		g'ar#l&~Nd#
+garner		$1
+garrett		gaR#'Et#
 garry		g'Eri
 gary		g'Eri
 gavin		g'Evi~N
@@ -6134,8 +6112,12 @@ geoffrey	Ze'Of*ej
 gerald		$1
 gibson		g'ibso~N
 gilbert		$1
+gilliam		g'ili,&N
 glover		$1
 goodman		g'udm&~N
+goodwin		g'udwi~N
+grace		g*'eIsy
+gracie		g*'eIsi
 greenwald	g*'i~NwOl#d#
 gregor		g*'Egor# $only
 gregory		$1 $alt
@@ -6145,6 +6127,7 @@ hailey		h'eIly
 haley		h'eIly
 hancock		h'eNkok
 hang		h'&Ng
+hank		heNk
 hannah		h'&~n&
 hanna		h'&~n&
 harald		h'Eral#d
@@ -6154,7 +6137,10 @@ harley		h'arleI
 harold		h'Erol#d
 harriet		h'Eriet
 harriett	h'Eriet
+harrison	h'Eriso~N
+harris		h'Eris
 harry		h'Er,i
+harvey		h'ar#veI
 hastings	h'eIsti~Ns
 hathaway	h'aDawej
 hawkin		h'Oki~N
@@ -6163,6 +6149,7 @@ hayes		h'eIz
 hayley		h'eIly
 hazel		h'eIzel#
 heather		h'ED3#r#
+heath		h'ET
 heck		h'Ek
 hector		'Ektor#
 helen		$1 $alt $only
@@ -6194,6 +6181,7 @@ irvin		$1 $only
 isaiah		aIz'aI&
 jack		dZ'Ek
 jackie		dZ'Eki
+jacob		dZ'eIkob
 jake		dZ'eIk
 james		dZ'eImys
 jamie		dZ'eImi
@@ -6226,6 +6214,7 @@ joshua		$1 $alt
 josiah		Zoz'aI&
 josie		Z'ozi
 julian		júlian $text
+justin		dZ'&st#iN $only
 kate		k'eIt#
 kathleen	$1
 kathryn		$1
@@ -6244,7 +6233,9 @@ kyle		k'aIl# $only
 kylie		k'aIli $only
 landon		l'&~Ndo~N
 larry		l'Eri
+laurence	$1
 laurie		l'Ori
+lawrence	$1
 leah		l'E:&
 leonard		$1 $only
 leslie		l'Es#li
@@ -6255,6 +6246,7 @@ lilah		l'il&
 lillie		l'ili
 lindsay		l'iNdseI
 lindsey		l'iNdseI
+lizzie		l'izi
 lori		l'Ori $only
 lyndon		$1
 maddie		m'Edi
@@ -6264,6 +6256,7 @@ marlon		$1
 martin		$1 $only
 marvin		m'ar#vi~N
 matthew		m'ETjU
+meadows		m'Edol#s
 megan		$1 $alt
 meghan		$1 $alt
 melanie		mélani $text
@@ -6275,6 +6268,7 @@ messiah		mes'aI&
 michael		m'aIkol#
 mike		m'aIk
 miles		m'aIlz
+miley		m'aIli
 millie		m'ili
 milner		m'il#n3#r#
 minnie		m'ini
@@ -6305,9 +6299,14 @@ o'donnell	oUd'onel#
 oliver		$1 $alt
 ollie		'Oli
 o'neill		oUn'il#
+osborne		'Osbor#n
+osborn		'Osbor#n
+osbourne	'Osbor#n
 paige		p'eIZ
 palmer		$1
 parker		$1
+paterson	p'Eter#so~N
+patterson	p'Eter#so~N
 patrick		$1
 paul		p'o:l# $only
 payton		p'eIto~N
@@ -6343,6 +6342,7 @@ reymond		$1
 reynold		$1
 richie		r'itSi
 rickey		r'ikeI
+richard		x'iS&rd
 ridley		r'idleI
 riley		r'aIleI
 ripley		r'ipleI
@@ -6403,6 +6403,9 @@ stefan		$1 $alt $only
 stefanie	st'Ef&ni
 stephanie	st'Ef&ni
 sterling	st'Er#li~N
+steven		st'iveIN
+steve		st'i:v
+stevie		st'i:vi
 steward		st'uard
 stewart		st'uart
 stuart		st'uart
@@ -6494,6 +6497,7 @@ chalhoub	Sal#h'ub
 charlotte	$alt
 chevalier	Sevaj'e $only
 claret		kla*'e $only
+claude		kl'od#y
 clément		klem'&~ $only
 courtois	k,ur#tw'a $only
 damien		damj'&~
@@ -6512,12 +6516,14 @@ françoise	f*&~Nsw'azy
 françois	f*&~Nsw'a $only
 frédéric	frederik $text
 gonet		gon'e
+haydée		,aId'e
 hélène		helene $text
 janot		Z&~n'o
 jérôme		Ze*'omy
 jolie		Zol'i
 josette		Z,oz'Et#y
 julie		Z'uli
+lacroix		lak*w'a
 lafayette	$alt
 laurent		loR#&~ $only
 lautrec		lot*'Ek
@@ -6528,10 +6534,13 @@ margot		margô $text
 marie		maR#'i
 marjorie	márjori $text
 maurice		m,oR#'isy
+montserrat	mo~Nse#R#'a
 montigny	mo~tin^'y
 moreau		moR#'o
 olivier		olivj'e
 périssé		peR#is'e
+renée		R#en'e
+rené		R#en'e
 rocque		R#'Oky
 rosset		R#os'E $only
 sébastien	sebastiã $text
@@ -6576,10 +6585,13 @@ georg		ge'Or#g $only
 goldberg	gol#db'Er#g
 goldman		g'ol#dm&~N
 goldstein	g,ol#dst'aIN
+gottfried	g'Otf*i:t
+gottlieb	g'Otli:b
 gretchen	g*'EtSeIN
 groisman	g*'OIs#m&~N
 gruber		$1
 günther		$1
+hanover		han'over#
 hans		h'&~Ns#
 hardt		h'ar#t#
 hart		h'ar#t#
@@ -6641,6 +6653,7 @@ nader		$1
 neubarth	n'Oibart#
 nordhaus	n,Or#dh'aUs#
 nussbaum	n,us#b'aUN
+otto		$alt
 pfeifer		f'aIfer#
 pfeiffer	f'aIfer#
 richter		$1
@@ -6674,6 +6687,7 @@ stiglitz	$1
 theodor		t,eod'Or
 thunberg	$1
 trespach	t*es#p'ah
+ulrich		$1
 vogel		f'ogel#
 volkmann	f'Ol#km,&N
 wagner		v'agner#
@@ -6764,6 +6778,7 @@ lombardi	$2
 lorenzetti	$alt
 lorenzoni	l,o*e~Nz'oni
 luigi		lU'iZI
+lupi		l'upi
 macri		$1
 maestrini	$3
 mancini		$2
@@ -6912,6 +6927,8 @@ fujimoto	$alt2
 gablenz		g'able~Nt|s
 goffman		g'Ofm&N
 gyllenhaal	dZ'ile~Nh,Ol#
+hansen		h'&Ns,eN
+hanson		h'eNso~N
 harari		h,a*'a*i
 hasan		has'&~N
 hasegawa	h,aseg'aw&
@@ -6944,6 +6961,7 @@ ljubljana	liubliana $text
 longyearbyen	l,o~Ngi;er#b'i;eIN
 mahmoud		mahm'ud
 matsumoto	m,at|sum'otU
+mbiá		e~Nbi'a
 midlej		m'idlej
 miyazaki	mij,az'aki
 moscovis	m,osk'Ovis#
@@ -6969,6 +6987,7 @@ sheinbaum	S,eINb'aUN
 sloterdijk	zl,o#te#r#d'EIk
 stenio		st'enjU
 sterblitch	$1 $alt
+stieg		st'i:g
 suzuki		$2
 szabó		sab'o
 szafir		zaf'ir#
@@ -7015,6 +7034,7 @@ all		Ol# $only
 ?1 alt		'alt $only
 ?2 alt		'aUtS $only
 always		'OlweIs
+alzheimer	al#z'aIm3#r#
 american	,&m'E*ik&~N
 amsterdam	amsterdan $text
 analytic	$3
@@ -7031,6 +7051,7 @@ approach	&p*oUtS
 aria		$1 $only
 arlington	'ar#li~Nto~N
 artsy		'ar#t|si
+asperger	'as#per#g3#r#
 assembler	a#s'e~Nbl3#r#
 assembling	a#s'e~Nbli~N
 associated	a#s,osy'eIted#
@@ -7670,6 +7691,8 @@ fire		f'aI&r
 firewall	f,aI*yw'Ol#
 firmware	f,irmw'Er
 first		f'&rst
+fisher		f'iS3#r#
+fishing		f'iSi~N
 fitness		f'it#n,es
 five		f'aIvy
 flap		fl'Ep
@@ -8136,6 +8159,7 @@ lord		l'Or#d
 (los angeles)	l,oz||'&~NZelys#
 lost		l'Os#t#
 lounge		l'aUNZy
+loveless	l'OvylEs
 lover		l'Ov3#r#
 loving		l'Ovi~N
 (lower case)	l'oU3#r#||k'eIzI/
@@ -8661,6 +8685,7 @@ service		s'Er#visy
 serving		s'Er#vi~N
 setter		s'Et3#r#
 setting		s'Et#i~N
+setup		s,Et'&p
 seven		s'Ev,eN
 seventeen	sEveNt'iN
 seventy		s'EveNty
@@ -8949,6 +8974,7 @@ thinner		_^_EN
 third		T'&rd
 thirteen	T&rt'i~N
 thirty		T'&rty
+thousand	T'aUz&Nd
 threading	T'*Ed#iN
 thread		T'*Ed#I/
 three		t'*i
@@ -9412,6 +9438,7 @@ créole		k*e'Oly
 crevasse	k*ev'as
 crochet		crochê $text
 croissant	k*w,as'&~
+croix		k*w'a
 croquis		k*ok'i
 croupier	k*upj'e
 croupon		k*up'o~
@@ -9837,6 +9864,7 @@ spiegel		s#p'i:gel#
 spiel		s#p'i:l
 süddeutsche	zud'OItSe
 umlaut		'uml,aUt
+vorarlberg	fo*al#b'Er#g
 waffen		v'af,eN
 wehrmacht	ver#m'axt
 weimar		v'aImar#
@@ -9888,6 +9916,7 @@ etna		$alt
 fettuccine	f,et:utS'ine
 frutti		f*'ut#i
 fugato		fug'ato
+giorgi		$2 $alt $only
 giusto		dZ'usto
 gnocchi		n^'oki
 intaglio	iNt'al^o
@@ -10184,9 +10213,11 @@ ctesifonte	kte#zif'o~NtSy
 delhi		d'Eli
 devanagari	devanágari $text
 didascalicon	$3 $only
+dvorak		dI/v'O*ak
 dzaoudzi	dzaudz'i
 dzogchen	dz,OgtS'eIN
 enchiridion	,e~Nki*'id#io~N
+fiji		$1
 fuji		$1
 galatasaray	g,a#la#t,a#sa#*'aI
 göbekli		g,ob'Ekli
@@ -10212,6 +10243,7 @@ kinshasa	ki~NS'as&
 kiosk		ki'Os#kI/
 kioto		kiôto $text
 kiribati	$3
+kyoto		kiôto $text
 kosher		k'OSer#
 kremlin		krêmilim $text
 kuwait		kw'ait#
@@ -10244,6 +10276,7 @@ rastafari	$3
 reggae		R#'Eg,eI
 reggaeton	R#,Eget'oN
 reiki		$1
+rijndael	R#'aINd'al#
 safari		$2
 saraievo	s,a*aj'evU
 sarajevo	s,a*aj'evU
