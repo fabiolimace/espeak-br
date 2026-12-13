@@ -4143,6 +4143,615 @@ zoogleia	$alt
 zorra		$alt2
 
 
+// block of native names
+abilio		abílio $text
+abivio		abívio $text
+abner		ábner $text
+abraao		abraão $text
+abrao		abrão $text
+acacia		acácia $text
+acacio		acácio $text
+acrisio		acrísio $text
+adao		adão $text
+adelia		adélia $text
+adelio		adélio $text
+ademario	ademário $text
+adonis		adônis $text
+adria		ádria $text
+aecio		aécio $text
+afranio		afrânio $text
+agata		ágata $text
+agatha		ágata $text
+ailton		aílton $text
+aldora		$alt
+alexia		aléxia $text
+alison		álisson $text
+alisson		álisson $text
+allison		álisson $text
+allyson		álisson $text
+aloisio		aloísio $text
+aluisio		aluísio $text
+alvaro		álvaro $text
+alyson		álisson $text
+alysson		álisson $text
+amalia		amália $text
+amaury		amauri $text
+ambrosio	ambrósio $text
+amelia		amélia $text
+amelio		amélio $text
+america		américa $text
+americo		américo $text
+amilcar		amílcar $text
+amilton		amílton $text
+analia		anália $text
+anderson	ânderson $text
+andrea		andréa $text
+andre		andré $text
+andreia		andréia $text
+andressa	$alt2
+angela		ângela $text
+angelica	angélica $text
+angelo		ângelo $text
+anibal		aníbal $text
+anisia		anísia $text
+anisio		anísio $text
+antero		$alt
+anysio		anísio $text
+?1 antonia	antónia $text
+?2 antonia	antônia $text
+antonieta	$alt2
+?1 antonio	antónio $text
+?2 antonio	antônio $text
+apolinario	apolinário $text
+?1 apolonia	apolónia $text
+?2 apolonia	apolônia $text
+?1 apolonio	apolónio $text
+?2 apolonio	apolônio $text
+arao		arão $text
+araujo		araújo $text
+aristoteles	aristóteles $text
+arnobio		arnóbio $text
+arnoldo		$alt2
+?1 arsenio	arsénio $text
+?2 arsenio	arsênio $text
+ary		ari $text
+assuncao	assunção $text
+atila		átila $text
+atilio		atílio $text
+aurea		áurea $text
+aurelia		aurélia $text
+aurelio		aurélio $text
+avila		ávila $text
+ayrton		airton $text
+barbara		bárbara $text
+barboza		$alt
+barnabe		barnabé $text
+basilia		basília $text
+basilio		basílio $text
+benicio		benício $text
+boris		bóris $text
+brasilia	brasília $text
+braulio		bráulio $text
+brigida		brígida $text
+caique		caíque $text
+candida		cândida $text
+candido		cândido $text
+cassia		cássia $text
+cassio		cássio $text
+catia		cátia $text
+caua		cauã $text
+cauby		$2 $only
+caue		cauê $text
+cecilia		cecília $text
+cecilio		cecílio $text
+celia		célia $text
+celio		célio $text
+cesar		césar $text
+cesaria		cesária $text
+cesario		cesário $text
+cezar		césar $text
+cicera		cícera $text
+cicero		cícero $text
+cintia		cíntia $text
+clauber		cláuber $text
+claudia		cláudia $text
+claudio		cláudio $text
+cleber		cléber $text
+clecia		clécia $text
+clecio		clécio $text
+cleiton		clêiton $text
+clemencia	clemência $text
+clemerson	$1 $alt
+cleo		cléu	$text
+cleverson	$1 $alt
+clovis		clóvis $text
+conceicao	conceição $text
+constancia	constância $text
+constancio	constâncio $text
+consuelo	$alt2
+cornelia	cornélia $text
+cornelio	cornélio $text
+cristovao	cristóvão $text
+cristovão	cristóvão $text
+damiao		damião $text
+dani		dâni $text
+danubia		danúbia $text
+darcy		$2
+dario		dário $text
+debora		débora $text
+decio		décio $text
+demetrio	demétrio $text
+demetrius	demétrius $text
+denis		dênis $text
+deoclecio	deoclécio $text
+deodora		d,eod'O*&
+diego		$alt2
+diogenes	diógenes $text
+dionisia	dionísia $text
+dionisio	dionísio $text
+kleber		cléber $text
+kleverson	$1 $alt
+?1 domenica	doménica $text
+?2 domenica	domênica $text
+?1 domenico	doménico $text
+?2 domenico	domênico $text
+doris		dóris $text
+doroteia	$alt
+dulcineia	$alt
+eder		éder $text
+ederson		éderson $text
+edesio		edésio $text
+edipo		édipo $text
+efigenia	efigênia $text
+efigenio	efigênio $text
+egidia		egídia $text
+egidio		egídio $text
+elcio		élcio $text
+elder		hélder $text
+eleonora	$alt2
+elida		élida $text
+eliezer		eliézer $text
+elio		hélio $text
+elisangela	elisângela $text
+elisia		elísia $text
+elisio		elísio $text
+elizangela	elisângela $text
+eloa		eloá $text
+eloisa		eloísa $text
+eloise		eloíse $text
+emilia		emília $text
+emilio		emílio $text
+encarnacao	encarnação $text
+enio		ênio $text
+epitacio	epitácio $text
+erica		érica $text
+erico		érico $text
+erika		érica $text
+esau		esaú $text
+esdras		ésdras $text
+estacio		estácio $text
+estefania	estefânia $text
+estefano	estéfano $text
+estevao		estêvão $text
+estevao		estêvão $text
+estevão		estêvão $text
+eufrasia	eufrásia $text
+eufrasio	eufrásio $text
+?1 eugenio	eugénio $text
+?2 eugenio	eugênio $text
+eulalia		eulália $text
+eulalio		eulálio $text
+euler		êuler $text
+euridice	eurídice $text
+euripedes	eurípedes $text
+eusebio		eusébio $text
+eustaquio	eustáquio $text
+everton		éverton $text
+ewerton		éverton $text
+fabia		fábia $text
+fabio		fábio $text
+fabiola		fabíola $text
+fabricia	fabrícia $text
+fabricio	fabrício $text
+fagner		fágner $text
+fatima		fátima $text
+felicia		felícia $text
+felicio		felício $text
+felix		félix $text
+fidelis		fidélis $text
+flavia		flávia $text
+flavio		flávio $text
+florencia	florência $text
+florencio	florêncio $text
+francilio	francílio $text
+?1 gardenia	gardénia $text
+?2 gardenia	gardênia $text
+gastao		gastão $text
+genesia		genésia $text
+genesio		genésio $text
+georgia		geórgia $text
+gerson		$alt
+getulio		getúlio $text
+glauber		gláuber $text
+glaucia		gláucia $text
+glaucio		gláucio $text
+gleisi		$1 $only
+gleiton		glêiton $text
+gloria		glória $text
+goncalo		gonçalo $text
+goncalves	golçalves $text
+grazi		g*'azi $only
+gregoria	gregória $text
+gregorio	gregório $text
+guimaraes	guimarães $text
+hamilton	hamílton $text
+haroldo		$alt2
+helder		hélder $text
+helia		hélia $text
+helio		hélio $text
+heloisa		heloísa $text
+heloise		heloíse $text
+henriqueta	$alt2
+herminia	hermínia $text
+herminio	hermínio $text
+higor		ígor $text
+hilaria		hilária $text
+hilario		hilário $text
+hipolito	hipólito $text
+honorio		honório $text
+horacio		horácio $text
+hortencia	hortência $text
+hortencio	hortêncio $text
+hypolito	hipólito $text
+icaro		ícaro $text
+ignacio		ignácio $text
+igor		ígor $text
+inacia		inácia $text
+inacio		inácio $text
+ines		inês $text
+inocencia	inocência $text
+inocencio	inocêncio $text
+iris		íris $text
+isadora		$alt
+isaias		isaías $text
+isis		ísis $text
+itala		ítala $text
+italo		ítalo $text
+iuri		iúri $text
+ivanete		$alt
+izadora		$alt
+jader		jáder $text
+janaina		janaína $text
+janete		$alt
+janio		jânio $text
+januaria	januária $text
+januario	januário $text
+javier		h,avi'E*
+jeferson	jéferson $text
+jefferson	jéferson $text
+jenifer		jênifer $text
+jennifer	jênifer $text
+jeova		jeová $text
+?1 jeronimo	jerónimo $text
+?2 jeronimo	jerônimo $text
+jessica		jéssica $text
+jesuina		jesuína $text
+jesuino		jesuíno $text
+joao		joão $text
+joice		$alt
+?1 jonata	jónata $text
+?2 jonata	jônata $text
+?1 jonatas	jónatas $text
+?2 jonatas	jônatas $text
+josafa		josafá $text
+jose		josé $text
+joselia		josélia $text
+joselio		josélio $text
+josue		josué $text
+julia		júlia $text
+julieta		$alt2
+juliete		$alt
+juliette	$alt
+julio		júlio $text
+junia		júnia $text
+junio		júnio $text
+juvencio	juvêncio $text
+kaique		kaíque $text
+kassia		kássia $text
+kassio		kássio $text
+katia		kátia $text
+kaua		kauã $text
+kaue		kauê $text
+kecia		kécia $text
+kelvia		kélvia $text
+kenia		kênia $text
+kesia		késia $text
+kessia		késsia $text
+kilvia		kílvia $text
+laercia		laércia $text
+laercio		laércio $text
+laisa		laísa $text
+lais		laís $text
+laurencio	laurêncio $text
+lavinia		lavínia $text
+lazaro		lázaro $text
+leitte		leite $text
+lelia		lélia $text
+lelio		lélio $text
+leo		léo $text
+leoncio		leôncio $text
+leonidas	leônidas $text
+leopoldo	$alt2
+leticia		letícia $text
+levy		levi $text
+lidia		lídia $text
+liduina		liduína $text
+ligia		lígia $text
+lilia		lília $text
+liliam		líliam $text
+lilian		lílian $text
+liria		líria $text
+lirio		lírio $text
+livia		lívia $text
+livio		lívio $text
+lola		lôla $text
+lourdes		lurdes $text
+lourenca	lourença $text
+lourenco	lourenço $text
+lucelia		lucélia $text
+lucelio		lucélio $text
+lucia		lúcia $text
+lucilia		lucília $text
+lucilio		lucílio $text
+lucineia	lucinéia $text
+luciola		lucíola $text
+lucio		lúcio $text
+lucrecia	lucrécia $text
+luisa		luísa $text
+luis		luís $text
+luiza		luísa $text
+lupercio	lupércio $text
+lydia		lídia $text
+lygia		lígia $text
+magalhaes	magalhães $text
+magnolia	magnólia $text
+maicon		máicon $text
+maira		maíra $text
+maisa		maísa $text
+maite		maitê $text
+marcia		márcia $text
+marcilia	marcília $text
+marcilio	marcílio $text
+marcio		márcio $text
+marcius		március $text
+marcus		marcos $text
+mariangela	mariângela $text
+marilia		marília $text
+mari		mári $text
+mario		mário $text
+markus		marcos $text
+matogrosso	m,atog*'osU
+matusalem	matusalém $text
+mauricia	maurícia $text
+mauricio	maurício $text
+maysa		maísa $text
+melania		melânia $text
+melquiades	melquíades $text
+michel		$alt
+(michel temer)	michel têmer $text
+militao		militão $text
+milton		mílton $text
+miqueias	miquéias $text
+miria		miriã $text
+miriam		mírian $text
+míriam		mírian $text
+mirian		mírian $text
+moises		moisés $text
+?1 monica	mónica $text
+?2 monica	mônica $text
+mucio		múcio $text
+nadia		nádia $text
+narcisio	narcísio $text
+natalia		natália $text
+natalicia	natalícia $text
+natalicio	natalício $text
+nazare		nazaré $text
+nelia		nélia $text
+nelio		nélio $text
+nicolas		nícolas $text
+nidia		nídia $text
+nilton		nílton $text
+nivea		nívea $text
+nivia		nívia $text
+noelia		noélia $text
+?1 noemia	noémia $text
+?2 noemia	noêmia $text
+nubia		núbia $text
+octavio		octávio $text
+ofelia		ofélia $text
+olimpia		olímpia $text
+olimpio		olímpio $text
+olivia		olívia $text
+olivio		olívio $text
+olympia		olímpia $text
+olympio		olímpio $text
+onofre		$alt
+oseias		oséias $text
+oswaldo		osvaldo $text
+oswald		ôsvald $text
+otacilia	otacília $text
+otacilio	otacílio $text
+otavia		otávia $text
+otavio		otávio $text
+otoni		otôni $text
+pamela		pâmela $text
+paola		$alt2
+paolo		$alt2
+paschoal	pasqual $text
+patricia	patrícia $text
+patricio	patrício $text
+penelope	penélope $text
+pericles	péricles $text
+perola		pérola $text
+persio		pérsio $text
+petronio	petrônio $text
+petrucio	petrúcio $text
+placido		plácido $text
+plinio		plínio $text
+porfirio	porfírio $text
+quesia		késia $text
+quezia		késia $text
+quiteria	quitéria $text
+quiterio	quitério $text
+rabello		$alt2
+rabelo		$alt2
+rachael		raquel $text
+rachel		raquel $text
+raisa		raísa $text
+raissa		raíssa $text
+raiza		raísa $text
+ramao		ramão $text
+raul		raú $text
+rebelo		$alt2
+regis		régis $text
+richarlison	richárlisson $text
+roberia		robéria $text
+roberio		robério $text
+rogeria		rogéria $text
+rogerio		rogério $text
+romao		romão $text
+romario		romário $text
+romero		$alt
+?1 romulo	rómulo $text
+?2 romulo	rômulo $text
+rosalia		rosália $text
+rosangela	rosângela $text
+rosaria		rosária $text
+rosario		rosário $text
+rubia		rúbia $text
+salomao		salomão $text
+salvio		sálvio $text
+sansao		sansão $text
+sant'anna	santana $text
+satiro		sátiro $text
+saul		saú $text
+savia		sávia $text
+savio		sávio $text
+sebastiao	sebastião $text
+sergia		sérgia $text
+sergio		sérgio $text
+silveria	silvéria $text
+silverio	silvério $text
+silvero		silvéro $text
+silvia		sílvia $text
+silvio		sílvio $text
+simao		simão $text
+simeao		simeão $text
+simoes		simões $text
+simplicio	simplício $text
+sinesio		sinésio $text
+socrates	sócrates $text
+sonia		sônia $text
+sostenes	sóstenes $text
+suelen		suélen $text
+sylvia		sílvia $text
+synesio		sinésio $text
+tabata		tábata $text
+tacia		tácia $text
+tacio		tácio $text
+taina		tainá $text
+taisa		taísa $text
+taise		taíse $text
+tamiris		tamíris $text
+tania		tânia $text
+tarcisio	tarcísio $text
+tati		táti $text
+teodora		t,eod'O*&
+teofila		teófila $text
+teofilo		teófilo $text
+teo		téo $text
+teotonio	teotônio $text
+tercia		tércia $text
+tercio		tércio $text
+thaisa		taísa $text
+thais		taís $text
+thays		taís $text
+theo		téo $text
+thiarley	t#i'ar#leI
+tiberio		tibério $text
+tiburcio	tibúrcio $text
+timoteo		timóteo $text
+tomasia		tomásia $text
+toni		tôni $text
+tulio		túlio $text
+ubirata		ubiratã $text
+uelinton	uélinton $text
+ueslei		uéslei $text
+urania		urânia $text
+ursula		úrsula $text
+vagner		vágner $text
+valdineia	valdinéia $text
+valerio		valério $text
+valquiria	valquíria $text
+valter		válter $text
+vanessa		$alt2
+vania		vânia $text
+vanio		vânio $text
+venancia	venância $text
+venancio	venâncio $text
+verissimo	veríssimo $text
+wanessa		vanessa $text
+?1 veronica	verónica $text
+?2 veronica	verônica $text
+vanderson	vânderson $text
+vicencia	vicência $text
+victoria	victória $text
+victorio	victório $text
+victor		víctor $text
+viktor		víctor $text
+vinicio		vinício $text
+vinicius	vinícius $text
+vini		víni $text
+virgilia	virgília $text
+virgilio	virgílio $text
+virginia	virgínia $text
+virginio	virgínio $text
+vitoria		vitória $text
+vitorio		vitório $text
+vitor		vítor $text
+vivian		vívian $text
+vladia		vládia $text
+waldemar	valdemar $text
+waldemir	valdemir $text
+waldir		valdir $text
+waldo		valdo $text
+walfredo	valfredo $text
+walter		válter $text
+wanda		vanda $text
+wanderley	vanderlei $text
+wanderson	vânderson $text
+wandinha	vandinha $text
+wando		vando $text
+welinton	wélinton $text
+wellington	wélinton $text
+wellinton	wélinton $text
+welma		velma $text
+wenceslau	venceslau $text
+weslei		wéslei $text
+wesley		wéslei $text
+wilma		vilma $text
+wladia		vládia $text
+wládia		vládia $text
+wladimir	vladimir $text
+wladson		vládson $text
+wládson		vládson $text
+wlad		vlad $text
+yuri		iúri $text
+zaira		zaíra $text
+zelia		zélia $text
+zelio		zélio $text
+
+
 // block of company and product names
 access		'aks,Es
 acer		'eIs3#r#
@@ -5310,615 +5919,6 @@ supergirl	s,uperg'&:l/2
 superman	s,uperm'eIN
 tenshinhan	te~NSi~Nh&~N
 yamcha		i'&~NtS&
-
-
-// block of native names
-abilio		abílio $text
-abivio		abívio $text
-abner		ábner $text
-abraao		abraão $text
-abrao		abrão $text
-acacia		acácia $text
-acacio		acácio $text
-acrisio		acrísio $text
-adao		adão $text
-adelia		adélia $text
-adelio		adélio $text
-ademario	ademário $text
-adonis		adônis $text
-adria		ádria $text
-aecio		aécio $text
-afranio		afrânio $text
-agata		ágata $text
-agatha		ágata $text
-ailton		aílton $text
-aldora		$alt
-alexia		aléxia $text
-alison		álisson $text
-alyson		álisson $text
-alisson		álisson $text
-alysson		álisson $text
-allison		álisson $text
-allyson		álisson $text
-aloisio		aloísio $text
-aluisio		aluísio $text
-alvaro		álvaro $text
-amalia		amália $text
-amaury		amauri $text
-ambrosio	ambrósio $text
-amelia		amélia $text
-amelio		amélio $text
-america		américa $text
-americo		américo $text
-amilcar		amílcar $text
-amilton		amílton $text
-analia		anália $text
-anderson	ânderson $text
-andrea		andréa $text
-andre		andré $text
-andreia		andréia $text
-andressa	$alt2
-angela		ângela $text
-angelica	angélica $text
-angelo		ângelo $text
-anibal		aníbal $text
-anisia		anísia $text
-anisio		anísio $text
-anysio		anísio $text
-antero		$alt
-?1 antonia	antónia $text
-?2 antonia	antônia $text
-antonieta	$alt2
-?1 antonio	antónio $text
-?2 antonio	antônio $text
-apolinario	apolinário $text
-?1 apolonia	apolónia $text
-?2 apolonia	apolônia $text
-?1 apolonio	apolónio $text
-?2 apolonio	apolônio $text
-arao		arão $text
-araujo		araújo $text
-aristoteles	aristóteles $text
-arnobio		arnóbio $text
-arnoldo		$alt2
-?1 arsenio	arsénio $text
-?2 arsenio	arsênio $text
-ary		ari $text
-assuncao	assunção $text
-atila		átila $text
-atilio		atílio $text
-aurea		áurea $text
-aurelia		aurélia $text
-aurelio		aurélio $text
-avila		ávila $text
-ayrton		airton $text
-barbara		bárbara $text
-barboza		$alt
-barnabe		barnabé $text
-basilia		basília $text
-basilio		basílio $text
-benicio		benício $text
-boris		bóris $text
-brasilia	brasília $text
-braulio		bráulio $text
-brigida		brígida $text
-caique		caíque $text
-candida		cândida $text
-candido		cândido $text
-cassia		cássia $text
-cassio		cássio $text
-catia		cátia $text
-caua		cauã $text
-caue		cauê $text
-cauby		$2 $only
-cecilia		cecília $text
-cecilio		cecílio $text
-celia		célia $text
-celio		célio $text
-cesar		césar $text
-cezar		césar $text
-cesaria		cesária $text
-cesario		cesário $text
-cicera		cícera $text
-cicero		cícero $text
-cintia		cíntia $text
-clauber		cláuber $text
-claudia		cláudia $text
-claudio		cláudio $text
-cleber		cléber $text
-kleber		cléber $text
-clecia		clécia $text
-clecio		clécio $text
-cleiton		clêiton $text
-clemencia	clemência $text
-clemerson	$1 $alt
-cleverson	$1 $alt
-kleverson	$1 $alt
-cleo		cléu	$text
-clovis		clóvis $text
-conceicao	conceição $text
-constancia	constância $text
-constancio	constâncio $text
-consuelo	$alt2
-cornelia	cornélia $text
-cornelio	cornélio $text
-cristovao	cristóvão $text
-cristovão	cristóvão $text
-damiao		damião $text
-dani		dâni $text
-danubia		danúbia $text
-darcy		$2
-dario		dário $text
-debora		débora $text
-decio		décio $text
-demetrio	demétrio $text
-demetrius	demétrius $text
-denis		dênis $text
-deoclecio	deoclécio $text
-deodora		d,eod'O*&
-diego		$alt2
-diogenes	diógenes $text
-dionisia	dionísia $text
-dionisio	dionísio $text
-?1 domenica	doménica $text
-?2 domenica	domênica $text
-?1 domenico	doménico $text
-?2 domenico	domênico $text
-doris		dóris $text
-doroteia	$alt
-dulcineia	$alt
-eder		éder $text
-ederson		éderson $text
-edesio		edésio $text
-edipo		édipo $text
-efigenia	efigênia $text
-efigenio	efigênio $text
-egidia		egídia $text
-egidio		egídio $text
-elcio		élcio $text
-elder		hélder $text
-eleonora	$alt2
-elida		élida $text
-eliezer		eliézer $text
-elio		hélio $text
-elisangela	elisângela $text
-elizangela	elisângela $text
-elisia		elísia $text
-elisio		elísio $text
-eloa		eloá $text
-eloisa		eloísa $text
-eloise		eloíse $text
-emilia		emília $text
-emilio		emílio $text
-encarnacao	encarnação $text
-enio		ênio $text
-epitacio	epitácio $text
-erica		érica $text
-erika		érica $text
-erico		érico $text
-esau		esaú $text
-esdras		ésdras $text
-estacio		estácio $text
-estefania	estefânia $text
-estefano	estéfano $text
-estevao		estêvão $text
-estevao		estêvão $text
-estevão		estêvão $text
-eufrasia	eufrásia $text
-eufrasio	eufrásio $text
-?1 eugenio	eugénio $text
-?2 eugenio	eugênio $text
-eulalia		eulália $text
-eulalio		eulálio $text
-euler		êuler $text
-euridice	eurídice $text
-euripedes	eurípedes $text
-eusebio		eusébio $text
-eustaquio	eustáquio $text
-everton		éverton $text
-ewerton		éverton $text
-fabia		fábia $text
-fabio		fábio $text
-fabiola		fabíola $text
-fabricia	fabrícia $text
-fabricio	fabrício $text
-fagner		fágner $text
-fatima		fátima $text
-felicia		felícia $text
-felicio		felício $text
-felix		félix $text
-fidelis		fidélis $text
-flavia		flávia $text
-flavio		flávio $text
-florencia	florência $text
-florencio	florêncio $text
-francilio	francílio $text
-?1 gardenia	gardénia $text
-?2 gardenia	gardênia $text
-gastao		gastão $text
-genesia		genésia $text
-genesio		genésio $text
-georgia		geórgia $text
-gerson		$alt
-getulio		getúlio $text
-gleisi		$1 $only
-gleiton		glêiton $text
-glauber		gláuber $text
-glaucia		gláucia $text
-glaucio		gláucio $text
-gloria		glória $text
-goncalo		gonçalo $text
-goncalves	golçalves $text
-grazi		g*'azi $only
-gregoria	gregória $text
-gregorio	gregório $text
-guimaraes	guimarães $text
-hamilton	hamílton $text
-haroldo		$alt2
-helder		hélder $text
-helia		hélia $text
-helio		hélio $text
-heloisa		heloísa $text
-heloise		heloíse $text
-henriqueta	$alt2
-herminia	hermínia $text
-herminio	hermínio $text
-higor		ígor $text
-hilaria		hilária $text
-hilario		hilário $text
-hipolito	hipólito $text
-hypolito	hipólito $text
-honorio		honório $text
-horacio		horácio $text
-hortencia	hortência $text
-hortencio	hortêncio $text
-icaro		ícaro $text
-igor		ígor $text
-inacia		inácia $text
-inacio		inácio $text
-ignacio		ignácio $text
-ines		inês $text
-inocencia	inocência $text
-inocencio	inocêncio $text
-iris		íris $text
-isadora		$alt
-izadora		$alt
-isaias		isaías $text
-isis		ísis $text
-itala		ítala $text
-italo		ítalo $text
-iuri		iúri $text
-ivanete		$alt
-jader		jáder $text
-janaina		janaína $text
-janete		$alt
-janio		jânio $text
-januaria	januária $text
-januario	januário $text
-javier		h,avi'E*
-jeferson	jéferson $text
-jefferson	jéferson $text
-jenifer		jênifer $text
-jennifer	jênifer $text
-jeova		jeová $text
-?1 jeronimo	jerónimo $text
-?2 jeronimo	jerônimo $text
-jessica		jéssica $text
-jesuina		jesuína $text
-jesuino		jesuíno $text
-joao		joão $text
-joice		$alt
-?1 jonata	jónata $text
-?2 jonata	jônata $text
-?1 jonatas	jónatas $text
-?2 jonatas	jônatas $text
-josafa		josafá $text
-jose		josé $text
-joselia		josélia $text
-joselio		josélio $text
-josue		josué $text
-julia		júlia $text
-julieta		$alt2
-juliete		$alt
-juliette	$alt
-julio		júlio $text
-junia		júnia $text
-junio		júnio $text
-juvencio	juvêncio $text
-kaique		kaíque $text
-kassia		kássia $text
-kassio		kássio $text
-katia		kátia $text
-kaua		kauã $text
-kaue		kauê $text
-kecia		kécia $text
-kenia		kênia $text
-kesia		késia $text
-kessia		késsia $text
-kelvia		kélvia $text
-kilvia		kílvia $text
-laercia		laércia $text
-laercio		laércio $text
-laisa		laísa $text
-lais		laís $text
-laurencio	laurêncio $text
-lavinia		lavínia $text
-lazaro		lázaro $text
-leitte		leite $text
-lelia		lélia $text
-lelio		lélio $text
-leo		léo $text
-leoncio		leôncio $text
-leonidas	leônidas $text
-leopoldo	$alt2
-leticia		letícia $text
-levy		levi $text
-lidia		lídia $text
-lydia		lídia $text
-liduina		liduína $text
-ligia		lígia $text
-lygia		lígia $text
-lilia		lília $text
-liliam		líliam $text
-lilian		lílian $text
-liria		líria $text
-lirio		lírio $text
-livia		lívia $text
-livio		lívio $text
-lola		lôla $text
-lourdes		lurdes $text
-lourenca	lourença $text
-lourenco	lourenço $text
-lucelia		lucélia $text
-lucelio		lucélio $text
-lucia		lúcia $text
-lucilia		lucília $text
-lucilio		lucílio $text
-lucineia	lucinéia $text
-luciola		lucíola $text
-lucio		lúcio $text
-lucrecia	lucrécia $text
-luisa		luísa $text
-luis		luís $text
-luiza		luísa $text
-lupercio	lupércio $text
-magalhaes	magalhães $text
-magnolia	magnólia $text
-maicon		máicon $text
-maira		maíra $text
-maisa		maísa $text
-maysa		maísa $text
-maite		maitê $text
-marcia		márcia $text
-marcilia	marcília $text
-marcilio	marcílio $text
-marcio		márcio $text
-marcius		március $text
-marcus		marcos $text
-markus		marcos $text
-mariangela	mariângela $text
-mari		mári $text
-marilia		marília $text
-mario		mário $text
-matogrosso	m,atog*'osU
-matusalem	matusalém $text
-mauricia	maurícia $text
-mauricio	maurício $text
-melania		melânia $text
-melquiades	melquíades $text
-michel		$alt
-(michel temer)	michel têmer $text
-militao		militão $text
-milton		mílton $text
-miqueias	miquéias $text
-miria		miriã $text
-míriam		mírian $text
-miriam		mírian $text
-mirian		mírian $text
-moises		moisés $text
-?1 monica	mónica $text
-?2 monica	mônica $text
-mucio		múcio $text
-nadia		nádia $text
-narcisio	narcísio $text
-natalia		natália $text
-natalicia	natalícia $text
-natalicio	natalício $text
-nazare		nazaré $text
-nelia		nélia $text
-nelio		nélio $text
-nicolas		nícolas $text
-nidia		nídia $text
-nilton		nílton $text
-nivea		nívea $text
-nivia		nívia $text
-noelia		noélia $text
-?1 noemia	noémia $text
-?2 noemia	noêmia $text
-nubia		núbia $text
-octavio		octávio $text
-ofelia		ofélia $text
-olimpia		olímpia $text
-olympia		olímpia $text
-olimpio		olímpio $text
-olympio		olímpio $text
-olivia		olívia $text
-olivio		olívio $text
-onofre		$alt
-oseias		oséias $text
-oswald		ôsvald $text
-oswaldo		osvaldo $text
-otacilia	otacília $text
-otacilio	otacílio $text
-otavia		otávia $text
-otavio		otávio $text
-otoni		otôni $text
-pamela		pâmela $text
-paola		$alt2
-paolo		$alt2
-paschoal	pasqual $text
-patricia	patrícia $text
-patricio	patrício $text
-penelope	penélope $text
-pericles	péricles $text
-perola		pérola $text
-persio		pérsio $text
-petronio	petrônio $text
-petrucio	petrúcio $text
-placido		plácido $text
-plinio		plínio $text
-porfirio	porfírio $text
-quesia		késia $text
-quezia		késia $text
-quiteria	quitéria $text
-quiterio	quitério $text
-rachael		raquel $text
-rachel		raquel $text
-rabelo		$alt2
-rebelo		$alt2
-rabello		$alt2
-raisa		raísa $text
-raissa		raíssa $text
-raiza		raísa $text
-ramao		ramão $text
-raul		raú $text
-regis		régis $text
-richarlison	richárlisson $text
-roberia		robéria $text
-roberio		robério $text
-rogeria		rogéria $text
-rogerio		rogério $text
-romao		romão $text
-romario		romário $text
-romero		$alt
-?1 romulo	rómulo $text
-?2 romulo	rômulo $text
-rosalia		rosália $text
-rosangela	rosângela $text
-rosaria		rosária $text
-rosario		rosário $text
-rubia		rúbia $text
-salomao		salomão $text
-salvio		sálvio $text
-sansao		sansão $text
-sant'anna	santana $text
-satiro		sátiro $text
-saul		saú $text
-savia		sávia $text
-savio		sávio $text
-sebastiao	sebastião $text
-sergia		sérgia $text
-sergio		sérgio $text
-silveria	silvéria $text
-silverio	silvério $text
-silvero		silvéro $text
-silvia		sílvia $text
-sylvia		sílvia $text
-silvio		sílvio $text
-simao		simão $text
-simeao		simeão $text
-simoes		simões $text
-simplicio	simplício $text
-sinesio		sinésio $text
-synesio		sinésio $text
-socrates	sócrates $text
-sonia		sônia $text
-sostenes	sóstenes $text
-suelen		suélen $text
-tabata		tábata $text
-tacia		tácia $text
-tacio		tácio $text
-taina		tainá $text
-taisa		taísa $text
-taise		taíse $text
-tamiris		tamíris $text
-tania		tânia $text
-tarcisio	tarcísio $text
-tati		táti $text
-teodora		t,eod'O*&
-teofila		teófila $text
-teofilo		teófilo $text
-teo		téo $text
-teotonio	teotônio $text
-tercia		tércia $text
-tercio		tércio $text
-thais		taís $text
-thays		taís $text
-thaisa		taísa $text
-theo		téo $text
-thiarley	t#i'ar#leI
-tiberio		tibério $text
-tiburcio	tibúrcio $text
-timoteo		timóteo $text
-tomasia		tomásia $text
-toni		tôni $text
-tulio		túlio $text
-ubirata		ubiratã $text
-uelinton	uélinton $text
-ueslei		uéslei $text
-urania		urânia $text
-ursula		úrsula $text
-vagner		vágner $text
-valdineia	valdinéia $text
-valerio		valério $text
-valquiria	valquíria $text
-valter		válter $text
-vanessa		$alt2
-wanessa		vanessa $text
-vania		vânia $text
-vanio		vânio $text
-venancia	venância $text
-venancio	venâncio $text
-verissimo	veríssimo $text
-?1 veronica	verónica $text
-?2 veronica	verônica $text
-vicencia	vicência $text
-victoria	victória $text
-victorio	victório $text
-victor		víctor $text
-viktor		víctor $text
-vini		víni $text
-vinicio		vinício $text
-vinicius	vinícius $text
-virgilia	virgília $text
-virgilio	virgílio $text
-virginia	virgínia $text
-virginio	virgínio $text
-vitoria		vitória $text
-vitorio		vitório $text
-vitor		vítor $text
-vivian		vívian $text
-vladia		vládia $text
-waldemar	valdemar $text
-waldo		valdo $text
-waldemir	valdemir $text
-waldir		valdir $text
-walfredo	valfredo $text
-walter		válter $text
-wanda		vanda $text
-wando		vando $text
-wandinha	vandinha $text
-wenceslau	venceslau $text
-wanderley	vanderlei $text
-vanderson	vânderson $text
-wanderson	vânderson $text
-welinton	wélinton $text
-wellington	wélinton $text
-wellinton	wélinton $text
-weslei		wéslei $text
-wesley		wéslei $text
-welma		velma $text
-wilma		vilma $text
-wlad		vlad $text
-wládia		vládia $text
-wladia		vládia $text
-wladimir	vladimir $text
-wládson		vládson $text
-wladson		vládson $text
-yuri		iúri $text
-zaira		zaíra $text
-zelia		zélia $text
-zelio		zélio $text
 
 
 // block of english names
