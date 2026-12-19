@@ -452,7 +452,7 @@ phoneme N            // polimorphic nasal consonant used in syllable coda
   ENDIF
 
   IF thisPh(isWordEnd) AND nextPh(isVowel) THEN
-    IF prevPh(#o) OR prevPh(#u) THEN
+    IF prevPh(o~) OR prevPh(u~) THEN
       CALL Nw
     ELIF prevPh(#e) OR prevPh(#i) THEN
       CALL pt/N/
