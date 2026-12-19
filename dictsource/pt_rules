@@ -214,8 +214,6 @@ ũ	ũ	// u + U+0303 = U+0169
         assion (_  'aS&N    // passion, compassion
         ation (_   'eIS&N   // information, *embromation
 
-        a (City_   'a       // fatality, sexuality
-
     // in acronyms like 'A.B.C.'
      _) a (HC_     ,a
     // in acronyms like 'C.B.A.'
@@ -1162,7 +1160,7 @@ _redar) gu (A      gw
         iption (_   'ipS&N // description, transcription
         ition (_   'iS&N   // addition, position, tradition
 
-        i (City_   'i      // capability, durability
+     C) i (ty_+    =i      // fatality (a), capability (i), intensity (en), security (u)
 
 //   @) ically (_  =ik&li  // academically, satanically (4th!)
 
@@ -2011,8 +2009,6 @@ _alvor) o (çL01_   O
         ussion (_  '&S&N    // discussion, repercussion
         ution (_   'juS&N   // contribution, execution
      l) ution (_   'uS&N    // revolution, solution
-
-        u (City_   'u       // community, security
 
     // in acronyms like 'A.B.C.'
      _) u (HC_     ,u
