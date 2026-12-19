@@ -638,6 +638,7 @@ cgi	$abbrev
 cgu	$abbrev
 chesf	chésfe $text
 cic	s'ikI/ $only
+cicd	$abbrev
 cid	s'id#I/ $only
 cie	$abbrev
 cies	si'Es#
@@ -1216,7 +1217,6 @@ rbi	$abbrev
 rca	$abbrev
 rced	$abbrev
 rda	$abbrev
-rem	$abbrev
 rfa	$abbrev
 rfi	$abbrev
 rfid	$abbrev
@@ -4932,6 +4932,7 @@ libreoffice	l'ib*y||'Ofisy
 loggi		$1 $alt
 logitech	l,oZit'EkI/
 longman		$1 $only
+l'oréal		lo*e'al#
 (los angeles times)	l,oz||'&~NZelys#||t'aImys
 mach		m'ak $only
 mac		m'Ek $only
@@ -6518,6 +6519,7 @@ frédéric	frederik $text
 gonet		gon'e
 haydée		,aId'e
 hélène		helene $text
+irigaray	iR#igaR#'E
 janot		Z&~n'o
 jérôme		Ze*'omy
 jolie		Zol'i
@@ -6716,6 +6718,7 @@ alberti		$2
 alfieri		$3 $alt
 andretti	,&~Nd*'Et#i
 antonini	$3
+armani		$2
 augustini	$3
 bacchi		$1
 bacci		b'asi
@@ -6763,6 +6766,7 @@ gianecchini	gianequine $text
 giannetti	$alt
 giardini	Z,iar#d#'ini
 giordani	$3
+giorgi		$2 $alt $only
 giorgia		$2 $alt
 giorgio		$2 $alt
 giovanni	$3
@@ -7291,7 +7295,6 @@ cash		k'ES
 cashmere	kaSym'ir#
 casting		k'Est#i~N
 castries	ka#s#t*'is#
-casus		$1
 catcher		k'EtS3#r#
 catch		k'EtS
 catering	k'eIteriN
@@ -7417,7 +7420,6 @@ copywriter	k,Opir'aIt3#r#
 copywriting	k,Opir'aIt#i~N
 cornell		$1 $alt
 corner		k'Or#n3#r#
-cortile		kor#t'ile
 cosplay		k,Os#pl'eI
 cotswold	k'Ot|swol#d
 counterglow	k,aUNter#gl'ow
@@ -7469,6 +7471,7 @@ cyberbullying	s,aIber#b'uliN
 cyberpunk	s,aIber#p'&Nk
 cyber		s'aIb3#r#
 cyborg		s,aIb'OrgI/
+cycle		s'aIkol#
 daily		d'eIli
 dancer		d'e~Ns3#r#
 dancing		d'e~Nsi~N
@@ -7613,6 +7616,7 @@ encoding	e~Nk'oUd#i~N
 ?2 end		'e~Nd $u+ $only
 ending		'e~Nd#i~N
 endomarketing	eNdoUm'ar#ket#iN
+endpoint	e~Ndp'oINt#
 energy		$1 $only
 engineer	e~NdZIn'i3#r#
 engineering	e~NdZIn'iri~N
@@ -7655,6 +7659,7 @@ falcon		f'al#ko~N
 falkland	f'Ol#kl&~Nd#
 fall		f'Ol#
 family		$1
+fanpage		f,&~Np'eIZ
 fantasy		f'&~Ntazi
 faraday		f'a*ad,eI
 farad		f'a*ad#
@@ -7675,7 +7680,7 @@ fighter		f'aIt3#r#
 fight		f'aIt#
 fighting	f'aIt#i~N
 ?1 file		f'aIl
-?2 file		f'aIU
+?2 file		f'aIly
 filter		f'il#t3#r#
 finance		f'aIn&~Ns
 financial	f,aIn'&~NSal#
@@ -7910,6 +7915,7 @@ hiperlink	,iper#l'iNk
 (hip hop)	h'ip||h'Op
 hippie		h'ipi
 hipster		_^_EN
+his		hiz $only
 history		h'istori
 (hi tech)	h,aI||t'EkI/
 hit		h'it#
@@ -8054,7 +8060,6 @@ key		k'i
 keynote		k,in'oUt#
 keyword		k,iw'or#d#
 kiev		$alt
-kigali		kig'ali
 killer		k'il3#r#
 killing		k'ili~N
 kilobit		kilob'it#
@@ -8080,6 +8085,7 @@ laker		l'eIk3#r#
 lancashire	l'&~Nk&S,3#r#
 lancaster	lancáster $text
 lancet		l'&~Nset#
+landing		l'&~Nd#i~N
 lansing		l'eNs,iN
 laptop		lEpt'Op
 laser		l'eIz3#r#
@@ -8496,6 +8502,7 @@ programming	pr,oUgr'&mi~N
 program		pr'oUgr&m
 project		pr'oUdZEkt
 promoter	p*,om'oUt3#r#
+provider	pr,oUv'aId3#r#
 proxy		_^_EN
 pullman		p'ul#m&N
 pullover	pul'ov3#r#
@@ -8798,6 +8805,7 @@ sorry		s'Ori
 soundbar	s,aUNdb'ar#
 sound		s'aUNd#
 source		s'Orsy
+sourcing	s'Orsi~N
 south		_^_EN
 soweto		$alt2
 space		sp'eIsy
@@ -9044,6 +9052,7 @@ transformer	$2 $alt
 translate	tr,&~Nsl'eIt#
 transponder	t*,&~Ns#p'o~Nd3#r#
 trap		tr'Ep $only
+transit		t*'&~Nzit
 trash		tr'ES
 traveler	tr'Evel3#r#
 traveling	tr'Eveli~N
@@ -9111,6 +9120,7 @@ upscaler	,&psk'eIl3#r#
 upscaling	,&psk'eIli~N
 upstream	&pstr'iN
 (up to date)	'&p||tU||d'eIt#
+uptown		,&pt'aUN
 user		'uz3#r#
 using		'uzi~N
 utah		j,ut'a
@@ -9684,6 +9694,7 @@ première	p*emj'Er#
 premier		p*emj'e
 (prêt à porter)	p*'Et||a||por#t'e
 prise		_^_FR
+privé		p*iv'e
 purée		pu*'e
 quérable	_^_FR
 (rabat joie)	R#ab'a||Zu'a
@@ -9910,13 +9921,13 @@ condottiere	koNdoti'E*e
 condottiero	koNdoti'E*o
 confetti	ko~Nf'Et#i
 corriere	$alt
+cortile		kor#t'ile
 dolce		d'ol#tSe
 dolcemente	d,ol#tSem'eNte
 etna		$alt
 fettuccine	f,et:utS'ine
 frutti		f*'ut#i
 fugato		fug'ato
-giorgi		$2 $alt $only
 giusto		dZ'usto
 gnocchi		n^'oki
 intaglio	iNt'al^o
@@ -9996,172 +10007,1025 @@ zabaione	d|zabaj'one
 
 // block of latin words
 (ab aeterno)	,abI/||aIt'E*no
+abductio	$2 $only
+aberratio	$3 $only
 (ab initio)	,abI/||in'isjo
+absentia	$2 $only
+absolutio	$3 $only
+abstinendum	$3 $only
+absurdum	$2 $only
+abutendi	$3 $only
+acceptilatio	$4 $only
+accessorium	$3 $alt $only
+accubitus	$2 $only
+acessorium	$3 $alt $only
+acquisitio	$3 $only
+actio		$1 $only
+actionem	$2 $only
+actionibus	$2 $only
+actionum	$2 $only
+actori		$2 $only
+actorum		$2 $alt $only
+actum		$1 $only
+actus		$1 $only
+adaequatio	$4 $only
 (ad aeternum)	,ad#I/||aIt'E*nu~N
 (ad cautelam)	,ad#I/||kaUt'El&~N
+addictus	$2 $only
+ademptio	$2 $only
+adhibemus	$3 $only
 (ad hoc)	,ad'Ok
+adjectum	$2 $alt $only
+adjudicatio	$4 $only
 (ad judicia)	,ad#I/||Zud'isja
+adjuvandi	$3 $only
 (ad libitum)	,ad#I/||l'ibitu~N
+administrandi	$4 $only
+administratio	$4 $only
 (ad negotia)	,ad#I/||neg'Osja
+adoptio		$2 $alt $only
+adoremus	$3 $only
 (ad quem)	,ad#I/||k'eIN
+adquirendi	$3 $only
 (ad referendum)	,ad#I/||R#efe*'e~Ndu~N
+adseveratio	$4 $only
+adsum		$1 $only
+adulterium	$3 $alt $only
+adversus	$2 $alt $only
+advocati	$3 $only
+advocatorum	$4 $alt $only
+aedibus		$2 $alt $only
+aedificatum	$5 $only
+aequum		$2 $alt $only
+aequus		$2 $alt $only
+aestimatio	$4 $only
+affectio	$2 $alt $only
+affectus	$2 $alt $only
+agendi		$2 $only
+agendum		$2 $only
+agimus		$2 $only
+agnatio		$2 $only
 (agnus dei)	,agnus#||d'eI
 album		$1
+aliae		$1 $only
 alibi		'alibi
+alicujus	$3 $only
+alienandi	$4 $only
+alienatio	$4 $only
+alienatum	$4 $only
+alienum		$3 $only
+alienus		$3 $only
+alii		$1 $only
+alimentandus	$4 $only
+aliquis		áliqüis $text $only
+alium		$1 $only
+allegandi	$3 $only
+allegatio	$3 $only
+allegatum	$3 $only
 alter		'al#ter# $only
 (alter ego)	,al#ter#||'Ego
+alteri		$1 $only
+alterius	$2 $alt $only
+alterum		$2 $alt $only
+altius		$1 $only
+altus		$1 $only
 aluminium	$3
 aluminum	$2
-animus		$1
+amantum		$2 $only
+amat		$1 $only
+ambulandi	$3 $only
+amicus		$2 $only
+amotarum	$3 $only
+amplius		$1 $only
+angelorum	$3 $alt $only
+animum		$1 $only
+animus		$1 $only
+annorum		$2 $alt $only
+annum		$1 $only
+annus		$1 $only
+antiquissimum	$3 $only
+apellamus	$3 $only
+apostolorum	$4 $alt $only
+appellandi	$3 $only
+appellatio	$3 $only
+approbatum	$3 $only
+aquaeductus	$4 $only
 (a quo)		,a||kw'O
-argumentum	$3
-beryllium	$2
+arbitrium	$2 $only
+arborum		$2 $alt $only
+archivum	$2 $only
+argumentandum	$4 $only
+argumentum	$3 $only
+argus		$1 $only
+arrogatio	$3 $only
+attendi		$2 $only
+auctoritas	$2 $only
+audendi		$2 $only
+auribus		$1 $only
+auxilium	$2 $only
+avarus		$1 $only
+baculinum	$3 $only
+beatum		$2 $only
+bellum		$1 $alt $only
+beneficium	$3 $only
+beneplacitum	$3 $only
+benignius	$2 $only
+beryllium	$2 $only
+bestia		$1 $only
+bibendum	$2 $only
 boni		b'oni
-bonum		b'onu~N
-bonus		b'onus
+bonorum		$2 $only
+bonum		$1 $only
+bonus		$1 $only
+cadimus		$1 $only
+caelestibus	$3 $alt $only
+caelum		$2 $alt $only
+caesarum	$3 $only
+calumniandi	$4 $only
 campi		$1
 campus		$1
+canamus		$2 $only
+cancellandi	$3 $only
 cannabis	$2 $only
 canopus		$2 $alt
+cantoribus	$2 $alt $only
+capciosum	$3 $alt $only
+capitis		$1 $only
 (carpe diem)	k'ar#pe||d'ieIN
+carum		$1 $only
+casibus		$1 $only
+castigat	$2 $only
+casu		$1 $only
+casum		$1 $only
+casus		$1 $only
+causae		$1 $only
 (causa mortis)	k'aUz&||m'Or#tis#
 (causa petendi)	k'aUz&||pet'e~Ndi
+causarum	$2 $only
+cautio		$1 $only
+cedamus		$2 $only
+cedendarum	$3 $only
+celandi		$2 $only
+celebratus	$3 $only
+censum		$1 $only
+census		$1 $only
+cerebrum	$1 $alt $only
+certissimum	$2 $only
+certum		$1 $alt $only
+cessionarius	$3 $only
+ceterum		$1 $alt $only
+chorus		$1 $only
 christi		$1
+christum	$1 $only
 christus	$1
+circumventio	$3 $only
+citatio		$2 $only
+citatus		$2 $only
+civili		$2 $only
+civilis		$2 $only
+clausus		$1 $only
+clericus	$1 $alt $only
+clerum		$1 $alt $only
+clipeum		$1 $only
+coactus		$2 $only
+coelum		$2 $alt $only
+coemptio	$2 $only
 cogitatio	k,oZit'asjo
+cognatio	$2 $only
+cognitio	$2 $only
+colorandum	$3 $only
+comitatus	$3 $only
+commercium	$2 $alt $only
+commodatum	$3 $only
+commodum	$1 $only
+commodus	$1 $only
+commutatio	$3 $only
+compensatio	$3 $only
+comprehendi	$3 $only
+compromissum	$3 $only
+compulsus	$2 $only
+concedendi	$3 $only
+concedimus	$3 $only
+conceptum	$2 $alt $only
+concessum	$2 $alt $only
+concilium	$2 $only
+concursus	$2 $only
 conditio	ko~Nd'isjo
-consensus	$2
-continuum	$2
+conductionibus	$3 $only
+confessio	$2 $alt $only
+confessorum	$3 $alt $only
+confessus	$2 $alt $only
+confidendi	$3 $only
+conflatum	$2 $only
+connubium	$2 $only
+conscius	$1 $only
+consensu	$2 $only
+consensus	$2 $only
+consequentia	$3 $only
+consilium	$2 $only
+constat		$1 $only
+consulendi	$3 $only
+consultum	$2 $only
+contestatio	$3 $only
+continuum	$2 $only
+contractus	$2 $only
+contrahendi	$3 $only
+contrarium	$2 $only
+contributio	$3 $only
+conventio	$2 $only
+conviciandi	$4 $only
+corpore		$1 $only
 corpus		k'O*pUs#
+corrigendi	$3 $only
+corruptio	$2 $only
+credendum	$2 $only
+credimus	$2 $only
+creditoribus	$3 $alt $only
+creditorum	$3 $alt $only
+creditum	$1 $alt $only
+cuique		cuiqüe $text $only
+cujus		$1 $only
+culposus	$2 $alt $only
+cumulatio	$3 $only
+cumulativus	$4 $only
+curat		$1 $only
+curiae		$1 $only
 curriculum	$2
+custodiendum	$4 $only
+damnum		$1 $only
+damus		$1 $only
 (data venia)	dat&||v'en,i&
-domini		$1
-dominium	$2
-dominum		$1
-dominus		$1
+datorum		$2 $alt $only
+datum		$1 $only
+datur		$1 $only
+daturum		$2 $only
+datus		$1 $only
+debemus		$2 $only
+debendi		$2 $only
+debent		$1 $alt $only
+debet		$1 $alt $only
+debiti		$1 $alt $only
+debitorum	$3 $alt $only
+debitum		$1 $alt $only
+decipiendi	$4 $only
+decoctio	$2 $only
+decoctus	$2 $only
+deductio	$2 $only
+defectus	$2 $alt $only
+defendendi	$3 $only
+defendendorum	$4 $alt $only
+defunctum	$2 $only
+delicti		$2 $only
+delictorum	$3 $alt $only
+delictum	$2 $only
+delinquendi	$3 $only
+dementia	$2 $only
+deminutio	$3 $only
+deminutus	$3 $only
+demonstrandum	$3 $only
+demonstratio	$3 $only
+denegandi	$3 $only
+denuntiatio	$4 $only
+deorum		$2 $alt $only
+depositarium	$4 $only
+depositarius	$4 $only
+depositum	$2 $alt $only
+depredatio	$3 $only
+derelinquendi	$4 $only
+desperandum	$3 $only
+determinatio	$4 $only
+detinendi	$3 $only
+deum		$1 $only
+dicimus		$2 $only
+dicitur		$1 $only
+dictum		$1 $only
+diem		$1 $only
+difamandi	$3 $only
+discimus	$2 $only
+dispositio	$3 $only
+distantibus	$2 $only
+dixit		$1 $only
+dolandi		$2 $only
+dolendum	$2 $only
+doli		$1 $only
+dolum		$1 $only
+dolus		$1 $only
+domicilium	$3 $only
+domini		$1 $only
+dominium	$2 $only
+dominorum	$3 $alt $only
+dominum		$1 $only
+dominus		$1 $only
+domum		$1 $only
+domus		$1 $only
+donandi		$2 $only
+dubium		$1 $only
+duobus		$1 $alt $only
+duorum		$1 $alt $only
+duumvirorum	$3 $alt $only
+earum		$2 $only
+ecclesiam	$2 $alt $only
+edictum		$2 $only
+efectum		$2 $only
+effectum	$2 $alt $only
+effectus	$2 $alt $only
+effetum		$2 $only
+efficacissimus	$4 $only
+electio		$2 $only
+elementum	$3 $only
+emendi		$2 $only
+emptionibus	$3 $only
+eorum		$2 $only
+equum		$1 $only
 (erga omnes)	,er#g&||'omI/nes#
+errantibus	$2 $only
 (et al)		et||'al#
 (ex adverso)	,Eks||adI/v'E*so
+exceptio	$2 $alt $only
+exceptus	$2 $alt $only
 (ex die)	,Eks||d#'ie
-exempli		$2
+execratio	$3 $only
+exempli		$2 $only
+exemplum	$2 $only
+exhibendum	$3 $only
+exitum		$1 $only
 (ex nunc)	,Eks||n'u~NkI/
 (ex officio)	,Eks||of'isjo
+expressus	$2 $alt $only
+extraneus	$2 $only
+extremis	$2 $only
+extrinsecus	$2 $only
 (ex tunc)	,Eks||t'u~NkI/
 facie		$1
-faciendi	fasj'e~Nd#y
+faciendi	$3 $only
+facile		$1 $only
+facimus		$2 $only
+facit		$1 $only
 (fac simile)	f,aks'imily
+facti		$1 $only
+factum		$1 $only
+factus		$1 $only
+fallentibus	$2 $only
+falsandi	$2 $only
+falsificandi	$4 $only
+faucibus	$1 $only
+faustum		$1 $only
+fidejussoribus	$4 $alt $only
+fieri		$1 $only
+filium		$1 $only
+filius		$1 $only
+fimus		$1 $only
+finitus		$2 $only
+finium		$1 $only
+fiscum		$1 $only
 focus		$1 $alt
 forensis	$2
+forti		$1 $only
 fortiori	$3 $alt
+fortuitus	$2 $only
+fortunae	$2 $only
 forum		$1 $alt
-furandi		$2
-gallium		$1
-genesis		$1
+fractus		$1 $only
+fraudandi	$2 $only
+fraudis		$1 $only
+fraus		$1 $only
+fructibus	$1 $only
+fructus		$1 $only
+fugit		$1 $only
+fundamentum	$3 $only
+fundum		$1 $only
+fundus		$1 $only
+funus		$1 $only
+furandi		$2 $only
+furtum		$1 $only
+futurum		$2 $only
+gallicus	$1 $only
+gallium		$1 $only
+genericum	$2 $alt $only
+genesis		$1 $only
+gentium		$1 $only
+genus		$1 $only
+gestorum	$2 $alt $only
+gestum		$1 $alt $only
 gratia		g*'asja
-?2 habeas	'abe&s
+habeas		'abe&s#
 habemus		$2
-hominem		$1
+habendi		$2 $only
+habent		$1 $only
+habere		$2 $only
+habet		$1 $only
+habitus		$1 $only
+homerus		$2 $only
+hominem		$1 $only
 homine		'ominy
-hominum		$1
+hominibus	$1 $only
+hominis		$1 $only
+hominum		$1 $only
 honoris		$2 $alt
+horrendum	$2 $only
+humani		$2 $only
+ibi		$1 $only
+ibimus		$1 $only
+ibitus		$1 $only
+ictus		$1 $only
+ignorantia	$3 $only
+ignotum		$2 $alt $only
+illatio		$2 $only
+illius		$1 $only
+illum		$1 $only
+imitatio	$3 $only
+impavidum	$2 $only
+imperium	$2 $alt $only
+improbus	$2 $alt $only
 (in albis)	,i~N||'al#bis#
+inceptus	$2 $alt $only
+incertum	$2 $alt $only
+inchoandum	$3 $only
+incipiendum	$4 $only
 (in continenti)	,i~N||ko~Ntin'e~Nti
+incrementum	$3 $only
+incumbit	$2 $only
 indium		$1
 (in dubio)	,i~N||d'ub,io
+infectum	$2 $alt $only
 (in fine)	,i~N||f'ine
+infinitus	$3 $only
+infirmorum	$3 $alt $only
 (in folio)	,i~Nf'OljU
-injuriandi	$4
+infringendi	$3 $only
+ingressus	$2 $alt $only
+inimicorum	$4 $alt $only
+initio		$2 $only
+initium		$2 $only
+injuriandi	$4 $only
 (in limine)	,i~N||l'imine
 (in memoriam)	,i~N||mem'O*i&~N
 (in re)		,i~N||R#e
+instantia	$2 $only
+integrum	$1 $only
+intentio	$2 $only
+interdictorum	$4 $alt $only
+interdictum	$3 $only
+interdum	$2 $alt $only
+interruptio	$3 $only
 (in totum)	,i~N||t'Otu~N
+intrinsecus	$2 $only
+introductus	$3 $only
+invitum		$2 $only
+invitus		$2 $only
 ipsis		$1
+ipsius		$1 $only
+ipsum		$1 $only
 iuris		$1
 janus		Z'&nUs#
-jocandi		$2
+jocandi		$2 $only
+judex		$1 $only
+judicantium	$3 $only
+judicatarum	$4 $only
+judicatio	$3 $only
+judicatum	$3 $only
+judice		$1 $only
+judicis		$1 $only
+juramentum	$3 $only
+juratum		$2 $only
+juri		$1 $only
+jurisjurandi	$4 $only
 juris		Z'u*is#
+justum		$1 $only
 juventus	$2
 laedendi	$3
+lapsus		$1 $only
+largus		$1 $only
+larvatus	$2 $only
 (lato sensu)	l'atU||s'e~NsU
-litteris	$1
-locus		$1 $alt
+latronibus	$2 $only
+lazarus		$1 $only
+legatorum	$3 $alt $only
+legitimorum	$4 $alt $only
+legitimum	$2 $only
+legum		$1 $alt $only
+lentus		$1 $only
+levibus		$1 $alt $only
+levius		$1 $alt $only
+liberatio	$3 $only
+liberi		$1 $only
+liberum		$2 $alt $only
+libitum		$2 $only
+licet		$1 $only
+limitatum	$3 $only
+limitatus	$3 $only
+litibus		$1 $only
+litigatoribus	$4 $alt $only
+litis		$1 $only
+litium		$1 $only
+litteris	$1 $only
+locationibus	$3 $only
+locatus		$2 $only
+locorum		$2 $alt $only
+locum		$1 $alt $only
+locus		$1 $alt $only
+locutum		$2 $only
+longum		$1 $only
+loquendi	$2 $only
 lotus		l'OtUs
-lupus		$1
+lucrandi	$2 $only
+lucrum		$1 $only
+lucus		$1 $only
+lupum		$1 $only
+lupus		$1 $only
+lusitanum	$3 $only
+magis		$1 $only
+magister	$2 $only
+magistratibus	$3 $only
 magnesium	$2 $alt
 magnum		$1
 magnus		$1
-maximus		$1
+majorum		$2 $alt $only
+maledicendi	$4 $only
+malis		$1 $only
+malorum		$2 $alt $only
+malum		$1 $only
+malus		$1 $only
+mancipium	$2 $only
+manendi		$2 $only
+manet		$1 $only
+manum		$1 $only
+manus		$1 $only
+martyrum	$2 $only
+mater		$1 $only
+matribus	$1 $only
+maximus		$1 $only
 mecum		$1 $alt $only
+medicus		$1 $alt $only
+mendacium	$2 $only
+mercatorum	$3 $alt $only
+mercium		$1 $only
+metum		$1 $only
+metus		$1 $only
+mihi		$1 $only
 millenium	mil'enju~N
 millennium	mil'enju~N
-modus		$1 $alt
-mortis		$1 $alt
-mundi		m'u~Nd#i
-necandi		$2
+minimum		$1 $only
+minoribus	$2 $alt $only
+minus		$1 $only
+modicus		$1 $alt $only
+modus		$1 $alt $only
+momentum	$2 $only
+monstrum	$1 $only
+monumentum	$3 $only
+morandi		$2 $only
+morbus		$1 $only
+mortalibus	$2 $only
+mortem		$1 $alt $only
+mortis		$1 $alt $only
+mortuum		$1 $only
+morum		$1 $only
+multum		$1 $only
+mundi		$1 $only
+mundus		$1 $only
+mutandis	$2 $only
+mutatis		$2 $only
+mutatus		$2 $only
+mutuus		$1 $only
+mysterium	$2 $alt $only
+mysticum	$1 $only
+nanctus		$1 $only
+narrandi	$2 $only
+natorum		$2 $alt $only
+natum		$1 $only
+naturalis	$3 $only
+natus		$1 $only
+necandi		$2 $only
+necessarius	$3 $only
+negotia		$2 $alt $only
+negotii		$2 $alt $only
+negotiorum	$4 $alt $only
+neminem		$1 $only
+nemini		$1 $only
+nemus		$1 $only
+nervus		$1 $only
+nexum		$1 $alt $only
 nexus		n'EksUs#
-novarum		$2
+nigrum		$1 $only
+nimium		$1 $only
+nobis		$1 $alt $only
+nocendi		$2 $only
+nocet		$1 $only
+nomen		$1 $only
+nomine		$1 $only
+nominibus	$1 $only
+nondum		$1 $only
+nonum		$1 $only
+nostrarum	$2 $only
+nostrum		$1 $alt $alt
+notamus		$2 $only
+novandi		$2 $only
+novarum		$2 $only
+novum		$1 $alt2 $only
+nulli		$1 $only
+nullius		$1 $only
+nullum		$1 $only
+nullus		$1 $only
+numeramus	$3 $only
+numerus		$1 $only
+nuptiis		$1 $only
+nutum		$1 $only
+obligandi	$3 $only
+obligatio	$3 $only
+obscurius	$2 $only
+obscurum	$2 $only
+obsequium	$2 $alt $only
+obviandum	$3 $only
+occasum		$2 $only
+occidendi	$3 $only
+occupanti	$3 $only
+oculus		$1 $alt $only
+odium		$1 $alt $only
+officium	$2 $only
+oleum		$1 $alt $only
+ommissus	$2 $only
+omnia		$1 $only
+omnibus		$1 $only
+omnis		$1 $only
+omnium		$1 $only
 operandi	ope*'&~Nd#y
+oportet		$2 $alt $only
+optatius	$2 $only
 optimus		$1 $alt
+orandum 	$2 $only
+oratio		$2 $only
+orbi		$1 $alt $only
+orbis		$1 $alt $only
+otium		$1 $alt $only
+ovum		$1 $only
+pactionibus	$2 $only
+paribus		$1 $only
 (pari passu)	p,a*i||p'asu
+partium		$1 $only
+parvum		$1 $only
+pascendi	$2 $only
+passibus	$1 $only
+passus		$1 $only
+pater		$1 $only
+patientia	$3 $only
+patientiae	$3 $only
+patria		$1 $only
+patriam		$1 $only
+patrimonium	$3 $only
+patronus	$2 $only
+paulistarum	$3 $only
+paulum		$1 $only
+pauperum	$1 $only
+peccatorum	$3 $alt $only
+pecunia		$2 $only
+pedibus		$2 $only
+pegnus		$1 $only
+pendentia	$2 $only
 (per capita)	p'er#||k'apit&
+perfectus	$2 $alt $only
+periculum	$2 $only
+permissum	$2 $only
+permutatio	$3 $only
+perpetuum	$2 $alt $only
+persecutio	$3 $only
 (per se)	p'er#||s'e
+persequendi	$3 $only
+personae	$2 $only
+pessimum	$1 $alt $only
+petendi		$2 $only
+petitio		$2 $only
+petitum		$2 $only
 petri		p'Et*i
-platinum	$1
-plutonium	$2
+petrus		$1 $only
+philosophus	$2 $alt $only
+phoebus		$2 $only
+pictoribus	$2 $alt $only
+pictus		$1 $only
+pignoraticius	$4 $only
+pignoratitia	$4 $only
+pignus		$1 $only
+pilum		$1 $only
+piratibus	$2 $only
+platinum	$1 $only
+plenus		$1 $only
+pluribus	$1 $only
+plurium		$1 $only
+plutonium	$2 $only
+poena		$1 $only
+poenam		$1 $only
+populi		$1 $alt $only
+populorum	$3 $alt $only
+populum		$1 $alt $only
+populus		$1 $alt $only
+positum		$2 $only
+possessio	$2 $alt $only
+possessionis	$4 $only
+possidendi	$3 $only
+possit		$1 $alt $only
+possumus	$1 $alt $only
+possunt		$1 $alt $only
 posteriori	$4 $alt
 (post meridiem)	p,Ost||me*id'ieIN
 (post mortem)	p,Ost||m'O*teIN
 (post scriptum) p,Ost||sk*'iptu~N
+postumus	$1 $alt $only
 potassium	$2
-primus		$1
+potest		$1 $alt $only
+potius		$1 $alt $only
+praediorum	$4 $alt $only
+praejudicium	$4 $only
+praemonitus	$3 $only
+praemunitus	$3 $only
+praescriptio	$3 $only
+praesentibus	$3 $only
+praesentium	$3 $only
+praesumitur	$3 $only
+praesumptio	$3 $only
+praeteritum 	$3 $alt $only
+pretio		$1 $only
+pretiosum	$3 $only
+pretium		$1 $only
+preventus	$2 $only
+primum		$1 $only
+primus		$1 $only
+principalis	$3 $only
+principibus	$2 $only
+principium	$2 $only
 priori		$2 $alt
+privatorum	$3 $only $only
+probandi	$2 $only
+probandum	$2 $only
+probatio	$2 $only
+probationum	$3 $only
+probatum	$2 $only
 (pro bono)	p*,O||b'onU
+profanum	$2 $only
 (pro forma)	p*,O||f'O*m&
+prohibitum	$3 $only
+prohibitus	$3 $only
 (pro labore)	p*,O||l&b'O*y
+pronuntiatio	$4 $only
+prophetarum	$3 $only
+proprium	$1 $alt $only
+propter		$1 $alt $only
 (pro quo)	p*,O||kw'O
 (pro rata)	p*,O||R#'at&
 (pro reo)	p*,O||R#EU
+prorsus		$1 $only
+provocatio	$3 $only
+proximus	$1 $alt $only
+prudentibus	$2 $only
+prudentum	$2 $only
+publicum	$1 $only
+punctum		$1 $only
+quaedam		$1 $only
+quaestio	kw'Est#io
 quaest		kw'Est#
+qualis		$1 $only
+qualitatibus	$3 $only
+quanti		$1 $only
 quantum		$1
+quarum		$1 $only
+quasi		$1 $only
+quibus		qüíbus $text $only
+quintum		$1 $only
 quo		kw'O $only
-quorum		$1 $alt
+quoque		qüóqüe $text $only
+quorum		qüórum $text $only
 (quo vadis)	kw,O||v'adis#
-referendum	R#efe*'e~Ndu~N
+raptorum	$2 $alt $only
+ratio		$1 $only
+ratum		$1 $only
+rebus		$1 $alt $only
+recipiendi	$4 $only
+referendum	$3 $only
+refugium	$2 $only
+regressus	$2 $alt $only
+regum		$1 $only
+regundorum	$3 $alt $only
+relictus	$2 $only
+remedium	$2 $alt $only
+remotis		$2 $alt $only
+reorum		$2 $alt $only
+repetitio	$3 $only
+replicatio	$3 $only
+repostum	$2 $only
 requiem		$1 $alt
 rerum		$1 $alt
+resartus	$2 $only
+rescriptum	$2 $only
+resolutus	$3 $only
+restitutio	$3 $only
+retinendi	$3 $only
+retorquendi	$3 $only
+reum		$1 $only
+reverentia	$3 $only
+reversurus	$2 $only
+revertendi	$3 $only
+ridiculus	$2 $only
+risum		$1 $only
+romae		$1 $only
+romani		$2 $only
+romanus		$2 $only
+sacramentum	$3 $only
+sacratissimus	$3 $only
+saeculorum	$4 $alt $only
+saltum		$1 $only
+salus		$1 $only
+sancimus	$2 $only
+sanctorum	$2 $alt $only
+sanctum		$1 $only
 sanctus		s'&~NktUs
+sanus		$1 $only
 sapiens		s'apieINs#
-semper		$1
+sapientia	$3 $only
+scelerum	$1 $alt $only
+scribendi	$2 $only
+scriptorum	$2 $alt $only
+scriptum	$1 $only
+secundum	$2 $only
+secutum		$2 $only
+semetipsum	$3 $only
+semper		$1 $only
+senatus		$2 $only
+sensu		$1 $only
+sensus		$1 $only
+sententia	$2 $only
+sententiae	$2 $only
+sententiam	$2 $only
+sentio		$1 $only
+senum		$1 $only
+separatum	$3 $only
+sepulchrum	$2 $only
+sequitur	séqüitur $text $only
+servandorum	$3 $alt $only
+servitus	$2 $only
+servum		$1 $alt $only
+signum		$1 $only
+silentia	$2 $only
+silentium	$2 $only
+similibus	$2 $only
+simulandi	$3 $only
+simulatus	$3 $only
+simultaneus	$3 $only
+sincerum	$2 $alt $only
 (sine die)	s'ine||d'ie
 (sine qua non)	s'ine||k,wa||n'o~N
 sirius		s'i*jUs#
+societatibus	$4 $only
+solidum		$1 $alt $only
+solis		$1 $alt $only
+solum		$1 $alt $only
+solutio		$2 $only
+solutionis	$4 $only
+solutum		$2 $only
+solutus		$2 $only
 soter		$1 $alt $only
-spiritus	$1
-stadium		$1
+spatium		$1 $only
+species		$1 $alt $only
+spectatum	$2 $only
+speculum	$1 $alt $only
+spernendi	$2 $only
+spiritus	$1 $only
+stadium		$1 $only
+stantibus	$1 $only
+statio		$1 $only
 status		st'atUs#
 statu		st'atU
+stipulamus	$3 $only
+stipulatio	$3 $only
+stipulatus	$3 $only
 (stricto sensu)	st*'iktU||s'e~NsU
+studiorum	$3 $alt $only
+stultorum	$2 $alt $only
+stultum		$1 $only
 (sub judice)	s,ubI/||Z'udisy
+substantiam	$2 $only
 (sui generis)	s,uI||Z'ene*is#
+suis		$1 $only
+summum		$1 $only
+sumus		$1 $only
+suorum		$1 $alt $only
+supervacuum	$3 $only
+supplendi	$2 $only
+supremum	$2 $only
+sursum		$1 $only
+suum		súum $text $only
 (tabula rasa)	t'abul&||R#'az&
-tantum		$1
+tacitae		$1 $only
+tacitus		$1 $only
+taedium		$2 $only
+talis		$1 $only
+tantae		$1 $only
+tantum		$1 $only
 tauris		$1 $only
 taurus		$1 $only
+tecum		$1 $only
+tempora		$1 $only
+tempore		$1 $only
+temporis	$1 $only
+tempus		$1 $only
+tendit		$1 $only
+tenendi		$2 $only
+terminum	$1 $alt $only
+terrarum	$2 $only
+terris		$1 $alt $only
+tertio		$1 $alt $only
+tertium		$1 $alt $only
+testamentum	$3 $only
+testibus	$1 $alt $only
+testimoniorum	$5 $alt $only
+testimonium	$3 $only
+testium		$1 $alt $only
 thesaurus	$2
+thorum		$1 $alt $only
+timidus		$1 $only
 titanium	$2
+totius		$1 $only
+totum		$1 $only
+totus		$1 $alt $only
+transeunt	$1 $only
+tulit		$1 $only
+tutellae	$2 $alt $only
+tutissimus	$2 $only
+tutius		$1 $only
+tuum		túum $text $only
+ubi		$1 $only
+ultimum		$1 $only
+unguibus	$2 $only
+unigenitus	$3 $only
+unitis		$2 $only
+unitum		$2 $only
+unius		$1 $only
+universum	$3 $alt $only
+unum		$1 $only
+unus		$1 $only
 uranium		$2
+urbi		$1 $only
+urbis		$1 $only
+usque		úsqüe $text $only
+usum		$1 $only
+usurpatum	$3 $only
+ususfructus	$3 $only
+uterum		$1 $only
+utile		$1 $only
+utilis		$1 $only
 (uti possidetis)	'ut#i||posid'Et#is#
+vacantia	$2 $only
+validum		$1 $only
+vanitas		$1 $only
+vanitatum	$3 $only
+variorum	$3 $alt $only
+varium		$1 $only
+vehiculum	$2 $only
+vendendi	$2 $only
+venditio	$2 $only
+venditionibus	$3 $only
+venditum	$2 $only
+venenum		$2 $only
+venia		$1 $only
+venientibus	$3 $only
+ventis		$1 $only
+ventus		$1 $only
 verbis		$1 $alt
+verborum	$2 $alt $only
 verbum		$1 $alt
 veritas		$1 $alt
 versus		$1 $alt
+verum		$1 $alt $only
+vetat		$1 $alt $only
+vetitum		$2 $only
 (via crucis)	via crúcis $text
-virtus		$1
+victis		$1 $only
+videtur		$2 $only
+vilis		$1 $only
+vinum		$1 $only
+violandi	$3 $only
+violatum	$3 $only
+virginibus	$2 $only
+virginum	$2 $only
+viribus		$1 $only
+virtus		$1 $only
+virum		$1 $only
 virus		$1
+visum		$1 $only
 vitae		v'itaI
-vivendi		viv'e~Nd#y
+vitam		$1 $only
+vitandi		$2 $only
+vitia		$1 $only
+vitium		$1 $only
+vivendi		$2 $only
+vivit		$1 $only
+vivus		$1 $only
+vobiscum	$2 $only
+vocabula	$2 $only
+volumus		$2 $only
 (vox dei)	v'Oks||d'eI
 (vox populi)	v'Oks||p'Opuli
+vulgus		$1 $only
+vulneribus	$2 $alt $only
+vulnus		$1 $only
+vultus		$1 $only
 
 
 // block of spanish words
@@ -10217,6 +11081,7 @@ dvorak		dI/v'O*ak
 dzaoudzi	dzaudz'i
 dzogchen	dz,OgtS'eIN
 enchiridion	,e~Nki*'id#io~N
+(faria limer)   fa*,i&||l'aIm3#r#
 fiji		$1
 fuji		$1
 galatasaray	g,a#la#t,a#sa#*'aI
@@ -10239,6 +11104,7 @@ jihad		Zih'ad#
 kalahari	kalah'ar#i
 kamehameha	k,&meh,&meh'a
 karaoke		ka*aok'e
+kigali		kig'ali
 kinshasa	ki~NS'as&
 kiosk		ki'Os#kI/
 kioto		kiôto $text
