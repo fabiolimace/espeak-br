@@ -4289,8 +4289,6 @@ diego		$alt2
 diogenes	diógenes $text
 dionisia	dionísia $text
 dionisio	dionísio $text
-kleber		cléber $text
-kleverson	$1 $alt
 ?1 domenica	doménica $text
 ?2 domenica	domênica $text
 ?1 domenico	doménico $text
@@ -4468,6 +4466,11 @@ kenia		kênia $text
 kesia		késia $text
 kessia		késsia $text
 kilvia		kílvia $text
+kleber		cléber $text
+klecia		clécia $text
+klecio		clécio $text
+kleiton		clêiton $text
+kleverson	$1 $alt
 laercia		laércia $text
 laercio		laércio $text
 laisa		laísa $text
@@ -4568,7 +4571,9 @@ noelia		noélia $text
 ?2 noemia	noêmia $text
 nubia		núbia $text
 octavio		octávio $text
+odette		$alt
 ofelia		ofélia $text
+olegario	olegário $text
 olimpia		olímpia $text
 olimpio		olímpio $text
 olivia		olívia $text
@@ -4871,6 +4876,7 @@ github		g,ith'&bI/
 ?1 gmail	g,em'eIl
 ?2 gmail	Z,em'eIU
 gnome		gI/n'omy
+goodyear	gud#'i&r
 ?1 google	g'u:g&l
 ?2 google	g'u:gow
 gradle		gr'eIdol#
@@ -5045,7 +5051,7 @@ start		st'ar#t#
 steam		st'i~N
 (stella artois)	s#t'El&||ar#tu'a
 subreddit	s,ubI/R#'Ed#it#
-subway		subw'eI
+subway		s'&bweI
 suse		s'uzy
 systemd		system d $text
 telegram	t'Eleg*&~N
@@ -6303,6 +6309,7 @@ o'neill		oUn'il#
 osborne		'Osbor#n
 osborn		'Osbor#n
 osbourne	'Osbor#n
+othon		'Oto~N
 paige		p'eIZ
 palmer		$1
 parker		$1
@@ -6543,6 +6550,7 @@ olivier		olivj'e
 périssé		peR#is'e
 renée		R#en'e
 rené		R#en'e
+renné		R#en'e
 rocque		R#'Oky
 rosset		R#os'E $only
 sébastien	sebastiã $text
@@ -6567,6 +6575,7 @@ bernstein	b,er#nist'aIN
 bethmann	b'Etm&~N
 bloch		bl'Ok
 bohn		b'oN
+bornhausen	b,or#nh'aUzeIN
 brandt		b*&~Nt#
 braun		b*aUN
 dahl		d'al#
@@ -6583,7 +6592,9 @@ fischer		f'iSer#
 flesch		fl'ES
 franzen		$1
 friedrich	f*'id*iS
+gaertner	g'Er#tn3#r#
 georg		ge'Or#g $only
+gerlach		g'Er#lak $only
 goldberg	gol#db'Er#g
 goldman		g'ol#dm&~N
 goldstein	g,ol#dst'aIN
@@ -6644,6 +6655,7 @@ liebermann	l'iber#m&~N
 ludwig		l'udvig
 mayer		m'aI3#r#
 meier		m'EIer#
+melcher		m'El#S3#r#
 merz		m'Er#t|z $only
 meyer		m'aI3#r#
 miller		m'iler#
@@ -6730,6 +6742,7 @@ bellini		$2
 benedetti	$3 $alt
 bernardi	$2
 bernini		b,er#n'ini
+berrini		$2
 bezzi		$1 $alt $only
 bianchi		bi'&Nki
 bocardi		b,ok'ar#d#i
@@ -6738,10 +6751,12 @@ brunelli	$2
 bruni		$1 $only
 calleri		k,al'E*i
 camarotti	$3 $alt
+carboni		$2
 cavalcanti	$3
 cavati		$2
 cellini		s,el'ini
 cesare		césare $text
+ceschiatti	seski'at#i
 cimenti		$2
 conti		$1
 costatini	$3
@@ -6749,10 +6764,12 @@ dallagnol	dalanhol $text
 d'avila		dávila $text
 donati		$2
 doria		dória $text
+ernani		$2 $only
 fabbri		$1
 fachin		fak'iN
 ferretti	$2 $alt
 ferri		$1 $alt
+fiori		$2 $only
 francesca	frantchesca $text
 francesco	frantchesco $text
 francischini	francisquiny $text
@@ -6775,6 +6792,7 @@ giulio		Zj'uljU
 giuseppe	Zj,uz'Epy
 grassi		$1
 grimaldi	$2
+gronchi		g*'o~Nki
 iozzi		$2 $alt
 jereissati	$3
 lancellotti	$3 $alt
@@ -6808,6 +6826,7 @@ moretti		$2 $alt
 moroni		$2 $only
 motta		$alt
 napoli		$1
+narchi		$1 $only
 nardoni		$2
 negri		$1 $alt
 negrini		$2
@@ -6920,6 +6939,7 @@ caleb		$alt
 dimitri		$2
 dmitri		dimitri $text
 duailibi	$3
+dullius		$1 $only
 eisenkot	aIze~N'kOt
 electra		$alt
 erasmus		,e*'as#mus#
@@ -6947,6 +6967,7 @@ ibn		'ibny
 jakob		i'akOb
 jansen		Z'&~NseIN
 janssen		Z'&~NseIN
+jatahy		jataí $text
 julius		július $text
 justus		$1
 kahan		k,a#h&~N
@@ -7059,6 +7080,7 @@ asperger	'as#per#g3#r#
 assembler	a#s'e~Nbl3#r#
 assembling	a#s'e~Nbli~N
 associated	a#s,osy'eIted#
+athletic	atl'Et#ik
 atlantic	$2
 attachment	$2
 auckland	'okl&~Nd
@@ -7068,6 +7090,7 @@ autocross	,aUto#k*'Os#
 autumn		'Ot&N
 avenger		a#v'e~NZ3#r#
 avengers	,a#v'e~NZer#s
+avenue		'avenju:
 award		,a#w'Or#d
 away		&w'eI
 babie		b'eIbi // s
@@ -7243,6 +7266,7 @@ buffer		b'&f3#r#
 buffering	b'&fe*i~N
 bug		b'&g $only
 build		b'il#d#
+building	b'il#d#i~N
 bulldozer	bul#d'oz3#r#
 bullet		$1
 bullying	b'uli~N
@@ -7304,6 +7328,7 @@ celsius		s'El#siUs
 celtic		s'El#t#ik
 census		s'e~NsUs#
 center		s'e~Nt3#r#
+century		s'e~Ntu*i
 cermet		s'&r#met
 chain		S'eIN
 chairman	S'Erm&~N
@@ -7353,6 +7378,7 @@ clear		kl'i&r
 cleveland	kl'ivyl&Nd#
 click		kl'ikI/
 cliffhanger	kl,ifI/h'eNg3#r#
+clinic		kl'inik
 clip		kl'ipI/
 clipper		$1
 clipping	kl'ipi~N
@@ -7462,6 +7488,7 @@ crowdlearning	k*,aUd#I/l'&rni~N
 crown		k*aUN
 cruiser		k*'uz3#r#
 crush		kr'&S
+crystal		kr'istal#
 ?1 ctrl		k'oNt:r,Ol
 cupcake		k,&pI/k'eIkI/
 cup		k'&pI/ $only
@@ -7472,6 +7499,7 @@ cyberpunk	s,aIber#p'&Nk
 cyber		s'aIb3#r#
 cyborg		s,aIb'OrgI/
 cycle		s'aIkol#
+cycling		s'aIkli~N
 daily		d'eIli
 dancer		d'e~Ns3#r#
 dancing		d'e~Nsi~N
@@ -7503,6 +7531,8 @@ deliver		de#l'iv3#r#
 delivery	de#l'ive#*i
 democracy	de#m'Ok*&sy
 denver		$1
+deputy		d'Epjuti
+deputie		d'Epjuti // s
 derrick		d'Erik
 ?1 design	d,iz'ain
 ?2 design	d,ez'aIn
@@ -7518,7 +7548,8 @@ device		d#iv'aIsy
 (dev ops)	d,Ev'Ops
 dial		daI'al#
 diet		d'aIet# $only
-dimmer		d#'imer#
+dimmer		d#'im3#r#
+dinner		d#'in3#r#
 disaster	diz'as#t3#r#
 disc		d#'iskI/
 disclaimer	diskl'eIm3#r#
@@ -7562,6 +7593,8 @@ doxing		d'OksiN
 draft		d*'afI/t#
 drag		d*'Eg
 dragon		d*'Ego~N
+draw		d*'Ow
+drawing		d*'Owi~N
 drawback	d*,Owb'Ek
 dread		d*'Ed#
 dreadlock	d*,Ed#l'Ok
@@ -7620,6 +7653,8 @@ endpoint	e~Ndp'oINt#
 energy		$1 $only
 engineer	e~NdZIn'i3#r#
 engineering	e~NdZIn'iri~N
+england		'e~Ngl&~Nd
+english		'e~NgliS
 enter		'e~Nt3#r#
 enterprise	e~Nte#r#p*'aIzI/
 entertainment	e~Nte#r#t'eINme~Nt
@@ -7644,6 +7679,7 @@ eyeliner	,aIl'aIn3#r#
 ?1 eyes		'aiz
 ?2 eyes		'aIs
 factoring	$1
+faculty		$1
 (fade in)	f'eId||'iN
 (fade out)	f'eId||'aUt#
 fading		f'eId#iN
@@ -7852,6 +7888,7 @@ hand		h'e~Nd#
 handicap	h,e~Nd#k'Ep
 hangout		h,e~Ng'aUt
 han		h'&~N
+happen		h'EpeIN
 happening	h'Epen,iN
 happiness	h'EpinEs
 happy		h'Epi
@@ -7885,6 +7922,7 @@ head		h'Ed#
 headhunter	h,Ed#||h'&~nt3#r#
 heading		h'Ed#i~N
 headphone	h,Ed#||f'ony
+headquarter	h,Ed#||kw'ar#t3#r#
 headtracker	h'Ed#||tr'Ek3#r#
 headtrack	h'Ed#||tr'Ek
 headtracking	h'Ed#||tr'Eki~N
@@ -7946,6 +7984,7 @@ homeland	h,oUmyl'eNd#
 homeoffice	h,oUmy||'Ofisy
 homepage	h,oUmyp'eIZ
 homeschooling	h,oUmysk'uli~N
+homewear	h'oUmyw'Er
 homework	h,oUmw'ork
 honey		h'&ni
 honeypot	h,&nip'Ot
@@ -8176,6 +8215,7 @@ macintosh	makiNt'OS
 mackintosh	makiNt'OS
 (made in)	m'eId#||i~N
 madison		m'Ed#yso~N
+maid		m'eId#
 maiden		m'eIdeIN
 ?1 mail		m'eIl
 ?2 mail		m'eIU
@@ -8220,6 +8260,7 @@ meltdown	mEl#td'aUN
 memecoin	m,emyk'OiN
 memphis		$1
 merchandising	merS&~Nd'aIziN
+mermaid		merm'eId#
 merry		m'Eri
 metallica	$2
 metropolitan	$3 $alt
@@ -8263,6 +8304,7 @@ monday		m'oNdeI
 money		m'on,eI
 monkey		m'&Nki
 monkeypox	m,&NkIp'Oks
+month		m'&~NT
 mormon		m'Or#mo~N
 motocross	m,otok*'Os
 motorhome	m,otorh'oUmy
@@ -8299,6 +8341,7 @@ next		n'Ekst $only
 nickel		$1
 niente		nj'e~Nte
 night		n'aIt#
+nightwear	naItw'Er
 (ni hao)	ni||h'aU
 nine		n'aIny
 nineteen	n'aInyt'iN
@@ -8308,6 +8351,8 @@ nobreak		noUb*'eIk
 nonsense	n,o~Ns'e~Nsy
 norfolk		n,orf'Ol#k
 north		n'OrT
+northeast	n,OrT'i:st#
+northwest	n,OrTw'Est#
 nottingham	n'Ot#i~Ng&~N
 number		n'&~Nb3#r#
 nurture		_^_EN
@@ -8330,6 +8375,7 @@ okay		Ok'eI
 oklahoma	,oUkl&h'oUm&
 ok		Ok'eI
 olympia		olímpia $text
+olympic		$2
 omaha		'oma#ha
 ombudsman	$2
 onboard		,o~N||b'or#d#
@@ -8463,6 +8509,8 @@ pointing	p'oINt#i~N
 point		p'oINt#
 poke		_^_EN
 police		$2
+policy		p'Olisi
+policie		p'Olisi // s
 poodle		p'udol#
 (pop up)	p,Op||'&p
 popup		p,Op||'&p
@@ -8517,6 +8565,7 @@ python		p'aITo~N
 quark		kw'ar#k
 quarkonium	$2
 quart		kw'ar#t#
+quarter		kw'ar#t3#r#
 queen		kw'i~N
 queer		kw'i3#r#
 query		kw'Eri
@@ -8629,6 +8678,7 @@ rough		_^_EN
 round		R#aUNd#
 router		R#'aUt3#r#
 routing		R#'aUt#i~N
+roxy		r'Oksi
 royalties	royaltys $text
 royalty		R#'OIaUt#i
 rubber		_^_EN
@@ -8762,6 +8812,7 @@ sizeof		s,aIz'Of
 size		s'aIzI/
 skater		sk'eIt3#r#
 skate		sk'eIt#
+skatepark	sk,eIt#p'ar#k
 skating		sk'eIt#i~N
 skatista	sk,eIt#'ist&
 sketch		sk'EtS
@@ -8775,6 +8826,7 @@ slackline	zl,Ekl'aIny
 slack		zl'EkI/
 slang		zl'e~Ng
 slave		zl'eIvI/
+sleepwear	zlipw'Er
 slender		zl'e~Nd3#r#
 slide		s#l'aId#
 sling		sl'iNg
@@ -8806,7 +8858,9 @@ soundbar	s,aUNdb'ar#
 sound		s'aUNd#
 source		s'Orsy
 sourcing	s'Orsi~N
-south		_^_EN
+south		s'aUT
+southeast	s,aUT'i:st#
+southwest	s,aUTw'Est#
 soweto		$alt2
 space		sp'eIsy
 spammer		sp'&~m3#r#
@@ -8856,6 +8910,7 @@ starting	st'ar#t#i~N
 (start up)	st'ar#t||'&p
 startup		st'ar#t||'&p
 state		st'eIt#
+statue		st'atSu:
 static		st'at#ik
 stator		st'eItor#
 steadicam	st,Edik'&~N
@@ -8922,6 +8977,8 @@ sweet		sw,it#
 swinger		sw'i~Ng3#r#
 swinging	sw'i~Ngi~N
 swing		sw'i~NgI/
+swim		sw'i~N
+swimming	sw'i~mi~N
 switch		sw'itS
 sydney		$1
 symbol		s'iNbol#
@@ -9108,6 +9165,7 @@ unlimited	&Nl'imited#
 unplugged	,&~Npl'&ged#
 unschooling	,&Nsk'uliN
 unsigned	,&~Ns'aInyd
+untitled	&~Nt'aItol#d
 update		,&pd'eIt#
 upgrade		,&pg*'eId#
 upload		&pl'oUd#
@@ -9234,6 +9292,8 @@ wireless	w'aIr#yl,Es
 wisconsin	w,isk'o~Nsi~N
 wise		w'aIzy
 woke		w'oUkI/
+woman		w'om&~N
+women		w'imeIN
 wombat		w'oNbat#
 woodstock	w,udst'OkI/
 wood		w'ud#
@@ -9263,6 +9323,7 @@ yachtsman	i'atSI/sm&N
 yale		i'ejl#
 yankee		j'&~Nki
 yard		j'ar#d#
+year		'i&r
 yearling	_^_EN
 yellow		j'EloU
 yes 		j'Es
@@ -9930,6 +9991,7 @@ frutti		f*'ut#i
 fugato		fug'ato
 giusto		dZ'usto
 gnocchi		n^'oki
+graffiti	$2 $only
 intaglio	iNt'al^o
 intermezzo	iNte*m'ezo
 larghetto	la*g'et:o
@@ -9983,6 +10045,8 @@ smorzando	zmo*t|s'&Ndo
 soave		so'ave
 sostenuto	sosten'uto
 spaghetti	spag'Et#y
+spazio		$1 $only
+spiaggia	spj'adZa
 staccato	stak'ato
 stracchino	st*ak'ino
 strambotto	st*&Nb'Oto
@@ -10089,8 +10153,10 @@ alterius	$2 $alt $only
 alterum		$2 $alt $only
 altius		$1 $only
 altus		$1 $only
-aluminium	$3
-aluminum	$2
+aluminium	$3 $only
+aluminum	$2 $only
+alumni		$2 $only
+alumnus		$2 $only
 amantum		$2 $only
 amat		$1 $only
 ambulandi	$3 $only
@@ -10830,6 +10896,7 @@ romanus		$2 $only
 sacramentum	$3 $only
 sacratissimus	$3 $only
 saeculorum	$4 $alt $only
+saeculum	$2 $alt $only
 saltum		$1 $only
 salus		$1 $only
 sancimus	$2 $only
@@ -10843,6 +10910,8 @@ scelerum	$1 $alt $only
 scribendi	$2 $only
 scriptorum	$2 $alt $only
 scriptum	$1 $only
+seculum		$1 $alt $only
+seculus		$1 $alt $only
 secundum	$2 $only
 secutum		$2 $only
 semetipsum	$3 $only
@@ -11050,6 +11119,7 @@ mambo		m'&Nbo
 mariachi	ma*j'atSi
 muchacho	mutS'atSo
 paella		pa'el^&
+paseo		pas'eo
 pasodoble	p,asod'oble
 playa		pl'aZ&
 pueblo		pw'eblo
@@ -11087,6 +11157,7 @@ fuji		$1
 galatasaray	g,a#la#t,a#sa#*'aI
 göbekli		g,ob'Ekli
 grosz		g*'OS
+guarany		guarani $text
 haaretz		ha#'a*e#t|s
 haicai		h,aIk'aI
 haikai		h,aIk'aI
@@ -11133,6 +11204,7 @@ origami		$3
 orion		'O*io~N
 osiris		oz'i*is#
 physis		f'izis#
+poty		poti $text
 pskov		psI/k'Ov
 psyché		psik'e
 pulitzer	p'ulitz3#r#
@@ -11162,6 +11234,7 @@ tiananmen	tianamen $text
 tripoli		t*'ipoli
 tsé		t|s'E
 tsunami		$2
+tupy		tupi $text
 vietnam		vietnan $text
 wuhan		wuh'&~N
 yanomami	$3
