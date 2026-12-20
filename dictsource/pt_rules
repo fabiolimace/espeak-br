@@ -504,8 +504,8 @@ ũ	ũ	// u + U+0303 = U+0169
 ?4      ein (_     e~j/
 
         enh (A     en^
-        e (mmA     e
-        e (nnA     e
+        e (mmA+    e
+        e (nnA+    e
 
         e (iCK     e
         e (uCK     e
@@ -885,6 +885,7 @@ _entorp) e (çL03_  e
 
 .group ê
         ê          ''e
+        êi         ''eI
         êu         ''eU
 
         êm (b      ''e~N
@@ -1656,6 +1657,8 @@ _alvor) o (çL01_   O
 
 .group ô
         ô          ''o
+        ôi         ''oI
+        ôu         ''oU
 
         ôm (_      ''o~N
         ôm (b      ''o~N
