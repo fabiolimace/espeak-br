@@ -650,6 +650,21 @@ cimi	$1
 cip	s'ipI/ $only
 cisc	s'iskI/ $only
 cma	$abbrev
+cbmac    $abbrev
+cbmal    $abbrev
+cbmap    $abbrev
+cbmam    $abbrev
+cbmba    $abbrev
+cbmce    $abbrev
+cbmes    $abbrev
+cbmgo    $abbrev
+cbmma    $abbrev
+cbmpa    $abbrev
+cbmpe    $abbrev
+cbmpi    $abbrev
+cbmro    $abbrev
+cbmse    $abbrev
+cbmto    $abbrev
 cmo	$abbrev
 cmos	$abbrev
 cna	$abbrev
@@ -762,6 +777,8 @@ emt	$abbrev
 enem	eném $text
 eng	$abbrev
 ensp	$abbrev
+eof	$abbrev
+eol	$abbrev
 epct	$abbrev
 epge	$abbrev
 epi	$abbrev
@@ -1054,6 +1071,7 @@ ncom	$abbrev
 nemp	nempe $text
 nib	n'ibI/ $only
 nif	n'ifI/ $only
+nih	$abbrev
 nis	n'is# $only
 nit	n'it#I/ $only
 nne	$abbrev
@@ -1076,6 +1094,7 @@ ocde	$abbrev
 ocp	$abbrev
 ocr	$abbrev
 od	$abbrev
+odbc	$abbrev
 odf	$abbrev
 odg	$abbrev
 ods	$abbrev
@@ -1234,6 +1253,7 @@ sac	s'akI/ $only
 sars	$abbrev
 sbi	$abbrev
 sbpe	$abbrev
+scsi	$abbrev
 sdram	,Esyd,e||R#'&~N
 sec	s'EkI/ $only
 sedh	$abbrev
@@ -4257,6 +4277,7 @@ clauber		cláuber $text
 claudia		cláudia $text
 claudio		cláudio $text
 cleber		cléber $text
+cleberson	cléberson $text
 clecia		clécia $text
 clecio		clécio $text
 cleiton		clêiton $text
@@ -4467,6 +4488,7 @@ kesia		késia $text
 kessia		késsia $text
 kilvia		kílvia $text
 kleber		cléber $text
+kleberson	cléberson $text
 klecia		clécia $text
 klecio		clécio $text
 kleiton		clêiton $text
@@ -4879,6 +4901,7 @@ gnome		gI/n'omy
 goodyear	gud#'i&r
 ?1 google	g'u:g&l
 ?2 google	g'u:gow
+(go pro)	go||p*'O
 gradle		gr'eIdol#
 grammy		gr'e~mi
 grep		g*'EpI/
@@ -5501,7 +5524,7 @@ langsdorff	$alt
 lavoisier	lavwazj'e $only
 lovelace	l'OvyleIs
 maslow		$1
-mendel		m'eNdel#
+mendel		m'e~Ndel#
 messier		mesj'e
 napier		n'eIpi3#r#
 neumann		n'OIm,&N
@@ -5546,7 +5569,7 @@ beckham		b'Ekh&~N
 bergkamp	$1 $alt
 dembélé		de~Nbel'e
 endrick		'eNd*iky
-endrick		h'eNdrik
+hendrick	h'eNdrik
 fittipaldi	$3
 haaland		h'al&~N
 hagi		h'adZi $only
@@ -5609,6 +5632,7 @@ horkheimer	h,Ork'haIm3#r#
 husserl		h'usEl#
 kelsen		k'El#s,eN
 kierkegaard	k,ir#keg'ar#d
+langer		l'&~Ng3#r#
 leibnitz	l'aIbnit|s
 leibniz		l'aIbnit|s
 locke		lOk
@@ -5818,6 +5842,8 @@ shazam		Saz'&~N
 (she ra)	S'iR#&
 sherlock	Ser#l'OkI/
 skywalker	sk,ajw'Ol#k3#r#
+sonic		s'onik
+stargate	star#g'eIt#
 supergirl	s,uperg'&:l/2
 superman	s,uperm'eIN
 tenshinhan	te~NSi~Nh&~N
@@ -5947,6 +5973,7 @@ betty		$alt
 beverly		b'Everli
 bill		b'il#
 bishop		$1
+blackman	bl'Ekm&~N
 blackwell	bl'EkwEl#
 bobbie		b'Obi
 bob		b'ObI/ $only
@@ -5969,6 +5996,7 @@ brittany	b*'it&ni
 brittney	b*'itneI
 brody		b*'Od#i
 brooke		bruk
+brosnan		b*'Ozm&~N
 bryan		b*'aI;&~N
 bryant		b*'aI;,&~Nt
 bullock		$1
@@ -6043,6 +6071,7 @@ dennis		$1
 derek		d'Erek
 devin		$1 $alt $only
 devon		$1 $alt $only
+dickie		d#'iki
 dillon		d#'ilo~N
 dixon		d'ikso~N
 dollie		d'Oli
@@ -6054,6 +6083,7 @@ donovan		$1
 dorian		dórian $text
 dorothy		dóroti $text
 drake		d*'eIk
+draper		d*'eIp3#r#
 duncan		$1
 dunker		$1
 dustin		d'&s#t#i~N
@@ -6125,7 +6155,11 @@ goodman		g'udm&~N
 goodwin		g'udwi~N
 grace		g*'eIsy
 gracie		g*'eIsi
+greene		g*'i~Ny
+greenberg	g*'i~NbEr#g
+greenburg	g*'i~Nb&r#g
 greenwald	g*'i~NwOl#d#
+greenwood	g*'i~Nwud#
 gregor		g*'Egor# $only
 gregory		$1 $alt
 griffin		$1
@@ -6206,6 +6240,7 @@ jenny		Z'eni
 jeremiah	Zerem'aI&
 jeremy		$1
 jerry		$1 $alt
+jervis		$1 $alt
 jessie		Z'Esi
 jimmie		Z'imi
 joe		dZ'oU
@@ -6452,7 +6487,8 @@ warren		w'Or,eN
 washington	w'OSiNto~N
 webb		w'Eb
 webster		w'Ebst3#r#
-wendell		$1
+wendel		w'e~Ndel#
+wendell		w'e~Ndel#
 weston		$1 $alt
 wheeler		w'il3#r#
 whitney		w'itnej
@@ -6605,6 +6641,7 @@ groisman	g*'OIs#m&~N
 gruber		$1
 günther		$1
 hanover		han'over#
+hannover	han'over#
 hans		h'&~Ns#
 hardt		h'ar#t#
 hart		h'ar#t#
@@ -6708,6 +6745,7 @@ wagner		v'agner#
 waldvogel	v,al#df'ogel#
 walfrid		valfrid $text
 weber		v'Eber#
+weinberg	v,aINb'Er#g
 weintraub	v,aINt*'aUbI/
 welzel		v'El#zel#
 werneck		ver#n'Ek
@@ -7031,10 +7069,13 @@ zveiter		$1
 
 // block of english words
 abandonware	a#b'&~Ndo~Nw,Er
+able		'eIbol#
 about		,a#baUt#
 academy		,a#k'ade#mi
+account		,a#k'aUNt#
 accountability	,a#kaUNta#b'ilit#i
 (ac / dc)	,eIs,i||d,is'i
+acid		'asid
 act		'akt $only
 action		'EkSo~N
 adapter		a#d'apt3#r#
@@ -7044,6 +7085,8 @@ adware		'adw,Er
 affair		a#f'Er#
 after		'aft3#r#
 aftershave	,aft3#r#S'eIvI/
+again		&g'eIN
+against		&g'e~Nst
 aid		'eId#
 airbag		,Er#b'Eg
 aircraft	,Er#||kr'Eft#
@@ -7052,27 +7095,40 @@ airfryer	,Er#f*'aI3#r#
 airline		,Er#||l'aIny
 airport		,Er#||p'Or#t
 airway		,Er#||w'eI
+adjustment	&dZ'&stme~Nt
+advertisement	&dv'&rtIsme~Nt
+agreement	&gr'i:me~Nt
 alcohol		'al#k&hOl# // en
 alien		'alieIN
 alive		&l'aIv
-all		Ol# $only
+all		'Ol# $only
+almost		'Ol#moUst $only
 ?1 alt		'alt $only
 ?2 alt		'aUtS $only
 always		'OlweIs
 alzheimer	al#z'aIm3#r#
 american	,&m'E*ik&~N
+amount		,a#m'aUNt#
 amsterdam	amsterdan $text
+amusement	&mj'uzme~Nt
 analytic	$3
 and		&~Nd $u+ $only
+angle		'&~Ngol#
 angstrom	$1
 annapolis	$2
 anonymous	$2
+another		&n'OD3#r#
+answer		_^_EN
 antidoping	,&~Nt#id'OpiN
 antidumping	,&~Nt#id'&~NpiN
 antispam	,&~Nt#isp'&~N
 appeal		&p'il#
 app		'EpI/
+apparatus	$3
 approach	&p*oUtS
+approval	&p*'uv&l#
+archive		ar#k'aIvy
+argument	$1 $only
 aria		$1 $only
 arlington	'ar#li~Nto~N
 artsy		'ar#t|si
@@ -7087,11 +7143,14 @@ auckland	'okl&~Nd
 audiobook	,aUd#jUb'Uk
 austin		$1
 autocross	,aUto#k*'Os#
+automatic	$3 $only
 autumn		'Ot&N
+available	&v'eIl&bol#
 avenger		a#v'e~NZ3#r#
 avengers	,a#v'e~NZer#s
 avenue		'avenju:
 award		,a#w'Or#d
+awake		&weIkI/
 away		&w'eI
 babie		b'eIbi // s
 baby		b'eIbi
@@ -7120,6 +7179,7 @@ bacon		b'eIko~N
 bad 		b'Ed# $only
 badland		b,Ed#I/l'eNd#
 badminton	b,Ed#I/m'iNto~N
+bag 		b'Eg $only
 bahamas		bah'&~m&s
 bahrein		barém $text
 bake		b'eIk
@@ -7137,8 +7197,10 @@ barman		b,ar#m'eIN
 baseball	b,eIzyb'Ol#
 basebol		b,eIzyb'Ol#
 baseline	b,eIzy||l'aInI/
+basin		b'eIs&N
 basketball	b,askEtb'Ol#
 batch		b'EtS
+bath		b'ET
 bay		b'ej
 beach		b'i:tS
 beacon		b'iko~N
@@ -7147,21 +7209,31 @@ bean		b'i~N
 beat		b'it#
 beatle		b'itol#
 beatnik		b,itn'ik
+beautiful	b'iwt#iful#
 beauty		b'iwt#i
 be		b'i $only
+because		bik'Oz
 beer		b'i&r
+before		bif'Or
+begin		byg'i~N
+beginner	byg'i~N3#r#
+beginning	byg'i~Ni~N
 behavior	bIh'eIvior#
 behaviour	bIh'eIvior#
+belief		bIl'if
 bering		b'E*iNgI/
 berkeley	b'E*klej
 berry		b'Ery
 best		b'Est# $only
+between		bitw'i~N
 betting		b'EtiN
 bible		b'aIbol#
 big		b'igI/ $only
 billboard	b,il#bo'r#d#
 biodiesel	b,iod#'izel#
+bird		b'&rd#
 birmingham	b'i*miNg&~N
+birth		b'&rT
 biscuit		biskw'i
 bitcoin		b,it#k'OiN
 bitrate		b,it||r'eIt
@@ -7184,6 +7256,8 @@ blockbuster	bl,OkI/b'&st3#r#
 blockchain	bl,OkI/tS'eIN
 blocker		bl'Ok3#r#
 blocking	bl'Oki~N
+blood		bl'&d#
+bloody		bl'&d#i
 bloomberg	bl'u~Nber#g
 blowup		bloU'&p
 blueberry	bl,ub'Ery
@@ -7202,9 +7276,12 @@ boat		b'oUt#
 ?2 bodyboard	b,O*ib'or#d#
 ?1 bodycam	b,Odik'&~N
 ?2 bodycam	b,O*ik'&~N
-boiler		$1 $alt
+boil		b'OIl
+boiler		b'OIl3#r#
+boiling		b'OIli~N
 boogie		b'ugi
 booking		b'uki~N
+bookmark	bukm'ar#k
 bookmarker	bukm'ar#k3#r#
 boom		b'u~N
 boomerang	b,ume*'&~Ngy
@@ -7215,6 +7292,7 @@ boson		$alt
 boston		b'Os#to~N
 botnet		b,Ot#n'Et#
 ?1 botox	b,Ot'Oks
+bottle		b'Otol#
 bottom		$1 $alt
 bowl		b'ol#
 boxer		b'Oks3#r#
@@ -7231,10 +7309,12 @@ brand		br'e~Nd#
 branding	br'e~Nd#i~N
 brandy		br'e~Nd#i
 breach		br'itS
+bread		br'Ed#
 break		b*'eIk
 breakdance	b*,eIkI/d'e~Nsy
 breakfast	b*'Ekf&st
 breaking	b*'eIkiN
+breath		br'ET
 brexit		br'Eksit
 brick		br'Ik
 bridge		br'idZI/
@@ -7259,6 +7339,8 @@ browning	b*'aUniN
 browser		b*'aUz3#r#
 browsing	b*'aUzi~N
 brunch		b*&NtS
+brush		br'&S
+bucket		b'&ket
 buckingham	b'&kiNh&~N
 budget		b'&dZet#
 buffalo		b'ufalU
@@ -7266,7 +7348,9 @@ buffer		b'&f3#r#
 buffering	b'&fe*i~N
 bug		b'&g $only
 build		b'il#d#
+builder		b'il#d3#r#
 building	b'il#d#i~N
+bulb		b'&l#b
 bulldozer	bul#d'oz3#r#
 bullet		$1
 bullying	b'uli~N
@@ -7278,12 +7362,15 @@ burndown	b,&rnd'aUN
 burnout		b,&rn'aUt#
 burnyeat	b'&r#njeIt
 burroughs	b'&roUs
+burst		b'&rst
 busdoor		b,&sd'Or#
 bush		b'US
 bushmen		b'US|meIN
 business	b'izn,es
 businessman	b'isn,esm&N
 buster		b'&st3#r#
+but		b'&t
+butter		b'&t3#r#
 butterfly	b,&ter#fl'aj
 button		b'&to~N
 buzz		b'&z
@@ -7310,6 +7397,7 @@ canyon		k'Enjo~N
 caput		k'aput
 care		k'Er
 carnegie	k'a*negi
+carriage	_^_EN
 carrying	k'EryiN
 carry		k'Eri
 cartoon		kart'u~N
@@ -7330,17 +7418,22 @@ census		s'e~NsUs#
 center		s'e~Nt3#r#
 century		s'e~Ntu*i
 cermet		s'&r#met
+certain		_^_EN
 chain		S'eIN
 chairman	S'Erm&~N
+chalk		tS'Ol#k
 challenger	S'ale~NZ3#r#
 challenge	S'ale~NZy
 championship	S'&~Npjo~NSip
 champion	S'&~Npjo~N
+change		tS'e~NZI/
 charleston	S'arlysto~N
+character	k'a*&kt3#r#
 charter		S'art3#r#
 chatbot		S,Et#||b'Ot#
 chatgpt		S,Et#||Z,ep,et'e
 chat		S'Et#
+cheap		tS'ip
 checking	S'EkiN
 (check-in)	S,Ek'iN
 checkin		S,Ek'iN
@@ -7355,6 +7448,7 @@ cheeseburger	S,iz||b'ur#g3#r#
 cheesecake	S,is||k'eIk
 cheese		S'iz
 chelsea		S'El#si
+chemical	k'emikal#
 cherbourg	Ser#b'ur#g
 cherry		S'Eri
 chester		S'Est3#r#
@@ -7364,9 +7458,11 @@ chippendale	S,ipeNdejl#
 chip		S'ip
 (chop suey)	tS'OpsuI
 (chow chow)	S,aUS'aU
+church		tS'&rtS
 chutney		S'&t#ni
 cincinnati	$3
 cinemascope	sinem,ask'oUpI/
+circle		s'irkol#
 citizen		$1
 cleaner		kl'i~n3#r#
 cleaning	kl'i~ni~N
@@ -7382,10 +7478,13 @@ clinic		kl'inik
 clip		kl'ipI/
 clipper		$1
 clipping	kl'ipi~N
+clipboard	kl,ipI/b'or#d#
 close		kl'ozy
+closed		kl'ozyd#
 closet		kl'ozyt#
 (close up)	kl'oz||'&p
 closeup		kl'oz||'&p
+cloth		kl'OT
 cloud		kl'aUd#
 clown		kl'aUN
 club		kl'&bI/ $only
@@ -7396,6 +7495,8 @@ coachee		koUtS'i
 coaches		k'oUtSys#
 coaching	k'oUtSi~N
 coach		k'oUtS
+coal		k'oUl
+coat		k'oUt#
 cockburn	k'Okb&rn
 cocker		k'Ok3#r#
 cockpit		kOkp'it#
@@ -7407,6 +7508,7 @@ coding		k'oUd#i~N
 coffee		k'Ofi
 coin		k'OiN
 cold		k'ol#d#
+collar		k'Ol&r
 college		k'OleZI/
 collie		k'Oli
 colored		k'Ol&rd
@@ -7418,11 +7520,13 @@ column		k'Olu~N
 comics		k'omiks
 comintern	k,omi~Nt'E*ny
 commerce	k'ome*sy
+committee	kom'it#i
 commodities	commoditys $text
 commodity	$2 $alt
 common		k'omo~N
 commonwealth	k,omo~Nw'El#T
 company		k'o~Np&~ni
+comparison	ko~Np'Eris&N
 compiler	k,o~N'paIl3#r#
 compiling	k,o~N'paIli~N
 complainte	ko~pl&~t
@@ -7431,15 +7535,21 @@ compliant	koNpl'aI&Nt#
 computer	koNpj'ut3#r#
 computing	koNpj'ut#i~N
 condom		k'oNdo~N
+comfort		k'o~Nfort#
 connecticut	kon'Et#ik&t#
+conscious	_^_EN
 constraint	k,o~Nst*'eINt#
+content		k'o~Nte~Nt#
+contain		k,o~Nt'eIN
 container	k,o~Nt'eIn3#r#
+containing	k,o~Nt'eINi~N
 ?2 control	k'oNt*oU
 controller	$2
 cookie		k'uki
 cooktop		k,ukt'Op
 cooler		k'ul3#r#
 copilot		k,oUp'aIlot#
+copper		k'Op3#r#
 copy		k'Opi
 copyright	k,Opir'aIt
 copywriter	k,Opir'aIt3#r#
@@ -7448,6 +7558,8 @@ cornell		$1 $alt
 corner		k'Or#n3#r#
 cosplay		k,Os#pl'eI
 cotswold	k'Ot|swol#d
+cotton		k'Oto~N
+cough		k'Of
 counterglow	k,aUNter#gl'ow
 counter		k'aUNt3#r#
 counting	k'aUNt#i~N
@@ -7455,6 +7567,7 @@ count		k'aUNt#
 country		k'aUNt*i
 covenant	k'&ven&Nt#
 cover		k'oUv3#r#
+cow		k'aw
 cowboy		kaUb'OI
 (co worker)	k,ow'or#k3#r#
 coworker	k,ow'or#k3#r#
@@ -7488,11 +7601,15 @@ crowdlearning	k*,aUd#I/l'&rni~N
 crown		k*aUN
 cruiser		k*'uz3#r#
 crush		kr'&S
+cry		kr'aI
 crystal		kr'istal#
 ?1 ctrl		k'oNt:r,Ol
 cupcake		k,&pI/k'eIkI/
 cup		k'&pI/ $only
+current		k'&re~Nt
 curry		k'&ri
+curtain		_^_EN
+cushion		k'&S&N
 cutover		k,&t'oUv3#r#
 cyberbullying	s,aIber#b'uliN
 cyberpunk	s,aIber#p'&Nk
@@ -7501,17 +7618,22 @@ cyborg		s,aIb'OrgI/
 cycle		s'aIkol#
 cycling		s'aIkli~N
 daily		d'eIli
+damage		d'amidZ
 dancer		d'e~Ns3#r#
 dancing		d'e~Nsi~N
+danger		d'eINdZ3#r#
 darkroom	d,arkR#'u~N
 darkwave	d,ar#kI/||w'eIvI/
 dashboard	d,ES||b'or#d#
 datacenter	$3
+daughter	d'Ot3#r#
 day		d'eI
-dead		d,Ed#
+dead		d'Ed#
 deadline	d,Ed#||l'aInI/
-deal		d'il
-dealer		d'il3#r#
+deal		d#'il
+dealer		d#'il3#r#
+dear		d#'i&r
+death		d'ET
 debit		$1 $alt
 debloat		de#bl'oUt#
 debrecen	$alt
@@ -7530,7 +7652,9 @@ delay		dIl'eI
 deliver		de#l'iv3#r#
 delivery	de#l'ive#*i
 democracy	de#m'Ok*&sy
-denver		$1
+denver		$1 $only
+dependent	de#p'e~Nde~Nt#
+deployment	depl'OIme~Nt
 deputy		d'Epjuti
 deputie		d'Epjuti // s
 derrick		d'Erik
@@ -7538,8 +7662,11 @@ derrick		d'Erik
 ?2 design	d,ez'aIn
 ?1 designer	d,iz'ain3#r#
 ?2 designer	d,ez'aIn3#r#
+desire		de#z'aI&r
 desktop		d,eskt'Op
 destroyer	$2
+?1 detail	dit'eIl
+?2 detail	dit'eIU
 detroit		det*OIt#
 developer	de#v'Elo#p3#r#
 developing	de#v'Elo#pi~N
@@ -7548,13 +7675,19 @@ device		d#iv'aIsy
 (dev ops)	d,Ev'Ops
 dial		daI'al#
 diet		d'aIet# $only
+different	$1 $only
 dimmer		d#'im3#r#
 dinner		d#'in3#r#
+dirt		d'&rt
+dirty		d'&rti
 disaster	diz'as#t3#r#
 disc		d#'iskI/
 disclaimer	diskl'eIm3#r#
 discord		d#,Is#k'Or#d#
 discovery	d#,is#k'ove*i
+disease		d#iz'iz
+disgust		d#izg'&st
+disgusting	d#izg'&st#i~N
 disk		d#'iskI/
 diskette	d#is#k'Et#y
 dislike		d#,ys#l'aIk
@@ -7593,7 +7726,9 @@ doxing		d'OksiN
 draft		d*'afI/t#
 drag		d*'Eg
 dragon		d*'Ego~N
+drain		dr'eIN $only
 draw		d*'Ow
+drawer		d*'Ow3#r#
 drawing		d*'Owi~N
 drawback	d*,Owb'Ek
 dread		d*'Ed#
@@ -7611,6 +7746,9 @@ driver		d*'aIv3#r#
 driving		d*'aIvi~N
 drugstore	d*,&gst'Or#
 drumlin		d*'&NliN
+duck		d'&k
+ducking		d'&ki~N
+dust		d'&st#
 dry		d*'aj
 drywall		d*,ajw'Ol#
 dummie		d'&mi // s
@@ -7620,6 +7758,8 @@ dumping		d'&~NpiN
 dungeon		d'&~NdZo~N
 durham		d'u*h&~N
 eagle		'igol#
+ear		'i&r
+early		'&rli
 earth		'&:rT
 easter		'i:st3#r#
 east		'i:st#
@@ -7641,6 +7781,8 @@ egg		'EgI/
 eighteen	eIt'iN
 eight		eIt#
 eighty		'eIty
+elastic		$2 $only
+electric	$2 $alt $only
 eleven		el'Ev,eN
 emoji		$2
 empire		,e~Np'aI*y
@@ -7649,6 +7791,7 @@ encoding	e~Nk'oUd#i~N
 ?2 end		'e~Nd $u+ $only
 ending		'e~Nd#i~N
 endomarketing	eNdoUm'ar#ket#iN
+engine		'e~NdZi~N
 endpoint	e~Ndp'oINt#
 energy		$1 $only
 engineer	e~NdZIn'i3#r#
@@ -7658,9 +7801,11 @@ english		'e~NgliS
 enter		'e~Nt3#r#
 enterprise	e~Nte#r#p*'aIzI/
 entertainment	e~Nte#r#t'eINme~Nt
+enough		en'&T
 environment	e~Nv'aIro~me~Nt
 epic		'Epik
 epub		ep'ubI/
+equal		'ikwal#
 equity		'Ekwit#i
 eros		'E*us# $only
 error		'ER#or#
@@ -7670,11 +7815,16 @@ ersatz		Er#z'at|s
 establishment	Ist'ablISmeNt
 ether		'Eter#
 ethos		'Etus#
+ever		'Ev3#r#
+every		'Everi
+example		egz'&~Npol#
 exchange	,EkstSeINdZ
+expansion	eksp'&~NS&N
 ?2 expert	Eksp'E*t
 explorer	Ekspl'O*3#r#
 export		eksp'Or#t#
 express 	eksp*'Es
+eye		'aj
 eyeliner	,aIl'aIn3#r#
 ?1 eyes		'aiz
 ?2 eyes		'aIs
@@ -7701,7 +7851,12 @@ faraday		f'a*ad,eI
 farad		f'a*ad#
 fashion		f'ESo~N
 fast		f'Est#
+fastback	f,EstI/b'EkI/
+father		f'aD3#r#
 favicon		f'aviko~N
+fear		f'i&r
+feather		f'ED3#r#
+feeble		f'ibol#
 feedback	f,id#b'Ek
 feeder		f'id3#r#
 feed		f'id#
@@ -7709,6 +7864,7 @@ feeding		f'id#i~N
 feeling		f'iliN
 ferryboat	f,ER#ib'oUt#
 ferry		f'ER#i
+fertile		fert'aIly
 field		fil#d#
 fifteen		fift'iN
 fifty		f'ifty
@@ -7717,6 +7873,10 @@ fight		f'aIt#
 fighting	f'aIt#i~N
 ?1 file		f'aIl
 ?2 file		f'aIly
+?1 filename	f,aIln'eImy
+?2 filename	f,aIlyn'eImy
+?1 filepath	f,aIlp'ET
+?2 filepath	f,aIlyp'ET
 filter		f'il#t3#r#
 finance		f'aIn&~Ns
 financial	f,aIn'&~NSal#
@@ -7725,6 +7885,7 @@ finder		f'aINd3#r#
 find		f'aINd# $only
 finding		f'aINd#i~N
 (fine tuning)	f,aInyt'uni~N
+finger		f'i~Ng3#r#
 finish		f'iniS
 finishing	f'iniSi~N
 fintech		f,i~Nt'EkI/
@@ -7736,6 +7897,9 @@ fisher		f'iS3#r#
 fishing		f'iSi~N
 fitness		f'it#n,es
 five		f'aIvy
+fixed		$1 $only
+flag		fl'Eg
+flame		fl'eImy
 flap		fl'Ep
 flashback	flESb'Ek
 flash		flES
@@ -7743,17 +7907,21 @@ flat		fl'Et#
 (flint glass)	_^_EN
 flirt		_^_EN
 float		fl'oUt#
+floor		fl'Or
 floppy		fl'Opi
 flower		fl'aU3#r#
 flush		_^_EN
 flutter		_^_EN
 flyback		_^_EN
 fly		fl'aI
+flyer		fl'aI3#r#
+flying		fl'aIi~N
 folder		f'ol#d3#r#
 folk		f'Ol#k
 follower	f'Olow3#r#
 follow		f'Olow
 food		f'Ud#
+foolish		f'uliS
 football	f,Utb'Ol#
 footer		f'Ut3#r#
 foot		f'Ut#
@@ -7768,6 +7936,7 @@ found		f'aUNd#
 four		f'Or
 fourteen	fOrt'i~N
 foxhound	f,Oksh'aUNd#
+fowl		f'aUl
 fracking	f*'EkiN
 frame		f*'eImy
 framework	f*,eImyw'or#k
@@ -7781,17 +7950,20 @@ freelance	f*il'&~Nsy
 (free lancer)	f*il'&~Ns3#r#
 freelancer	f*il'&~Ns3#r#
 freelancing	f*il'&~Nsi~N
-freestyle	fri:st'ajl#
+?1 freestyle	fri:st'ajl
+?2 freestyle	fri:st'ajly
 freetown	f*it'aUN
 freeware	f*'iw,Er
 freezer		f*'iz3#r#
 freezing	f*'izi~N
+frequent	f*'ikwe~Nt $only
 fresh		frES
 friday		f*'aIdeI
 friend		f*'e~Nd#
 friendly	f*'e~Ndli
 frizz		_^_EN
 frost		fr'Ost#
+fruit		f*ut#
 fryer		f*'aI3#r#
 (full time)	f,ul#||t'aImy
 funding		f'&~Nd#i~N
@@ -7827,6 +7999,7 @@ gigabyte	Zig&b'aIt#y
 gigahertz	Zig&h'Er#t|s
 gigawatt	Zig&w'Ot#
 girl		g'&:l/2
+give		g'ivy
 glasgow		$1
 glass		gl'Es
 glide		gl'aId#y
@@ -7835,14 +8008,20 @@ gloss		gl'Os
 goalball	g,ol#b'Ol#
 goal		g'ol#
 goalkeeper	g,ol#k'ip3#r#
+goat		g'oUt#
 golf		g'ol#f
 gooseberry	guzb'Ery
 gordon		g'Or#do~N
 gospel		g'Os#pel#
 gotham		g'OT&~N
+government	$1 $alt
+grain		gr'eIN
+grass		gr'Es
 grapefruit	g*,eIpI/fr'ut#
 gray		g*'ej
+great		gr'eIt
 green		g*'i~N
+greenfield	g*,i~Nf'il#d#
 greenpeace	g*,i~Np'isy
 greenville	g*,i~nv'ily
 greenwashing	g*,i~Nw'OSiN
@@ -7856,8 +8035,10 @@ groovy		g*'uvi
 ground		g*'aUNd#
 group		g*'u:p
 groupie		g*'upi
+growth		gr'oUT
 guardrail	gw,ard#||R#'ejl#
 guest		g'Est#
+guide		g'aId#y
 gun		g'&N
 hackathon	h,akat'o~N
 hackeada	h,akj'ad&
@@ -7877,6 +8058,7 @@ hall		h'Ol#
 halloween	h,alow'iN
 hamas		h&m'as#
 hamburger	,&~Nb'u*g3#r#
+hammer		h'&m3#r#
 hammerfest	h,&m3#r#f'Est
 hampshire	h'e~NpS3#r#
 hamster		h'&~mst3#r#
@@ -7886,6 +8068,7 @@ handcycle	h,e~Nd#s'aIkol#
 handebol	h,e~Nd#b'Ol#
 hand		h'e~Nd#
 handicap	h,e~Nd#k'Ep
+hanging		h'e~Ngi~N
 hangout		h,e~Ng'aUt
 han		h'&~N
 happen		h'EpeIN
@@ -7929,7 +8112,11 @@ headtracking	h'Ed#||tr'Eki~N
 (health care)	h,ElTk'Er
 healthcare	h,ElTk'Er
 health		h'ElT
+healthy		h'ElTi
+hear		h'i&r
+hearing		h'i&ri~N
 heart		h'Or#t#
+heat		h'i:t#
 heaven		h'Ev,eN
 heavy		h'Evi
 hedge		h'EdZ
@@ -7938,6 +8125,7 @@ hell		h'El#
 hello		h,El'oU
 help		h'El#pI/
 hemp		h'eINpI/
+here		h'i&r
 hereford	_^_EN
 her		her $only
 (hi end)	h,aI||'eINd#
@@ -7968,9 +8156,12 @@ hodgkin		h'OdZki~N
 hogwarts	h'Ogw,Ort|s
 hold		h'ol#d#
 holding		h'ol#d#i~N
+?1 hole		h'oUl
+?2 hole		h'oUly
 holiday		h,Olid'eI
 holiday		h'Olidej
 holiness	h'oUlinEs#
+hollow		h'Olow
 hollywood	h,Oliw'ud#
 holter		_^_EN
 holy		h'oUli
@@ -7990,6 +8181,7 @@ honey		h'&ni
 honeypot	h,&nip'Ot
 honeytrap	h,&nitr'Ep
 (hong kong)	hoN||k'oNg
+hook		hu:k
 hooligan	h'ulig&~N
 hopkins		h'OpkiNs
 horn		h'Orn
@@ -8032,12 +8224,14 @@ idaho		'aIdahoU
 illinois	$alt
 (i love)	,aI||l'Ovy
 impeachment	i~Np'itSm&~Nt
+important	$2 $alt $only
 incubus		$1
-independent	$3
+independent	i~Nde#p'e~Nde~Nt#
 indianapolis	$4
 indicator	i~Nd#ik'eItor#
 indie		'iNdi
 indoor		,iNd'Or#
+industry	$1
 infinity	,i~Nf'init#i
 influencer	$3
 inner		'iner#
@@ -8046,6 +8240,9 @@ input		,iNp'ut#
 inside		,iNs'aId#
 insider		,iNs'aId3#r#
 install		,iNst'al#
+installer	,iNst'al3#r#
+installing	,iNst'ali~N
+instrument	$1
 inter		$1
 international	i~Nter#n'ES&nal#
 interview	,i~Nter#v'iw
@@ -8066,6 +8263,7 @@ jamestown	dZ,eImys#t'aUN
 jeans		dZ'iNs#
 jersey		dZ'Er#seI
 (jet lag)	Z'Et#I/||l'EgI/
+jewel		dZ'u:&l#
 jingle		dZ'iNgol#
 job		dZ'ObI/ $only
 jockey		dZ'OkeI
@@ -8079,6 +8277,7 @@ joker		dZ'oUk3#r#
 ?2 joule	Z'aUly
 journal		dZ'ornal#
 journey		dZ'orneI
+judge		dZ'&dZ
 jump		dZ'&Np
 jumper		dZ'&Np3#r#
 jumping		dZ'&Npi~N
@@ -8095,7 +8294,9 @@ kensington	k'e~Nsi~Nto~N
 kersey		_^_EN
 ?1 ketchup	kEt|S'&p
 ?2 ketchup	kEt|S'upI/
+kettle		k'Etol#
 key		k'i
+keyboard	k,ibo'r#d#
 keynote		k,in'oUt#
 keyword		k,iw'or#d#
 kiev		$alt
@@ -8106,15 +8307,20 @@ kilobyte	kilob'aIt#y
 kilohertz	kiloh'Er#t|s
 kilowatt	kilow'Ot#
 kilt		_^_EN
+kind		k'aINd
 king		k'iNg
 kingston	k'i~Ngs#to~N
 kingstown	k,i~Ngs#t'aUN
 kite		k'aIt#
 kitesurf	k,aIt#s'&r#fI/
 klaxon		kl'akso~N
+knee		n'i:
+knife		n'aIfI/
 knock		n'Ok
 knockout	n,Ok'aUt#
+knot		n'O:t
 know		n'oU
+knowledge	n'OlIdZ
 label		l'eIbol#
 ladie		l'eId#y // -s
 lady		l'eId#y
@@ -8128,6 +8334,9 @@ landing		l'&~Nd#i~N
 lansing		l'eNs,iN
 laptop		lEpt'Op
 laser		l'eIz3#r#
+last		l'Est#
+latest		l'eItest
+laugh		l'af
 lawfare		l,Owf'Er
 law		l'Ow $only
 layer		l'eI3#r#
@@ -8138,12 +8347,14 @@ layoutman	l,eI'aUt#meIN
 leader		l'id3#r#
 leading		l'id#i~N
 lead		l'id#I/
+leaf		l'ifI/
 leak		l'ikI/
 lean		l'i~N
 learner		l'&rn3#r#
 learning	l'&rni~N
 learn		l'&rn
 leasing		l'iziN
+leather		l'ED3#r#
 (leave in)	l,iv||'iN
 leave		l'iv
 leaving		l'iviN
@@ -8152,23 +8363,29 @@ legato		leg'ato
 legend		l'EZe~Nd
 legging		l'Egi~N
 legis		l'EZis#
+length		l'e~NT
+letter		l'Et3#r#
 level		$1 $alt $only
 lexington	l'Eksi~Nt,o~N
 liberty		$1
+library		l'aIbr&ri
 lie		l'aI
 life		l'aIf
-lifestyle	l'aIfst'ajl#
+?1 lifestyle	l'aIfst'ajl
+?2 lifestyle	l'aIfst'ajly
 lifetime	l,aIft'aImy
 lifting		l'ift#i~N
 liftvan		l'iftv&~N
 light		l'aIt#
 like		l'aIk
+limit		l'imit#
 limited		l'imited#
 ?1 line		l'ain
 ?2 line		l'aIny
 linker		l'i~Nk3#r#
 linking		l'i~Nki~N
 link		l'i~Nk
+liquid		l'ikwid#
 lite		l'aIt#
 little		l'i*ol#
 live		l'aIv
@@ -8200,9 +8417,12 @@ look		l'ukI/
 lookup		l,uk'&pI/
 looping		l'upiN
 loop		l'upI/
+loose		l'uzy
 lord		l'Or#d
 (los angeles)	l,oz||'&~NZelys#
+loser		l'uz3#r#
 lost		l'Os#t#
+loud		l'aUd#
 lounge		l'aUNZy
 loveless	l'OvylEs
 lover		l'Ov3#r#
@@ -8219,6 +8439,7 @@ maid		m'eId#
 maiden		m'eIdeIN
 ?1 mail		m'eIl
 ?2 mail		m'eIU
+main		m'eIN
 maine		m'eIny
 mainframe	m,eINf*'eImy
 mainstream	m,eINstr'iN
@@ -8238,6 +8459,7 @@ market		m'arket#
 ?1 marketing	m'arktiN
 ?2 marketing	m'arketSi~N
 marketplace	m,a*ketpl'eIsy
+married		m'Erid
 marshmallow	m,ar#Sm'EloU
 maryland	m'E*il&~Nd#
 mash		m'ES
@@ -8248,6 +8470,10 @@ match		m'EtS
 maxwell		_^_EN
 mayday		m,eId'eI
 may		m'eI $only
+meal		m'i:l
+measure		_^_EN
+meat		m'i:t#
+medical		$1 $alt $only
 medicare	m,Ed#ik'Er
 meeting		m'it#iN
 megabit		mEg&b'it#
@@ -8258,6 +8484,7 @@ megawatt	mEg&w'Ot#
 melbourne	m'El#bor#ny
 meltdown	mEl#td'aUN
 memecoin	m,emyk'OiN
+memory		m'emori
 memphis		$1
 merchandising	merS&~Nd'aIziN
 mermaid		merm'eId#
@@ -8281,7 +8508,6 @@ mindfulness	m'aINdful#nes
 mind		m'aINd#
 mindset		m,aINds'Et#
 minecraft	m,aInykr'Eft#
-mine		m'aIny $only
 minneapolis	m,ine'apolis
 minnesang	m,inez'aNg
 minnesinger	m,inez'iNger#
@@ -8292,11 +8518,13 @@ mississippi	$3
 missouri	miz'or#y
 mister		$1
 mistress	_^_EN
+mixed		$1
 mixer		$1
 mixtape		_^_EN
 mobile		moUb'aIly
 (mock up)	m'Ok||'&p
 model		m'Odel#
+modify		m,od#if'aI
 modem		m'oUd,eN
 mohair		_^_EN
 monaco		m'onakU
@@ -8306,25 +8534,35 @@ monkey		m'&Nki
 monkeypox	m,&NkIp'Oks
 month		m'&~NT
 mormon		m'Or#mo~N
+morning		m'Orni~N
 motocross	m,otok*'Os
 motorhome	m,otorh'oUmy
+mother		m'aD3#r#
 mouse		m'aUzy
+mountain	m'aUNteIN
+mouth		m'aUT
 movietone	m'u:vit,oUN
 mpox		emy||p'Oks
+much		m'&tS
 mucker		$1
 muffin		m'&fiN
 multiplet	m'ul#tiplet
 multistandard	m,ul#tist'&~Ndar#d#
 muppet		m'&pet
 museum		mjuz'i&~N
+muscle		m'&sol#
 music		mj'uzik $only
 must		m'&st $only
 my		m'aI $u+ $only
 ?1 nail		n'eIl
 ?2 nail		n'eIU
 name		n'eImy
+narrow		n'Erow
 nashville	n'ESvil#
 national	n'ES&nal#
+nazi		n'azi
+near		n'i&r
+needle		n'idol#
 nepobabie	n,e#po#b'eIbi // s
 nepobaby	n,e#po#b'eIbi
 nerd		n'Er#d#
@@ -8348,12 +8586,16 @@ nineteen	n'aInyt'iN
 ninety 		n'aInyty
 (no break)	noUb*'eIk
 nobreak		noUb*'eIk
+noise		n'Oiz
+noisy		n'Oizi
 nonsense	n,o~Ns'e~Nsy
 norfolk		n,orf'Ol#k
 north		n'OrT
 northeast	n,OrT'i:st#
 northwest	n,OrTw'Est#
+notchback	n,OtSI/b'EkI/
 nottingham	n'Ot#i~Ng&~N
+now		n'aw
 number		n'&~Nb3#r#
 nurture		_^_EN
 nylon		n'aIlo~N
@@ -8367,10 +8609,13 @@ officer		$1 $alt
 (off line)	OfI/l'aIny
 offline		OfI/l'aIny
 off		'OfI/
+offer		'Of3#r#
 offset		OfI/s'Et#
 offshore	OfI/S'Or#
 offside		OfI/s'aId#
 ohio		oh'aIU
+?1 oil		'OIl
+?2 oil		'OIU
 okay		Ok'eI
 oklahoma	,oUkl&h'oUm&
 ok		Ok'eI
@@ -8382,10 +8627,15 @@ onboard		,o~N||b'or#d#
 one		w'oN $only
 (on line)	oNl'aIny
 online		oNl'aIny
+opinion		op'inj&N
+opposite	'Opozit#
 orange		$1 $alt
 order		'Or#der#
+organizer	or#gan'aIz3#r#
 oregon		$1 $alt
 origin		'O*iZi~N
+ornament	$1 $alt
+other		'OD3#r#
 our		'aU&r $only
 outboard	,aUtb'or#d#
 outcast		,aUtk'Est#
@@ -8415,16 +8665,18 @@ oxford		oksf'Or#d#
 pacific		$2
 package		p'EkyZ
 pack		p'EkI/
-paddock		_^_EN
+paddock		pa#d'OkI/
 page		p'eIZ
 pager		p'eIZ3#r#
 pageview	p,eIZI/v'iw
+pain		p'eIN
 paintball	p,eINt#b'Ol#
 paint		p'eINt#
 palace		p'alasy
 palmtop		pal#mI/t'Op
 papeete		$alt2
 paper		p'eIp3#r#
+parameter	pa#*'&mit3#r#
 paramount	pa*am'aUNt#
 parking		p'ar#ki~N
 parkinson	p'ar#ki~Nso~N
@@ -8446,8 +8698,10 @@ pattern		_^_EN
 payback		p,eIb'EkI/
 payday		p,eId'eI
 payload		p,eIl'oUd#I/
+payment		p'eIme~Nt#
 pay		p'eI $only
 paywall		p,ejw'Ol#
+peace		p'i:s
 pearl		p'erl
 peeling		_^_EN
 pellet		_^_EN
@@ -8455,6 +8709,7 @@ pembroke	p'eNbroUk
 pendrive	p,eNd*aIv
 penguin		p'e~Ngwi~N
 pennsylvania	$3
+pencil		p'e~Nsil#
 people		p'ipol#
 peopleware	p,ipol#||w'Er
 peppermint	p'Eper#m,iNt
@@ -8467,6 +8722,7 @@ pharming	f'armi~N
 philadelphia	$3 $alt
 phishing	f'iSi~N
 phoenix 	f'iniks
+physical	$1 $only
 pickles		$1
 pickup		pik'&p
 picture		p'iktS&r
@@ -8475,7 +8731,8 @@ piercing	p'ir#siN
 pink		p'iNk
 pinscher	p'iNS3#r#
 pinup		pin'&p
-pipeline	paIpyl'aIny
+pipe		p'aIpy
+pipeline	p,aIpyl'aIny
 piper		p'aIp3#r#
 pitcairn	pitk'Ern
 pitch		_^_EN
@@ -8497,7 +8754,10 @@ playing		pl'eji~N
 playlist	pl,eIl'ist#
 play		pl'eI
 playroom	pl,eIR#'u~N
+please		pl'i:z
+pleasure	pl'EZ&r
 plot		pl'Ot#I/
+plough		pl'aw
 plugin		plug'i~N
 plush		_^_EN
 (plus size)	pl,us'aIzy
@@ -8507,44 +8767,56 @@ podcast		p,Od#k'Est#
 pointer		p'oINt3#r#
 pointing	p'oINt#i~N
 point		p'oINt#
+poison		$alt
 poke		_^_EN
 police		$2
 policy		p'Olisi
 policie		p'Olisi // s
+polish		p'OliS
+political	$2 $only
 poodle		p'udol#
+poor		pu:r
 (pop up)	p,Op||'&p
 popup		p,Op||'&p
+porter		p'Or#t3#r#
 portfolio	p,o#r#t#f'OljU
 portland	p'Ortl&Nd
 portrait	p'OrtreIt
 position	poz'iS&~N
 positronium	p,ozit*'oniu~N
+possible	p'Osibol#
 poster		p'oUst3#r#
 posting		p'oUst#i~N
 postman		p'oUstm&~N
 post		p'oUst#
+potato		pot'eItoU
 poundal		p'aUNdal#
 pound		p'aUNd#
+powder		p'aUd3#r#
 powerbank	p'aU3#r#b'eINk
 power		p'aU3#r#
 precaution	_^_EN
 premise		pr'emisy
 premium		pr'imiuN
 prepper		p*'Ep3#r#
+present		$1 $alt $only
 press		p*Es
 (pre train)	pritr'eIN
 pretrain	pritr'eIN
 preview		p*ev'iw
+previous	pr'iviUs
 pride		p*'aId#y
 prime		p*'aImy
 priming		p*'aImi~N
 princeton	$1
 private		pr'aIv&t#
 prize		p*'aIzy
-probandi	$2
+probable	p*'Ob&bol#
 processing	p*os'Esi~N
 processor	p*os'Esor#
 product		pr'Od&kt#
+profit		pr'Ofit#
+property	pr'Opert#y
 programmer	pr,oUgr'&m3#r#
 programming	pr,oUgr'&mi~N
 program		pr'oUgr&m
@@ -8552,11 +8824,15 @@ project		pr'oUdZEkt
 promoter	p*,om'oUt3#r#
 provider	pr,oUv'aId3#r#
 proxy		_^_EN
+public		p'&blik
 pullman		p'ul#m&N
 pullover	pul'ov3#r#
 punch		p'&~NtS
 punk		p'&~Nk
+punishment	p'&niSme~Nt
+pump		p'&~Np
 purple		p'&r#pol#
+purpose		_^_EN
 putt		_^_EN
 putter		_^_EN
 putting		_^_EN
@@ -8567,10 +8843,13 @@ quarkonium	$2
 quart		kw'ar#t#
 quarter		kw'ar#t3#r#
 queen		kw'i~N
+queensland	kw'i~Nzl&~Nd#
 queer		kw'i3#r#
 query		kw'Eri
 question	kw'Est#jo~N
 quest		kw'Est#
+quick		kw'ik
+quiet		kw'aI&t
 quilohertz	kiloh'Er#t|s
 quilowatt	kilow'Ot#
 quiz		kw'is#
@@ -8614,14 +8893,17 @@ ready		r'Ed#i
 reagan		R#'eIg&N
 reality		R#i'alyt#i
 (real time)	R#i,al#||t'aImy
+reason		r'i:z&N
 reboot		R#ib'ut#
 recall		R#ik'Ol#
+receipt		_^_EN
 receiver	_^_EN
 recorder	R#ek'Or#d3#r#
 recording	R#ek'Or#d#i~N
 record		R#ek'Or#d#
 recovery	rik'&v&ri
 red		R#'Ed# $only
+redo		R#id'u
 reel		R#'il#
 referee		_^_EN
 register	R#'EZis#t3#r#
@@ -8632,19 +8914,23 @@ remake		R#im'eIk
 remaster	R#im'ast3#r#
 reminder	rim'aINd3#r#
 remind		rim'aINd#
+rename		R#in'eImy
 renegade	R#,eneg'eId#y
 replace		R#ipl'eIsy
 replay		R#ipl'eI
 reporter	R#e#p'Or#t3#r#
 reporting	R#e#p'Or#t#i~N
 republic	rip'&blyk
+request		rikw'Est#
 research	ris'&rS
 resort		R#iz'Or#t#
 retriever	retríver $text
 retrogaming	R#,Et*og'eImi~N
 review		R#iv'iw
 revival		R#iv'aIv&l $only
+reward		riw'Ord
 rhode		roUd
+rice		r'aIsI/
 richmond	r'iSmoNd
 rider		R#'aId3#r#
 riesling	R#'isliNg
@@ -8666,8 +8952,9 @@ rocky		r'Oki
 roleplaying	r,oUlypl'eji~N
 (role play)	r,oUlypl'eI
 roleplay	r,oUlypl'eI
-rollback	R#,ol#b'EkI/
-rolling		$1
+rollback	r,ol#b'EkI/
+roller		r'ol3#r#
+rolling		r'oli~N
 rollover	_^_EN
 roll		r'ol#
 rooter		_^_EN
@@ -8681,7 +8968,8 @@ routing		R#'aUt#i~N
 roxy		r'Oksi
 royalties	royaltys $text
 royalty		R#'OIaUt#i
-rubber		_^_EN
+rub		r'&b
+rubber		r'&b3#r#
 runner		R#'&n3#r#
 running		R#'&ni~N
 run		R#'&~N
@@ -8694,11 +8982,15 @@ sailing		s'eIli~N
 sailor		s'eIlor#
 sake		s'eIk
 salam		salan $text
+same		s'eImy
 sandbox		s,&~Ndb'Oks
 sandwich	s,&~Ndu'iSI/
 saturday	s'at&rd,eI
+save		s'eIvy
 saving		s'eIvi~N
-scale		sk'eIl
+say		s'ej
+?1 scale	sk'eIl
+?2 scale	sk'eIly
 ?1 scanner	sk'En&r
 ?2 scanner	sk'&~ner#
 scareware	sk,Erw'Er
@@ -8711,6 +9003,7 @@ schooling	sk'uliN
 school		sk'ul#
 science		s'aIeNs
 (sci fi)	s,aIf'aI
+scissors	_^_EN
 scooter		sk'ut3#r#
 scope		sk'oUp
 scorpion	$1 $alt
@@ -8720,14 +9013,21 @@ scrambler	skr'&Nbl3#r#
 scrapbook	skr,EpI/b'ukI/
 scraper		skr'eIp3#r#
 scraping	skr'eIpi~N
+screw		_^_EN
 script		sk*'ipt#
 ?1 scroll	sk:r'ol
 scuba		sk'ub&
+sea		s'i:
 (sealed beam)	s'ilyb'im
 search		s'&rS
+season		s'iz&N
+seat		s'i:t#
 seattle		si'atol#
 second		s'EkoNd#
+secret		s'ik*it#
 section		s'EkSo~N
+see		s'i:
+seen		s'iN
 select		$alt
 selfcare	s'El#fk'Er
 selfie		s'El#fi
@@ -8735,8 +9035,10 @@ selfie		s'El#fi
 self		s'El#f
 seller		s'El3#r#
 selling		s'Eli~N
+sender		s'e~Nd3#r#
 senior		$1
 seniores	$alt2
+serious		s'iri&s
 server		s'Er#v3#r#
 service		s'Er#visy
 serving		s'Er#vi~N
@@ -8748,18 +9050,18 @@ seventeen	sEveNt'iN
 seventy		s'EveNty
 sexting		_^_EN
 sexy		s'Eksi
-shade		S'eId#I/
+shade		S'eId#y
 shadow		S'Edow
-shake		S'eIk
+shake		S'eIky
 shame		S'eImy
 shaming		S'eImiN
 shampoo		S&~Np'u
-shape		S'eIp
+shape		S'eIpy
 share		S'Er
 shareware	S'Erw,Er
 sharing		S'EriN
 sharpie		_^_EN
-shave		S'eIvI/
+shave		S'eIvy
 sheriff		Ser#'if
 she		S'i $only
 shield		S'il#d
@@ -8771,6 +9073,7 @@ shining		S'aIni~N
 shipping	S'ipi~N
 ship		S'ip
 shirt		S'&rt
+shoe		S'u:
 shooter		S'ut3#r#
 shooting	S'ut#i~N
 shoot		S'ut#
@@ -8793,7 +9096,8 @@ shutdown	S,&t#d'aUN
 shut		S'&t#
 shutter		S'&t3#r#
 shutting	S'&t#i~N
-sidecar		_^_EN
+side		s'aId#
+sidecar		s,aIdk'ar#
 signal		s'ignal#
 signed		s'aInyd
 signer		s'aIn3#r#
@@ -8802,6 +9106,7 @@ sign		s'aIN
 silver		s'il#v3#r#
 (silver tape)	s'il#v3#r#||t'eIpy
 singleton	s'i~Ngol#to~N
+simple		s'i~Npol#
 sir		s'&r $only
 sister		$1
 site		s'aIt#
@@ -8809,7 +9114,7 @@ sitter		$1
 sixteen		sikst'iN
 sixty		s'iksty
 sizeof		s,aIz'Of
-size		s'aIzI/
+size		s'aIzy
 skater		sk'eIt3#r#
 skate		sk'eIt#
 skatepark	sk,eIt#p'ar#k
@@ -8819,7 +9124,8 @@ sketch		sk'EtS
 skill		sk'il#
 skincare	sk,iNk'Er#
 skinhead	sk,iNh'Ed#
-skin		sk'iN
+skin		sk'i~N
+skirt		sk'&rt
 skopje		sk'Opje
 sky		sk'aI
 slackline	zl,Ekl'aIny
@@ -8831,8 +9137,10 @@ slender		zl'e~Nd3#r#
 slide		s#l'aId#
 sling		sl'iNg
 slogan		$1
+slope		zl'oUpy
 slopware	sl,OpI/w'Er
 slut		sl'&t#
+small		sm'Ol#
 smartphone	sm,art#||f'ony
 smart		sm'art#
 smartwatch	sm,art#||w'OtS
@@ -8840,22 +9148,28 @@ smash		sm'ES
 smile		zm'aIly
 smithsonian	zm,it|s'onj&~N
 smoking		zm'oUkiN
+smooth		zmu:T
 smurfing	zm'&rfiN
 snack		zn'EkI/
+snake		zn'eIky
+sneeze		zn'izy
 sniffer		zn'if3#r#
 sniffing	zn'ifi~N
 sniper		zn'aIp3#r#
 snipe		zn'aIp
+soap		soUp
 soccer		s'Ok3#r#
 socialite	s,osjal'aIt#
 softball	_^_EN
 soft		s'Oft#
 ?1 software	s'Oft,w'Er
 ?2 software	s'Oftw,Er
+solid		s'Olid#
 songbook	s,o~Ngb'uk
 sorry		s'Ori
 soundbar	s,aUNdb'ar#
 sound		s'aUNd#
+soup		s'u:p
 source		s'Orsy
 sourcing	s'Orsi~N
 south		s'aUT
@@ -8863,6 +9177,7 @@ southeast	s,aUT'i:st#
 southwest	s,aUTw'Est#
 soweto		$alt2
 space		sp'eIsy
+spade		sp'eId#y
 spammer		sp'&~m3#r#
 spamming	sp'&~mi~N
 spam		sp'&~N
@@ -8870,12 +9185,14 @@ spaniel		s#p'Enjel
 speaker		sp'ik3#r#
 speaking	sp'iki~N
 speak		sp'ik
+special		sp'ES&l#
 speech		sp'i:tS
 speedrun	sp,idR#'&~N
 speed		sp,id#
 spice		sp'aIsy
 spider		sp'aId3#r#
 spillover	sp,il'oUv3#r#
+spoiler		sp'OIl3#r#
 sponsor		sp'oNsor#
 spoofing	sp'ufiN
 sport		sp'Ort#
@@ -8910,6 +9227,7 @@ starting	st'ar#t#i~N
 (start up)	st'ar#t||'&p
 startup		st'ar#t||'&p
 state		st'eIt#
+statement	_^_EN
 statue		st'atSu:
 static		st'at#ik
 stator		st'eItor#
@@ -8920,6 +9238,9 @@ steeplechase	st'ipleS,eIs
 stent		st'eNt
 stereo		st'E*eU
 stick		st#'ik
+stitch		stItS
+stocking	st'Oki~N
+stomach		st'omak
 stonehenge	st,oUnyh'eNdZy
 stonewashed	st'oUnwOSt
 (stop and go)	st'Op||&~Nd||g'oU
@@ -8933,6 +9254,7 @@ storyboard	st,O*i||b'or#d#
 story		st'O*i
 storytelling	st,O*i||t'Eli~N
 stout		st'aUt
+straight	st*'eIt
 strass		st*'as
 strawberry	strO:b'Ery
 (straw man)	strO:m'eIN
@@ -8951,11 +9273,14 @@ striptease	st*,ipt'izy
 strongman	str'oNgm&N
 studio		st'udiU
 stud		st'&d
-style		st'aIl#
+?1 style	st'aIl
+?2 style	st'aIly
 stylist		st'aIlist
 subprime	s,ubp*'aImy
 subtitle	s,&bt'aItol#
 succubus	$1
+such		s'&tS
+sudden		s'&deIN
 summer		s'&~m3#r#
 summit		s'&~mit#I/
 sunday		s'&NdeI
@@ -8966,6 +9291,7 @@ supply		s,&pl'aI
 surface		s&r#f'eIsy
 surfing		_^_EN
 surf		s'&r#f $only
+surprise	s&rp*'aIzy
 surround	s&r'aUNd#
 survival	s,&rv'aIval#
 swab		_^_EN
@@ -8973,7 +9299,7 @@ swap		sw'Op
 sweater		sw'Et3#r#
 sweepstake	_^_EN
 sweetspot	sw,it|sp'Ot
-sweet		sw,it#
+sweet		sw'it#
 swinger		sw'i~Ng3#r#
 swinging	sw'i~Ngi~N
 swing		sw'i~NgI/
@@ -8987,8 +9313,9 @@ tablet		t'ablet#
 tab		t'abI/ $only
 tagging		t'Egi~N
 tag		t'EgI/ $only
-taker		t'eIk3#r#
 take		t'eIk
+taker		t'eIk3#r#
+taking		t'eIki~N
 ?1 tail		t'eIl
 ?2 tail		t'eIU
 (talk back)	t,Ol#k||b'EkI/
@@ -9024,14 +9351,22 @@ tera		$alt
 terabit		tE*&b'it#
 terabyte	tE*&b'aIt#y
 terrier		_^_EN
+tester		t'Est3#r#
+testing		t'Est#i~N
 tetris		$1 $alt
+than		D'&n $only
+that		D'Et $only
 theater		_^_EN
 the		De $u+ $only
-their		DEr $only
+their		D'Er $only
+then		Den $only
 them		Dem $only
+theory		_^_EN
 there		D'Er $only
 (the sun)	De||s'&N
 (the times)	De||t'aImys
+thick		Tik
+thin		T'i~N
 thing		T'iNg
 thinking	T'iNkiN
 think		T'iNk
@@ -9039,13 +9374,18 @@ thinner		_^_EN
 third		T'&rd
 thirteen	T&rt'i~N
 thirty		T'&rty
+this		D'Is
+though		D'oU
+thought		_^_EN
 thousand	T'aUz&Nd
 threading	T'*Ed#iN
 thread		T'*Ed#I/
 three		t'*i
 thriller	_^_EN
+throat		TroUt
+through		Tru:
 thru		t*'u
-thumb		t,&~Nb
+thumb		t'&~Nb
 ?1 thumbnail	t,&~Nbn'eIl
 ?2 thumbnail	t,&~Nbn'eIU
 thursday	T'&rzdeI
@@ -9069,17 +9409,24 @@ timeshare	t,aImyS'Er#
 timezone	t,aImyz'ony
 timing		t'aImi~N
 tiny		t'aIny
+tired		t'aIred
 title		t'aItol#
 toast		t'oUst#
+toe		t'oU
 todd		t'Od#
 toddy		t'Od#i
 toffee		_^_EN
+together	t&g'ED3#r#
 toggle		t'Ogol#
 token		t'oUken
 tomahawk	t,omah'Ok
+tomato		tom'eItoU
+tomorrow	t&m'Orow
 toner		t'oUn3#r#
+too		_^_EN
 toolbox		t,ul#b'Oks
 toolkit		t,ul#k'it#
+tooth		t'u:T
 topless		t'OplEs
 tory		t'ori
 tottenham	t'Oteh&~N
@@ -9114,6 +9461,7 @@ trash		tr'ES
 traveler	tr'Evel3#r#
 traveling	tr'Eveli~N
 travel		tr'Evel#
+tray		tr'ej
 treedozer	trid'oUz3#r#
 trekker		tr'Ek3#r#
 trekking	tr'Eki~N
@@ -9131,6 +9479,7 @@ troubleshooter	tr,Obol#S'ut3#r#
 troubleshooting	tr,Obol#S'ut#i~N
 troubleshoot	tr,Obol#S'ut#
 trouble		tr'Obol#
+trousers	tr'aUz3#r#s
 truck		t*'&kI/
 true		tr'u:
 trunk		t*&~Nk
@@ -9140,6 +9489,7 @@ tufting		t'&ft#i~N
 tuner		t'un3#r#
 tuning		t'uni~N
 turf		_^_EN
+turn		t'&rn
 turnover	t&r#n'oUv3#r#
 tweed		tw'id#
 tweet		tw'it#
@@ -9150,12 +9500,17 @@ typedef		t,aIpd'Ef
 type		t'aIpI/
 ulster		'ul#s#ter#
 ultimate	,ul#t#im'eIt#
+unable		&n'eIbol#
+unavailable	&n&v'eIl&bol#
+umbrella	&Nb*'El&
 underground	,&~Nder#g*'aUNd#
 underline	&~Nd3#r#l'aInI/
 under		'&~Nd3#r#
 underwear	&~Nderw'Er
 underwriting	,&Nder'aItiN
+undo		,&~N'du
 unfollow	,&Nf'Olow
+unfold		,&~Nfol#d#
 unicode		,unik'oUd#
 union		j'unioN $only
 united		j,un'aIted#
@@ -9190,6 +9545,8 @@ vaporwave	v,eIpor#w'eIvI/
 variable	v'Eri&bol#
 velvet		v'El#vet#
 vendor		$1
+very		v'Eri
+vessel		v'Es&l#
 vibe		v'aIby
 videobook	v,id#jUb'Uk
 videocast	v,id#jUk'Est#
@@ -9201,6 +9558,7 @@ videowall	v,id#jUw'Ol#
 viewer		v'iwe#r#
 view		v'iw
 viking		v'iki~N
+violent		v'aI&le~Nt
 virgin		v'ir#Zi~N
 vision		v'izio~N
 vitaglass	_^_EN
@@ -9219,6 +9577,10 @@ voucher		v'aUS3#r#
 voyager		v'OI&Z,3#r#
 wafer		w'eIf3#r#
 waffle		w'Ofol#
+wagon		w'Ego~N
+wait		w'eIt#
+waiter		w'eIt#3#r#
+waiting		w'eIt#i~N
 waiver		w'eIv3#r#
 wakashan	w'akaS&N
 walker		w'Ol#k3#r#
@@ -9232,12 +9594,14 @@ wall		w'Ol#
 warehouse	w,Erh'aUzy
 ware		w'Er
 warfare		w,Or#f'Er
+warm		w'Orm
 warning		w'Or#ni~N
 warrant		w'Or&Nt
 war		w'Or#
 washer		w'OS3#r#
 washing		w'OSi~N
 wash		w'OS
+waste		w'eIst#
 watch		w'OtS
 watergate	w,Oter#g'eIt#
 waterline	w,Oter#l'aIny
@@ -9245,11 +9609,13 @@ waterloo	w,Oter#l'u
 water		w'Ot3#r#
 watt		w'Ot#
 wave		w'eIvI/
+wax		w'Oks
 wayland		w'eIleNd#
 way		w'eI
 wealth		w'El#T
 wearable	w'Erabol#
 wear		w'Er
+weather		w'ED3#r#
 webcam		w,Ebk'&~N
 webcast		w,Ebk'Est#
 webhook		w,Ebh'uk
@@ -9265,21 +9631,28 @@ web		w'EbI/
 wednesday	w'enyzdeI
 (week end)	w'ik,eNd#
 weekend		w'ik,eNd#
+weight		w'eIt#
 wellness	w'El#nEs
 wembley		w'e~Nblej
 western		w'Estern
 westminster	w,Estm'i~Nst3#r#
 west		w'Est#
 we		w'i $only
+when		wen $only
 where		w'E:r
 whig		w'yg
-while		w'aIly
+?1 while	w'aIl
+?2 while	w'aIly
+wine		w'aIny
 whiskey		w'iski
 whisky		w'iski
 whisper		w'isp3#r#
+whistle		w'isol#
 whitelist	w,aIt#l'ist#
 white		w'aIt#
 who		h'u $only
+whole		h'oUly
+why		waj
 wide		w'aId#y
 wiki		w'iki
 wimbledon	$1
@@ -9288,9 +9661,11 @@ windhoek	v'iNthUk
 windsor		w'i~Ndsor#
 windsurf	w,i~Nds'&r#fI/
 winter		w'iNt3#r#
+wire		w'aI&r
 wireless	w'aIr#yl,Es
 wisconsin	w,isk'o~Nsi~N
 wise		w'aIzy
+with		wiT
 woke		w'oUkI/
 woman		w'om&~N
 women		w'imeIN
@@ -9309,6 +9684,7 @@ workstation	w,or#kst'eISo~N
 world		w'orld#
 worm		w'OrmI/
 worship		w'or#Sip
+wound		_^_EN
 wow		w'aU
 wrapper		r'Ep3#r#
 wrestling	_^_EN
@@ -9327,11 +9703,12 @@ year		'i&r
 yearling	_^_EN
 yellow		j'EloU
 yes 		j'Es
+yesterday	j'Est&rdej
 yeti		i'Et#i
 yorker		j'Ork3#r#
 york		j'Ork
 yorkshire	j'Or#kS,3#r#
-you		j'U
+you		j'u:
 your		j'Or $only
 yuppie		j'upi
 zeppelin	$1 $alt
@@ -9778,6 +10155,7 @@ rétro		R#et*o
 réveillon	R#evej'oN
 revoir		R#evw'ar#
 rien		R#i'&~
+risqué		R#isk'e
 rocaille	_^_FR
 (roland garros) rolâm garrôs $text
 (roman fleuve)	_^_FR
@@ -9809,6 +10187,7 @@ silhouette	_^_FR
 (soi disant)	sw,a||diz'&~
 soirée		swaR#'e
 soir		swaR#
+solitaire	solit'Er#
 sommelière	somelj'Er#
 sommelier	_^_FR
 sommier		_^_FR
@@ -9875,6 +10254,7 @@ anschluss	'&NSl,Us
 apfelstrudel	,apfel#s#t*'udel#
 aufklärung	'aUfkl,E*uN
 auschwitz	'aUSv,it|s
+autobahn	aUtob'&~N
 bauhaus		baUh'aUs
 bayern		b'aIern
 bergen		b'Er#geIN
@@ -10115,6 +10495,7 @@ adquirendi	$3 $only
 adseveratio	$4 $only
 adsum		$1 $only
 adulterium	$3 $alt $only
+adveniat	$2 $only
 adversus	$2 $alt $only
 advocati	$3 $only
 advocatorum	$4 $alt $only
@@ -10193,6 +10574,7 @@ avarus		$1 $only
 baculinum	$3 $only
 beatum		$2 $only
 bellum		$1 $alt $only
+benedictus	$3 $only
 beneficium	$3 $only
 beneplacitum	$3 $only
 benignius	$2 $only
@@ -10203,8 +10585,9 @@ boni		b'oni
 bonorum		$2 $only
 bonum		$1 $only
 bonus		$1 $only
-cadimus		$1 $only
+cadimus		$2 $only
 caelestibus	$3 $alt $only
+caelis		$2 $alt $only
 caelum		$2 $alt $only
 caesarum	$3 $only
 calumniandi	$4 $only
@@ -10241,10 +10624,11 @@ certum		$1 $alt $only
 cessionarius	$3 $only
 ceterum		$1 $alt $only
 chorus		$1 $only
-christi		$1
+christi		$1 $only
 christum	$1 $only
-christus	$1
+christus	$1 $only
 circumventio	$3 $only
+circus		$1 $only
 citatio		$2 $only
 citatus		$2 $only
 civili		$2 $only
@@ -10359,6 +10743,7 @@ depositum	$2 $alt $only
 depredatio	$3 $only
 derelinquendi	$4 $only
 desperandum	$3 $only
+debitoribus	$3 $alt $only
 determinatio	$4 $only
 detinendi	$3 $only
 deum		$1 $only
@@ -10367,6 +10752,7 @@ dicitur		$1 $only
 dictum		$1 $only
 diem		$1 $only
 difamandi	$3 $only
+dimittimus	$2 $only
 discimus	$2 $only
 dispositio	$3 $only
 distantibus	$2 $only
@@ -10470,17 +10856,19 @@ gallium		$1 $only
 genericum	$2 $alt $only
 genesis		$1 $only
 gentium		$1 $only
+genius		$1 $only
 genus		$1 $only
 gestorum	$2 $alt $only
 gestum		$1 $alt $only
 gratia		g*'asja
 habeas		'abe&s#
-habemus		$2
+habemus		$2 $only
 habendi		$2 $only
 habent		$1 $only
 habere		$2 $only
 habet		$1 $only
 habitus		$1 $only
+hodie		$1 $only
 homerus		$2 $only
 hominem		$1 $only
 homine		'ominy
@@ -10491,9 +10879,10 @@ honoris		$2 $alt
 horrendum	$2 $only
 humani		$2 $only
 ibi		$1 $only
-ibimus		$1 $only
+ibimus		$2 $only
 ibitus		$1 $only
 ictus		$1 $only
+iesus		$2 $alt $only
 ignorantia	$3 $only
 ignotum		$2 $alt $only
 illatio		$2 $only
@@ -10609,6 +10998,7 @@ magnus		$1
 majorum		$2 $alt $only
 maledicendi	$4 $only
 malis		$1 $only
+mulieribus	$3 $alt $only
 malorum		$2 $alt $only
 malum		$1 $only
 malus		$1 $only
@@ -10682,7 +11072,10 @@ nomine		$1 $only
 nominibus	$1 $only
 nondum		$1 $only
 nonum		$1 $only
+noster		$1 $alt $only
+nostrae		$1 $alt $only
 nostrarum	$2 $only
+nostris		$1 $alt $only
 nostrum		$1 $alt $alt
 notamus		$2 $only
 novandi		$2 $only
@@ -10742,6 +11135,7 @@ patronus	$2 $only
 paulistarum	$3 $only
 paulum		$1 $only
 pauperum	$1 $only
+peccatoribus	$3 $alt $only
 peccatorum	$3 $alt $only
 pecunia		$2 $only
 pedibus		$2 $only
@@ -10788,7 +11182,7 @@ possessio	$2 $alt $only
 possessionis	$4 $only
 possidendi	$3 $only
 possit		$1 $alt $only
-possumus	$1 $alt $only
+possumus	$2 $alt $only
 possunt		$1 $alt $only
 posteriori	$4 $alt
 (post meridiem)	p,Ost||me*id'ieIN
@@ -10858,6 +11252,7 @@ quintum		$1 $only
 quo		kw'O $only
 quoque		qüóqüe $text $only
 quorum		qüórum $text $only
+quotidianum	$4 $only
 (quo vadis)	kw,O||v'adis#
 raptorum	$2 $alt $only
 ratio		$1 $only
@@ -10868,6 +11263,7 @@ referendum	$3 $only
 refugium	$2 $only
 regressus	$2 $alt $only
 regum		$1 $only
+regnum		$1 $alt $only
 regundorum	$3 $alt $only
 relictus	$2 $only
 remedium	$2 $alt $only
@@ -10900,6 +11296,7 @@ saeculum	$2 $alt $only
 saltum		$1 $only
 salus		$1 $only
 sancimus	$2 $only
+sanctificetur	$4 $alt $only
 sanctorum	$2 $alt $only
 sanctum		$1 $only
 sanctus		s'&~NktUs
@@ -10986,6 +11383,7 @@ tacitus		$1 $only
 taedium		$2 $only
 talis		$1 $only
 tantae		$1 $only
+tentationem	$3 $only
 tantum		$1 $only
 tauris		$1 $only
 taurus		$1 $only
@@ -11055,6 +11453,7 @@ venenum		$2 $only
 venia		$1 $only
 venientibus	$3 $only
 ventis		$1 $only
+ventris		$1 $only
 ventus		$1 $only
 verbis		$1 $alt
 verborum	$2 $alt $only
