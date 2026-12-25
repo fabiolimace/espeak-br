@@ -212,6 +212,7 @@ ũ	ũ	// u + U+0303 = U+0169
 
         asion (_   'eIZ&N   // invasion, persuasion
         assion (_  'aS&N    // passion, compassion
+        action (_  'akS&N   // information, *embromation
         ation (_   'eIS&N   // information, *embromation
 
     // in acronyms like 'A.B.C.'
@@ -2010,6 +2011,7 @@ _alvor) o (çL01_   O
      l) usion (_   'uZ&N    // conclusion, illusion
      r) usion (_   'uZ&N    // intrusion, protrusion
         ussion (_  '&S&N    // discussion, repercussion
+        unction (_ '&NkS&N // function, malfunction
         ution (_   'juS&N   // contribution, execution
      l) ution (_   'uS&N    // revolution, solution
 
