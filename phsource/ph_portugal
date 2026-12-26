@@ -30,6 +30,12 @@ phoneme e
   FMT(vowel/e)
 endphoneme
 
+phoneme e/           // do not changes to /y/ when not stressed
+  vwl starttype #e endtype #e
+  length 180
+  FMT(vowel/e)
+endphoneme
+
 phoneme E
   vwl starttype #e endtype #e
   length 180

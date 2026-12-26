@@ -39,6 +39,11 @@ phoneme e
   FMT(vowel/e)
 endphoneme
 
+phoneme e/
+  vwl starttype #e endtype #e
+  ChangePhoneme(e)
+endphoneme
+
 phoneme E
   vwl starttype #e endtype #e
   length 170
