@@ -552,6 +552,36 @@ ũ	ũ	// u + U+0303 = U+0169
 
 ?1   _) es (C@@    S         // drop initial "e".
 ?1   _) e (f       i         // efectuar, etc.
+?1   _) e (clY     e/        // eclipse, eclíptico, ecletismo
+?1   _) e (clo     e/        // eclodir, eclosão, eclogito
+?1   _) e (cum     e/        // ecuménico, ecumenismo, ecumenicamente
+?1   _) e (dem     e/        // edema, edemático, edematoso
+?1   _) e (grY     e/        // egresso, egrégio, egressão
+?1   _) e (mig     e/        // emigrar, emigração, emigratório
+?1   _) e (min     e/        // eminente, eminência, eminentíssimo
+?1   _) e (mYr     e/        // emergente, emergência, emérito
+?1   _) e (pic     e/        // epicentro, epicéfalo, epicurismo
+?1   _) e (pid     e/        // epidemia, epiderme, epidural
+?1   _) e (pYf     e/        // epifania, epifenómeno, epifisário
+?1   _) e (pYg     e/        // epigeu, epiglote, epígrafe
+?1   _) e (pYn     e/        // epêntese, epentético, epêndima
+?1   _) e (pis     e/        // episcopal, episcênio, episódico
+?1   _) e (píC     e/        // epífrase, epígrafe, epístola
+?1   _) e (rgu     e/        // erguer, erguida, erguimento
+?1   _) e (rYs     e/        // erística, erístico, erisipela
+?1   _) e (rit     e/        // eritema, eritreu, eritrose
+?1   _) e (rrA     e/        // erradicar, errado, errático
+?1   _) e (qui     e/        // equipado, equitação, equívoco
+?1   _) e (qüi     e/        // eqüidade, eqüilátero, eqüivalve
+?1   _) e (xóC     e/        // exócrino, exógeno, exógino
+?1  _h) e (dAn     e/        // hedónico, hedonismo, hedonista
+?1  _h) e (gem     e/        // hegemonia, hegemónico, hegemonização
+?1  _h) e (lYn     e/        // helénico, helenismo, heleno
+?1  _h) e (mat     e/        // hemático, hematófago, hematoma
+?1  _h) e (ran     e/        // herança
+?1  _h) e (rdA     e/        // herdar, herdável, hereditário
+?1  _h) e (red     e/        // hereditário
+?1  _h) e (rmYt    e/        // hermético, hermetismo, hermetista
 ?1  _n) e (nhu     i         // eg: nenhum, nenhuma, nenhuns, nenhumas.
 ?1   C) e (cC      E         // eg: seleccionar, efectuar, etc...
 ?1   C) ecç        Es        // eg: selecção, etc...
@@ -570,14 +600,10 @@ ũ	ũ	// u + U+0303 = U+0169
 ?1  _f) e (ch      y         // fechar
 ?1  _f) e (chL04_  e         // fechar
 ?1  _h) e (rAl     E         // heraldo, heráldica
-?1  _h) e (ran     e         // herança
-?1  _h) e (rd      e         // herdar, herdeiro
-?1  _h) e (red     e         // hereditário
 ?1  _h) e (rb      E         // herbáceo, herbicida
 ?1  _h) e (rAY     i         // herói, heroico, heroísmo
 ?1  _h) e (rn      E         // hérnia, hernioso
 ?1  _h) e (rm      E         // hermes, hermafrodita, hermenêutica
-?1  _h) e (rmYt    e         // hermético, hermeticamente
 ?1  _h) e (rp      E         // herpes, herpético
 ?1  Cl) e (ta_     'E        // eg: bicicleta, atleta.
 ?1  _p) e (rcentag y         // percentagem
