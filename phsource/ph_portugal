@@ -14,7 +14,6 @@ phoneme &
   length 180
   ipa ɐ
   FMT(vowel/a#_3)
-  unstressed
 endphoneme
 
 phoneme a
